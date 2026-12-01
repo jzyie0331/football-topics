@@ -3,117 +3,307 @@
  "items": [
   {
    "channel": "互怼与争议",
-   "content": "曼城2-2战平阿森纳，补时阶段格瓦迪奥尔头球打在哲凯赖什手臂上，裁判和VAR均未判点球，曼城全队赛后围住主裁判布鲁克斯理论。太阳报请来唇语专家解读哈兰德的怒吼：他先说看看我的表情，随后质问裁判为什么不判。直播吧同日报道，谢场时哈兰德还对跟拍的摄影师说去拍裁判，别拍我。",
    "hot": true,
+   "title": "哈兰德赛后怒怼裁判：平时你是GOAT，今天你不是",
+   "quote": "为什么不给？平时你是GOAT，今天你不是。看看这个情况。",
+   "content": "近日赛后报道：曼城2比2战平阿森纳后，哈兰德因补时阶段格瓦迪奥尔头球打在哲凯赖什手臂上未判点球，终场后向主裁约翰·布鲁克斯激烈抗议。唇语专家解读称他先说看看这张脸，随后说出平时你是GOAT、今天不是，并要求裁判看回放；他赛后还在社媒发黑底图写下嗯，我宁愿不说话，马雷斯卡则表示等着裁判道歉。前英超裁判哈尔西称这是最明显的手球之一；头条咪咕体育11月30日发文点赞13、评论8，评论区围绕偏哨与曼城夺冠前景争论。",
    "image": "data/img/2026-12-01-1.jpg",
-   "quote": "为什么不判？平时你可是最佳裁判，但今天你不是。",
+   "tags": [
+    "哈兰德",
+    "布鲁克斯"
+   ],
+   "time": "2026-11-30",
    "sources": [
     {
      "name": "The Sun",
      "url": "https://www.thesun.co.uk/sport/41205000/erling-haaland-referee-rant-arsenal-penalty/"
     },
     {
-     "name": "DailyFoxNews",
-     "url": "https://dailyfoxnews.com/news/75256/what-erling-haaland-told-referee-during-rant-after-man-city-were-robbed-of"
+     "name": "SportBible",
+     "url": "https://www.sportbible.com/football/premier-league/erling-haaland-social-media-arsenal-handball-154048-20261129"
+    },
+    {
+     "name": "今日头条",
+     "url": "https://www.toutiao.com/article/7713737499264156187/"
     }
-   ],
-   "tags": [
-    "哈兰德",
-    "阿森纳"
-   ],
-   "time": "2026-11-30",
-   "title": "哈兰德赛后怒怼裁判：平时你是GOAT，今天你不是"
+   ]
   },
   {
    "channel": "互怼与争议",
-   "content": "皇马1-2不敌阿拉维斯，贝林厄姆第88分钟在禁区内倒地，主裁判先判点球，VAR介入后改判假摔并出示第二张黄牌将其罚下，皇马的10连胜就此终结。赛后贝林厄姆在个人应用JB5上晒出截图自辩，称不明白为什么那个角度没给裁判看，并为自己让球队失去扳平机会致歉。皇马已就第二张黄牌提出上诉，希望他能出战周中对皇家社会的比赛，马德里媒体还拿亚马尔同轮的犯规未受罚对比，质疑裁判双标。",
    "hot": true,
+   "title": "贝林厄姆晒图自辩假摔红牌：百分百有接触，皇马已上诉",
+   "quote": "我百分百确定我的膝盖和大腿有接触，身后的那个角度在我看来能证明这一点。",
+   "content": "近日表态：皇马1比2负于阿拉维斯一役，贝林厄姆第87分钟先被判点球，VAR回看后改判假摔并吃到第二张黄牌被罚下。他随后在个人应用JB5发文称对结果很难过、自认把自己放进两个愚蠢处境，但坚持有接触并附上截图，质疑为何身后角度没给裁判看；《阿斯报》副主编龙赛罗称VAR裁判明明看到瓦伦蒂尼左腿的实质接触却未展示关键画面、误导主裁推翻正确初判。皇马已上诉要求撤销第二张黄牌以便他出战周三对皇家社会的比赛，但西媒称翻案希望不大；头条直播吧发文点赞24、评论18。",
    "image": "data/img/2026-12-01-2.jpg",
-   "quote": "关于那次判罚，我百分百确定我的膝盖和大腿有接触，从背后的角度可以证明这一点。",
+   "tags": [
+    "贝林厄姆",
+    "皇家马德里"
+   ],
+   "time": "2026-11-30",
    "sources": [
     {
-     "name": "LiveScore",
-     "url": "https://www.livescore.com/en/news/football/more/100-surejude-bellingham-hits-out-at-red-card-with-proof-of-innocence-si/"
+     "name": "Sports Illustrated",
+     "url": "https://www.si.com/soccer/jude-bellingham-hits-out-red-card-proof-innocence"
     },
     {
      "name": "Yardbarker",
      "url": "https://www.yardbarker.com/soccer/articles/one_last_card_on_real_madrids_table_urgent_move_over_bellingham/s1_17790_44640326"
+    },
+    {
+     "name": "今日头条",
+     "url": "https://www.toutiao.com/article/7713665355448681003/"
     }
-   ],
+   ]
+  },
+  {
+   "channel": "场外与趣闻",
+   "hot": true,
+   "title": "16岁迷你罗首次跟利雅得胜利一线队训练，父子同场只差一步",
+   "quote": "我想和我14岁的儿子一起踢球，但我们走着看，这更多取决于我而不是他。",
+   "content": "近日消息：11月30日，16岁的克里斯蒂亚诺·罗纳尔多二世首次被主帅波斯特科格鲁征召参加利雅得胜利一线队训练，沙媒称这是对他青年队表现的奖励，他此前刚完成葡萄牙U17首秀并在U17对吉达联合梅开二度。C罗合同到2027年6月、儿子同月满17岁，外界热议父子能否在本赛季正式同场，头条12月1日发文畅想C罗第1000球由迷你罗助攻，点赞19、评论16；报道同时指出迷你罗暂无一线队合同、尚未注册，短期内只能跟训不能出战正式比赛。C罗生涯已进987球，距1000球还差13球。",
+   "image": "data/img/2026-12-01-3.jpg",
    "tags": [
-    "贝林厄姆",
-    "皇马"
+    "迷你罗",
+    "C罗"
    ],
    "time": "2026-11-30",
-   "title": "贝林厄姆晒图自辩假摔红牌：百分百有接触，皇马已上诉"
+   "sources": [
+    {
+     "name": "talkSPORT",
+     "url": "https://talksport.com/football/4739253/cristiano-ronaldo-career-dream-son-al-nassr-goals/"
+    },
+    {
+     "name": "USA TODAY",
+     "url": "https://www.usatoday.com/story/sports/soccer/2026/11/30/cristiano-ronaldo-jr-al-nassr-senior-team-training/93015875007/"
+    },
+    {
+     "name": "今日头条",
+     "url": "https://www.toutiao.com/article/7714113533952262719/"
+    }
+   ]
+  },
+  {
+   "channel": "梅罗对比",
+   "hot": true,
+   "title": "瓜迪奥拉谈梅罗互相成就：没有彼此，生涯都会更短",
+   "quote": "我认为他们俩互相帮助很大，如果梅西没有克里斯蒂亚诺，或者克里斯蒂亚诺没有梅西，他们的生涯很可能会更短。",
+   "content": "近日采访：瓜迪奥拉做客罗马里奥的YouTube节目时表示，梅西与C罗总盯着后视镜里的对方，想着我要比他更好、我要赢得更多，这才把两人推向下一步。他称C罗是另一个竞争动物、左右脚加头球都非凡的非凡射手，也直言C罗的葡萄牙生涯不该这样结束，葡萄牙和他本人都应努力办一场体面的告别，让下一代看到伟大球员从大门离开。",
+   "image": "data/img/2026-12-01-4.jpg",
+   "tags": [
+    "瓜迪奥拉",
+    "梅西"
+   ],
+   "time": "2026-11-25",
+   "sources": [
+    {
+     "name": "Sports Illustrated",
+     "url": "https://www.si.com/soccer/pep-guardiola-reveals-secret-lionel-messi-cristiano-ronaldo-success/app/?dark&v=1795719601"
+    },
+    {
+     "name": "ClutchPoints",
+     "url": "https://clutchpoints.com/soccer/pep-guardiola-says-how-lionel-messi-and-cristiano-ronaldo-rivalry-worked"
+    }
+   ]
+  },
+  {
+   "channel": "梅罗对比",
+   "hot": false,
+   "title": "马丁内斯力挺C罗：他和梅西、马拉多纳、克鲁伊夫是一个级别",
+   "quote": "这几天有很多关于他现在如何的主观意见，但不主观的是数据。我们谈论的是一名也许和梅西、马拉多纳、克鲁伊夫同一级别的球员，这就是克里斯蒂亚诺这样球员的数据。",
+   "content": "近日采访：前葡萄牙主帅罗伯托·马丁内斯在Amazon Prime节目中回应C罗国家队退役后的批评，称执教他37场、看他进28球是一种荣幸，葡萄牙恐怕再也不会出现这种体量的球员。他强调C罗234场146球的数据不会被超越，动力从来不是金球奖而是明天变得更好，其职业精神与长寿高于一切意见。",
+   "image": "data/img/2026-12-01-5.jpg",
+   "tags": [
+    "马丁内斯",
+    "C罗"
+   ],
+   "time": "2026-11-25",
+   "sources": [
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.ph/football/story/_/id/50591830/roberto-martinez-cristiano-ronaldo-portugal"
+    }
+   ]
+  },
+  {
+   "channel": "名宿谈巨星",
+   "hot": false,
+   "title": "利雅得胜利前队长炮轰C罗：没人敢说，他就是个有害球员",
+   "quote": "没人敢说这话是怕C罗的粉丝，但他在利雅得胜利就是个有害的球员。进球不是前锋的唯一功能，他不能进个球然后其余时间在队里像个窟窿。",
+   "content": "近日采访：利雅得胜利前队长侯赛因·阿卜杜勒加尼在MBC1节目中称，C罗追逐1000球已成为球队的干扰，球迷都在祈祷他赶紧进满1000球让这事结束。他承认C罗是伟大球员，但认为他已不能再改变比赛，球队需要能自己创造机会的前锋。C罗在对吉达国民一役进第986球却罚丢点球，随后对萨德打进第987球，距1000球还差13球。",
+   "image": "data/img/2026-12-01-6.jpg",
+   "tags": [
+    "阿卜杜勒加尼",
+    "C罗"
+   ],
+   "time": "2026-11-25",
+   "sources": [
+    {
+     "name": "African Football",
+     "url": "https://african.football/abdulghani-questions-ronaldos-influence-at-al-nassr-amid-1000-goal-chase/"
+    },
+    {
+     "name": "101 Great Goals",
+     "url": "https://www.101greatgoals.com/match-previews/al-hazem-al-nassr-preview-expected-line-ups-stats-where-to-watch/"
+    }
+   ]
+  },
+  {
+   "channel": "名宿谈巨星",
+   "hot": false,
+   "title": "talkSPORT记者：请马雷斯卡接替瓜帅，可能毁了哈兰德的巅峰",
+   "quote": "如果他毁掉我们见过的英超最出色前锋之一，我认为那可能是不可原谅的。哈兰德26岁了，接下来三个赛季应该是他的绝对巅峰。",
+   "content": "近日评论：talkSPORT记者安吉丽娜·凯利在节目中质疑曼城请马雷斯卡接替瓜迪奥拉的决定，称球队变得沉闷可预测，缓慢推进让需要快速输送的哈兰德吃亏，对那不勒斯一役他只有14次触球。她指出马雷斯卡在切尔西也没调教好杰克逊与德拉普，担心哈兰德未来三个黄金赛季被浪费，甚至可能因此离队；哈兰德本赛季各项赛事已进14球，但近六场四场未进球。",
+   "image": "data/img/2026-12-01-7.jpg",
+   "tags": [
+    "凯利",
+    "哈兰德"
+   ],
+   "time": "2026-11-29",
+   "sources": [
+    {
+     "name": "talkSPORT",
+     "url": "https://talksport.com/football/4735248/erling-haaland-enzo-maresca-pep-guardiola-man-city/"
+    }
+   ]
   },
   {
    "channel": "球星专访",
-   "content": "11月6日上线的摩根专访第二部分近日被球迷翻出热议。C罗直言赢世界杯不会改变自己在足球史上的地位，拿一项只踢六七场比赛的赛事来定义他是不是历史最佳之一并不公平。专访第一部分中他回应鲁尼称梅西更强的言论已在上周引发热议。",
-   "hot": true,
-   "image": "data/img/2026-12-01-3.jpg",
-   "quote": "如果你问我，赢世界杯是你的梦想吗？不是，根本不是。",
+   "hot": false,
+   "title": "哈兰德赛后坦言不够好，马雷斯卡护弟子：两周前他还在跳舞",
+   "quote": "我们试着压上去但做不到。这还不够好。我们让他们太容易进来，没法按我们想要的方式控制或进攻比赛。",
+   "content": "近日表态：曼城2比2战平那不勒斯后，哈兰德接受TNT采访称球队让对手太容易进来、无法控制比赛，不赢球时就会开始质疑一切，只能重新振作保持积极。主帅马雷斯卡随后为他辩护，称埃尔林是赢家、不赢球不高兴很正常，不只是他而是全队如此，并提醒大家两三周前他还在场上和训练中跳舞，肢体语言不影响他的比赛。",
+   "image": "data/img/2026-12-01-8.jpg",
+   "tags": [
+    "哈兰德",
+    "马雷斯卡"
+   ],
+   "time": "2026-11-27",
    "sources": [
     {
-     "name": "Sportskeeda",
-     "url": "https://opera.sportskeeda.com/football/news-to-define-i-m-one-best-history-win-6-7-games-think-fair-cristiano-ronaldo-says-dream-winning-wc"
+     "name": "talkSPORT",
+     "url": "https://talksport.com/football/4735248/erling-haaland-enzo-maresca-pep-guardiola-man-city/"
     },
+    {
+     "name": "FootballToday",
+     "url": "https://footballtoday.com/2026/11/29/enzo-maresca-says-erling-haalands-frustrated-body-language-is-over-man-city-form-not-legal-battle/"
+    }
+   ]
+  },
+  {
+   "channel": "互怼与争议",
+   "hot": false,
+   "title": "马德里媒体开炮：贝林厄姆假摔，亚马尔踩人却没事？这是被操纵的联赛",
+   "quote": "这只是一次争抢球时的踩踏。是鲁莽的铲抢，没有过度用力的迹象，踩在了脚踝上。如果被认定为过度用力就该是红牌，但在我看来没有。",
+   "content": "近日争议：马德里媒体《Defensa Central》对比本轮两起判罚，称贝林厄姆与瓦伦蒂尼有腿部接触却被改判假摔罚下，而亚马尔对拉科鲁尼亚球员卢伊斯米·克鲁斯的踩脚让对方倒地数分钟，VAR未介入、处罚也远轻于贝林厄姆，该报由此联系内格雷拉案怒斥双重标准并称之为被操纵的联赛。AS与Cadena SER裁判专家伊图拉尔德则认为亚马尔那下只是鲁莽、黄牌足够；亚马尔本场开场85秒进球，创个人西甲最快进球纪录。",
+   "image": "data/img/2026-12-01-9.jpg",
+   "tags": [
+    "亚马尔",
+    "贝林厄姆"
+   ],
+   "time": "2026-11-30",
+   "sources": [
+    {
+     "name": "Yardbarker",
+     "url": "https://www.yardbarker.com/soccer/articles/bellingham_play_acts_but_yamal_can_do_no_wrong_madrid_paper_opens_fire_with_rigged_league_claim/s1_17790_44641444"
+    },
+    {
+     "name": "Yardbarker",
+     "url": "https://www.yardbarker.com/soccer/articles/refereeing_expert_weighs_in_should_yamal_have_been_sent_off_for_stamping_on_a_deportivo_la_corua_players_ankle/s1_17790_44639753"
+    }
+   ]
+  },
+  {
+   "channel": "互怼与争议",
+   "hot": false,
+   "title": "西媒记者批穆里尼奥用人：换下居莱尔，却让维尼修斯踢满全场",
+   "quote": "穆里尼奥干得很不错，但今天他做得不好。换下居莱尔而不是维尼修斯？又是那种最容易的换人，又是那个土耳其人被换下，而维尼修斯还踢满了90分钟。",
+   "content": "头条爆款：直播吧11月29日在头条发文转述记者塞尔吉奥·瓦伦廷的社媒评论，皇马主场1比2负于阿拉维斯后，他直言穆里尼奥今天做得不好，质问为何换下居莱尔而不是维尼修斯、让维尼修斯踢满90分钟，并称这可能是本赛季第一次重大挫折。该文点赞25、评论39（头条原文页未显示阅读量），评论区热议小熊在场上全队不会踢，争议集中在维尼修斯首发与穆里尼奥用人。",
+   "image": "data/img/2026-12-01-10.jpg",
+   "tags": [
+    "瓦伦廷",
+    "维尼修斯"
+   ],
+   "time": "2026-11-29 06:52",
+   "sources": [
+    {
+     "name": "今日头条",
+     "url": "https://www.toutiao.com/article/7713358855345914378/"
+    }
+   ]
+  },
+  {
+   "channel": "名宿谈巨星",
+   "hot": false,
+   "title": "萨拉比亚谈梅罗区别：C罗是人生榜样，梅西看得比所有人都快",
+   "quote": "克里斯蒂亚诺是真正的领袖。他有个性有野心。我们都应该把他当榜样，不只在足球里，在生活的每个领域也是。",
+   "content": "近期热议的旧访谈：曾先后与C罗在皇马、与梅西在巴黎做队友的萨拉比亚接受《马卡报》采访时表示，C罗每天都想更多、把能力推到极限；梅西的天赋与对足球的理解则完全不同，他看一切都快得多，能做出其他人类做不出的决定。他还感谢穆里尼奥给了自己2010年在伯纳乌欧冠首秀的机会，称那是人生最幸福的日子之一。",
+   "image": "data/img/2026-12-01-11.jpg",
+   "tags": [
+    "萨拉比亚",
+    "梅西"
+   ],
+   "time": "2026-11-19",
+   "sources": [
+    {
+     "name": "LiveScore",
+     "url": "https://www.livescore.com/en/news/football/club-world-cup/former-real-madrid-star-i-will-be-forever-grateful-to-mourinho-and-this-is-what-sets-ronaldo-apart-from-messi-goal/"
+    }
+   ]
+  },
+  {
+   "channel": "球星专访",
+   "hot": false,
+   "title": "C罗：赢世界杯不是我的梦想，六七场比赛凭什么定义历史最佳",
+   "quote": "如果你问我赢世界杯是我的梦想吗？不，完全不是。赢下世界杯不会改变我在足球中的地位。定义什么？定义我是不是历史最佳之一，就靠赢下一项六七场比赛的赛事？你觉得公平吗？",
+   "content": "近期热议的旧访谈：C罗在皮尔斯·摩根专访第二部分中谈到世界杯与1000球时表示，自己没想过在世界杯打进第1000球，享受当下最重要，葡萄牙当时尚未晋级决赛圈。他反问用六七场比赛定义历史最佳是否公平，称自己已为葡萄牙赢下三座冠军、葡萄牙此前从未赢得任何荣誉，并称自己当然有资格被视为历史最佳之一。节目11月6日发布后，近日再被多家媒体与球迷翻出热议。",
+   "image": "data/img/2026-12-01-12.jpg",
+   "tags": [
+    "C罗",
+    "摩根"
+   ],
+   "time": "2026-11-06",
+   "sources": [
     {
      "name": "All Football",
      "url": "https://m.allfootballapp.com/amp/news/Headline/CR7-Is-winning-the-World-Cup-my-dream-No-its-not-a-dream-at-all/4174916"
-    }
-   ],
-   "tags": [
-    "C罗",
-    "世界杯"
-   ],
-   "time": "2026-11-06",
-   "title": "C罗：赢世界杯不是我的梦想，六七场比赛凭什么定义历史最佳"
-  },
-  {
-   "channel": "球星专访",
-   "content": "梅西近日参加《433》节目的快问快答，被问到再夺一届世界杯还是再捧一座金球奖时毫不犹豫地选了前者，还说更喜欢巴塞罗那的气候、退役后更想当俱乐部老板而不是教练。这段问答近日在社媒上热传。",
-   "hot": false,
-   "image": "data/img/2026-12-01-4.jpg",
-   "quote": "又一个世界杯。",
-   "sources": [
+    },
     {
-     "name": "Sportskeeda",
-     "url": "https://opera.sportskeeda.com/football/news-lionel-messi-makes-clear-choice-asked-wants-win-another-ballon-d-or-fifa-world-cup"
+     "name": "All Football",
+     "url": "https://m.allfootballapp.com/amp/news/Headline/Ronaldo-Defining-one-of-the-best-of-history-with-7-games-You-think-its-fair/4170265"
     }
-   ],
-   "tags": [
-    "梅西",
-    "世界杯"
-   ],
-   "time": "2026-11-13",
-   "title": "梅西快问快答：再夺世界杯还是再拿金球？再夺世界杯"
+   ]
   },
   {
-   "channel": "球星专访",
-   "content": "亚马尔近日在西班牙国家队集训期间接受COPE电台采访，被问到是否会去皇马时斩钉截铁地拒绝。谈到金球奖，他说自己不想这些，只想好好享受比赛，如果非要投票，他会投给全年表现最好的人，也就是他自己。这段采访11月15日公布后引发热议。",
+   "channel": "互怼与争议",
    "hot": false,
-   "image": "data/img/2026-12-01-5.jpg",
-   "quote": "不，永远不会，不可能。",
+   "title": "维尼修斯续约拉锯：皇马出2200万不加价，他想要3000万",
+   "quote": "",
+   "content": "近日消息：ESPN巴西报道称皇马计划本周与维尼修斯团队重启续约谈判、周三开会，但无意提高世界杯后开出的约2200万欧元年薪报价，球员一方目标约3000万欧元，双方差距仍大。维尼修斯合同2027年6月到期，本赛季后进入合同年，若谈不拢明年1月即可与其他俱乐部预签；ESPN此前称皇马若无法续约会考虑今夏以约1.5亿欧元出售他，其经纪人近日发文去伦敦也引发阿森纳兴趣猜测。",
+   "image": "data/img/2026-12-01-13.jpg",
+   "tags": [
+    "维尼修斯",
+    "皇家马德里"
+   ],
+   "time": "2026-12-01",
    "sources": [
     {
      "name": "All Football",
-     "url": "https://m.allfootballapp.com/amp/news/La-Liga/Yamal-Ill-never-play-for-Real-Ballon-dOr-should-go-to-best-player-this-year/3915247"
+     "url": "https://m.allfootballapp.com/amp/news/La-Liga/ESPN-Real-Madrid-plan-to-meet-Vinicius-representatives-this-week-for-contract-renewal-talks/4966073"
     }
-   ],
-   "tags": [
-    "亚马尔",
-    "皇马"
-   ],
-   "time": "2026-11-15",
-   "title": "亚马尔：我永远不会去皇马，金球奖应该给全年表现最好的人"
+   ]
   },
   {
    "channel": "花边与恋情",
-   "content": "巴西媒体11月初爆料内马尔与维尼修斯前女友弗吉尼亚·丰塞卡在圣保罗一场私人派对上举止亲密，内马尔11月15日亲自在社交媒体上发声否认，称相关说法完全是假的，双方团队也先后发表声明辟谣。弗吉尼亚10月刚与维尼修斯分手，11月24日又传出与赛车手塞萨尔·拉莫斯约会的消息，这场风波至今仍在发酵。",
    "hot": false,
-   "image": "data/img/2026-12-01-6.jpg",
-   "quote": "我平时不会通过快拍澄清这种事，但这次他们太过分了。",
+   "title": "内马尔亲自发声否认与弗吉尼亚恋情：让我安心打扑克吧",
+   "quote": "我通常不会用限时动态做这种事，但这次他们太过分了。有传闻说我和另一个人有关系，我否认！很遗憾我们活在一个人们更在意名字热度而不是事实本身的世界。",
+   "content": "近期热议的花边：巴西媒体称内马尔与维尼修斯前女友弗吉尼亚11月6日在圣保罗私人派对亲密互动、她还在他坐在沙发时跳舞，双方团队随即称报道完全虚假。内马尔随后亲自发限时动态否认恋情，称团队已发声明但自己必须出面终结此事，最后说让我安心打扑克吧。弗吉尼亚与维尼修斯今年10月已和平分手，内马尔妻子布鲁娜正怀第三胎，传闻因此持续发酵。",
+   "image": "data/img/2026-12-01-14.jpg",
+   "tags": [
+    "内马尔",
+    "弗吉尼亚"
+   ],
+   "time": "2026-11-16",
    "sources": [
     {
      "name": "懂球帝",
@@ -122,194 +312,54 @@
     {
      "name": "Yardbarker",
      "url": "https://www.yardbarker.com/soccer/articles/seen_together_recently_neymars_firm_response_about_the_truth_of_his_relationship_with_viniciuss_ex_girlfriend/s1_17790_44565602"
-    },
-    {
-     "name": "Sportblits",
-     "url": "https://sportblits.com/neymar-denies-virginia-fonseca-rumours-party-report/"
     }
-   ],
-   "tags": [
-    "内马尔",
-    "弗吉尼亚"
-   ],
-   "time": "2026-11-15",
-   "title": "内马尔亲自发声否认与弗吉尼亚恋情：让我安心打扑克吧"
-  },
-  {
-   "channel": "场外与趣闻",
-   "content": "C罗11月24日在亚冠对阵萨德的比赛中罚进点球，打进生涯第987球，距1000球里程碑只差13球。11月他已宣布从葡萄牙国家队退役，冲击千球的目标将全部由在利雅得胜利的比赛来完成，ESPN和theScore都在持续追踪他的进球倒计时。",
-   "hot": false,
-   "image": "data/img/2026-12-01-7.jpg",
-   "quote": "我想打进1000球。",
-   "sources": [
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.ph/football/story/_/id/46751020/cristiano-ronaldo-goal-tracker-road-1000-career-goals"
-    },
-    {
-     "name": "USA Today",
-     "url": "https://www.usatoday.com/story/sports/soccer/2026/11/24/cristiano-ronaldo-goals-1000-al-nassr-al-sadd/92945415007/"
-    },
-    {
-     "name": "OneFootball",
-     "url": "https://www.onefootball.com/en/news/cristiano-ronaldo-reaches-987-goals-just-13-away-from-1000-43840130"
-    }
-   ],
-   "tags": [
-    "C罗",
-    "1000球"
-   ],
-   "time": "2026-11-24",
-   "title": "C罗打进生涯第987球，距1000球只差13球"
-  },
-  {
-   "channel": "场外与趣闻",
-   "content": "迈阿密国际在美职联季后赛首轮两回合0-3、0-1不敌哥伦布机员，卫冕梦碎，梅西两场均未进球。尽管如此，他以26球拿下常规赛金靴，成为美职联历史首位连续两年获此奖项的球员，全年为俱乐部和国家队贡献41球21助。接下来他将参加12月20日在糖果盒球场举行的特维斯告别赛。",
-   "hot": false,
-   "image": "data/img/2026-12-01-8.jpg",
-   "quote": "我很难过，和大家一样，但生活还要继续，我们必须抬起头来。",
-   "sources": [
-    {
-     "name": "World Soccer Talk",
-     "url": "https://worldsoccertalk.com/news/lionel-messi-closes-2026-with-41-goals-despite-inter-miamis-mls-heartbreak-when-will-he-play-again/"
-    },
-    {
-     "name": "MLS",
-     "url": "https://www.mlssoccer.com/playoffs/2026/news/inter-miami-fall-short-of-mls-cup-repeat-after-round-one-exit"
-    }
-   ],
-   "tags": [
-    "梅西",
-    "迈阿密"
-   ],
-   "time": "2026-11-30",
-   "title": "梅西2026年收官：41球21助，连续两年美职联金靴，将亮相特维斯告别赛"
-  },
-  {
-   "channel": "梅罗对比",
-   "content": "直播吧11月30日翻出费迪南德在BBC欧洲杯节目中的旧爆料：莱因克尔多次公开表示更喜欢梅西，C罗每次听到都会给费迪南德发短信表达不满。费迪南德说C罗把负面评价当燃料，这是他保持竞争力的动力之一。这段旧访谈近日在社媒上再度热传。",
-   "hot": false,
-   "image": "data/img/2026-12-01-9.jpg",
-   "quote": "他会发短信说：我不敢相信他说了那样的话，不敢相信他做了那样的事。",
-   "sources": [
-    {
-     "name": "直播吧",
-     "url": "https://www.zhibo8.com/zuqiu/2026/1130-6fe11a3-svideo.htm"
-    },
-    {
-     "name": "GiveMeSport",
-     "url": "https://www.givemesport.com/cristiano-ronaldo-angry-texts-rio-ferdinand-lionel-messi/"
-    }
-   ],
-   "tags": [
-    "费迪南德",
-    "C罗"
-   ],
-   "time": "2026-11-30",
-   "title": "费迪南德爆料：莱因克尔一夸梅西，C罗马上发短信来问"
-  },
-  {
-   "channel": "梅罗对比",
-   "content": "曼联名宿吉格斯2019年接受DAZN采访时谈梅罗之争的表态近日被球迷翻出热议。他说自己因为和C罗当过六年队友会偏向葡萄牙人，但梅西是百年一遇的天才。吉格斯2017年也曾表态二选一会选C罗，两次表态都被翻出对比讨论。",
-   "hot": false,
-   "image": "data/img/2026-12-01-10.jpg",
-   "quote": "我当然会偏向C罗一点，因为我和他一起踢过球，看着他成长。但梅西是个天才，百年一遇的球员，就这么简单。",
-   "sources": [
-    {
-     "name": "Sportskeeda",
-     "url": "https://opera.sportskeeda.com/football/it-s-simple-that-when-manchester-united-legend-ryan-giggs-gave-honest-answer-lionel-messi-vs-cristiano-ronaldo-question"
-    }
-   ],
-   "tags": [
-    "吉格斯",
-    "梅西"
-   ],
-   "time": "",
-   "title": "吉格斯再谈梅罗：我偏向C罗，但梅西是百年一遇的天才"
-  },
-  {
-   "channel": "名宿谈巨星",
-   "content": "前曼联和比利亚雷亚尔前锋朱塞佩·罗西近日在DAZN节目中盛赞梅西，称他在美职联的统治力与其他人不在一个层级，所有人都爱看他踢球，因为他就是历史最佳。这段采访11月17日被重新翻出后引发热议。",
-   "hot": false,
-   "image": "data/img/2026-12-01-11.jpg",
-   "quote": "看看他在场上的表现，他就算80岁了，在美职联的场上仍然会是最佳球员。",
-   "sources": [
-    {
-     "name": "All Football",
-     "url": "https://m.allfootballapp.com/amp/news/Headline/Messi-could-be-80-years-old-and-still-be-the-best---Ex-Man-Utd-star-claims/3360899"
-    }
-   ],
-   "tags": [
-    "罗西",
-    "梅西"
-   ],
-   "time": "2026-11-17",
-   "title": "罗西：梅西就算80岁，在美职联场上仍是最佳球员"
-  },
-  {
-   "channel": "名宿谈巨星",
-   "content": "鲁尼近日在接受历史最佳盘带手挑战时几乎没有犹豫，直接报出梅西的名字。尽管他和C罗在曼联当了多年队友，鲁尼多年来一直公开表示梅西是他心中的历史最佳，此前还说过梅西折磨你之后再杀死你。这段表态近日被球迷翻出热议。",
-   "hot": false,
-   "image": "data/img/2026-12-01-12.jpg",
-   "quote": "梅西。",
-   "sources": [
-    {
-     "name": "GiveMeSport",
-     "url": "https://www.givemesport.com/wayne-rooney-best-dribbler-in-football-lionel-messi/"
-    }
-   ],
-   "tags": [
-    "鲁尼",
-    "梅西"
-   ],
-   "time": "2026-11-19",
-   "title": "鲁尼评历史最佳盘带手：只说了一个名字，梅西"
-  },
-  {
-   "channel": "名宿谈巨星",
-   "content": "法国队主帅齐达内近日在Téléfoot节目中谈到金球奖归属，称姆巴佩以28分之差输给凯恩获得第二，失望是应该的，因为他配得上这座奖项。姆巴佩上赛季为皇马打进42球，拿下西甲和欧冠金靴，还以22球成为世界杯历史射手王。",
-   "hot": false,
-   "image": "data/img/2026-12-01-13.jpg",
-   "quote": "姆巴佩感到失望，因为他配得上赢得金球奖，这是肯定的。",
-   "sources": [
-    {
-     "name": "Yardbarker",
-     "url": "https://www.yardbarker.com/soccer/articles/zidane_does_mbapp_justice_he_was_the_most_deserving_of_the_ballon_dor/s1_17790_44532058"
-    },
-    {
-     "name": "Sports Illustrated",
-     "url": "https://www.si.com/soccer/kylian-mbappe-reaction-2026-ballon-dor-disappointment-speaks-volumes"
-    }
-   ],
-   "tags": [
-    "齐达内",
-    "姆巴佩"
-   ],
-   "time": "2026-11-08",
-   "title": "齐达内：姆巴佩配得上金球奖，他感到失望是应该的"
+   ]
   },
   {
    "channel": "花边与恋情",
-   "content": "C罗和乔治娜近日在沙特红海的努朱马岛买下两栋别墅，开发商红海国际确认两人已成为岛上丽思卡尔顿隐世度假村的业主。两栋别墅一栋三居室、一栋两居室，外媒估计这笔交易价值约800万美元。两人今年8月在葡萄牙卡斯卡伊斯完婚，婚后继续住在利雅得。",
    "hot": false,
-   "image": "data/img/2026-12-01-14.jpg",
-   "quote": "",
+   "title": "C罗和乔治娜在沙特红海买下两栋别墅：这里让我们感到安宁",
+   "quote": "从我们第一次来访起，乔治娜和我就与这座岛和它的自然之美产生了连接，这是一个让我们感到安宁的地方。",
+   "content": "近期热议的置业旧闻：红海全球公布C罗与乔治娜成为Nujuma丽思卡尔顿隐世度假村住宅业主，两人买下一栋三居别墅供全家使用、一栋两居别墅供私密度假，是该项目首批买家之一。Nujuma距大陆约26公里、只能乘包船或水上飞机抵达，全岛仅19栋别墅；两人自2023年首批度假村开业后多次到访，称被其自然之美打动。近日随C罗房产盘点，这笔置业再被媒体翻出热议。",
+   "image": "data/img/2026-12-01-15.jpg",
+   "tags": [
+    "C罗",
+    "乔治娜"
+   ],
+   "time": "",
    "sources": [
     {
-     "name": "Wisevoter",
-     "url": "https://wisevoter.com/world/2026/11/24/ronaldo-rodriguez-buy-villas-nujuma-saudi-island"
+     "name": "Red Sea Global",
+     "url": "https://www.redseaglobal.com/en/media-center/news/cristiano-ronaldo-makes-the-red-sea-destination-his-private-paradise/"
+    }
+   ]
+  },
+  {
+   "channel": "场外与趣闻",
+   "hot": false,
+   "title": "梅西2026年收官：41球21助，连续两年美职联金靴，将亮相特维斯告别赛",
+   "quote": "",
+   "content": "近日汇总：39岁的梅西2026年为迈阿密国际与阿根廷出战50场打进41球助攻21次，迈阿密国际季后赛首轮被哥伦布机员两回合淘汰后赛季提前结束，他以26球成为美职联史上首位连庄金靴得主。阿根廷世界杯决赛加时0比1负西班牙后，梅西已宣布国家队退役；他的下一站是12月20日在糖果盒球场的特维斯告别赛，迈阿密国际合同则到2028年夏天。头条直播吧以薪资指南指出梅西2833万美元、莱万1951万美元分列联盟前二却双双首轮出局，点赞15、评论39，引发高薪一轮游热议。",
+   "image": "data/img/2026-12-01-16.jpg",
+   "tags": [
+    "梅西",
+    "特维斯"
+   ],
+   "time": "2026-11-30",
+   "sources": [
+    {
+     "name": "World Soccer Talk",
+     "url": "https://worldsoccertalk.com/amp/news/lionel-messi-closes-2026-with-41-goals-despite-inter-miamis-mls-heartbreak-when-will-he-play-again/"
     },
     {
-     "name": "Follow Lebanon",
-     "url": "https://followlebanon.com/ronaldo-and-georgina-choose-the-magic-of-the-red-sea/"
+     "name": "MLS",
+     "url": "https://www.mlssoccer.com/news/inter-miami-fall-short-of-mls-cup-repeat-after-round-one-exit"
+    },
+    {
+     "name": "今日头条",
+     "url": "https://www.toutiao.com/article/7713368408376623616/"
     }
-   ],
-   "tags": [
-    "乔治娜",
-    "C罗"
-   ],
-   "time": "2026-11-24",
-   "title": "C罗和乔治娜在沙特红海买下两栋别墅，婚后生活再添新家"
+   ]
   }
  ]
 }
