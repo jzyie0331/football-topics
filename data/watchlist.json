@@ -1,5 +1,37 @@
 {
-  "updated": "2026-12-03 19:22",
+  "updated": "2026-12-03 19:30",
+  "x_accounts": [
+    {
+      "handle": "MessiXtraHQ",
+      "side": "梅西",
+      "note": "梅西语录搬运，格式 🚨🗣️（X暂不可达，恢复访问后再扩充）"
+    }
+  ],
+  "weibo": [
+    "梅西超话",
+    "C罗超话",
+    "微博热搜·体育"
+  ],
+  "cn_commentators": [
+    "董路",
+    "黄健翔",
+    "李毅",
+    "徐亮",
+    "范志毅",
+    "李璇",
+    "袁甲",
+    "詹俊"
+  ],
+  "shows": [
+    "Romario TV",
+    "Stick to Football",
+    "The Overlap",
+    "Rio Ferdinand Presents",
+    "The Wayne Rooney Show",
+    "Podpah",
+    "Abre Aspas",
+    "Viva el Futbol"
+  ],
   "sites": [
     "World Soccer Talk",
     "Sportskeeda",
@@ -46,69 +78,5 @@
       "Sky Sports",
       "talkSPORT"
     ]
-  },
-  "weibo": [
-    "梅西超话",
-    "C罗超话",
-    "微博热搜·体育"
-  ],
-  "weibo_accounts": [
-    {
-      "name": "朵咩多咩",
-      "side": "梅西",
-      "note": "梅西超话高频搬运特维斯、艾马尔等谈梅西片段"
-    },
-    {
-      "name": "家里有八个金球",
-      "side": "梅西",
-      "note": "梅西超话搬运嘉宾名单、考古帖与斯卡洛尼表态"
-    },
-    {
-      "name": "迈阿密国际守梅者",
-      "side": "梅西",
-      "note": "搬运佩德里、帕雷德斯谈梅西与梅西年度数据"
-    },
-    {
-      "name": "_FirstSnow",
-      "side": "C罗",
-      "note": "C罗超话搬运迷你罗、马里亚诺等C罗相关帖，互动高"
-    },
-    {
-      "name": "鸡蛋糕说球Sean",
-      "side": "C罗",
-      "note": "C罗超话搬运卡瓦尼让号等语录帖并评曼联处境"
-    },
-    {
-      "name": "小李蹦蹦跶",
-      "side": "C罗",
-      "note": "搬运范德萨等曼联旧将回忆C罗训练"
-    }
-  ],
-  "cn_commentators": [
-    "董路",
-    "黄健翔",
-    "李毅",
-    "徐亮",
-    "范志毅",
-    "李璇",
-    "袁甲",
-    "詹俊"
-  ],
-  "shows": [
-    "Romario TV",
-    "Stick to Football",
-    "The Overlap",
-    "Rio Ferdinand Presents",
-    "The Wayne Rooney Show",
-    "Podpah",
-    "Abre Aspas",
-    "Viva el Futbol"
-  ],
-  "other": [
-    "Reddit r/soccer",
-    "今日头条体育频道",
-    "懂球帝",
-    "直播吧",
-    "虎扑足球区"
-  ]
+  }
 }
