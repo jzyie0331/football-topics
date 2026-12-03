@@ -1,26 +1,44 @@
 {
-  "updated": "2026-12-03 16:40",
+  "updated": "2026-12-03 15:30",
   "lines": [
     {
       "name": "C罗退出国家队",
       "status": "进行中",
       "since": "2026-11-05",
-      "keywords_en": [
-        "Ronaldo Portugal retirement",
-        "Jorge Jesus Ronaldo"
-      ],
-      "summary": "C罗11月5日宣布退出葡萄牙国家队，与主帅热苏斯矛盾公开化，各方持续回应。",
+      "keywords_en": ["Ronaldo Portugal retirement", "Jorge Jesus Ronaldo", "Ronaldo farewell match Portugal"],
+      "summary": "C罗11月5日宣布退出葡萄牙国家队，和主帅热苏斯的矛盾公开化，名宿、队友、葡萄牙媒体和球迷持续回应，后续还有告别赛、7号球衣、致敬仪式等话题。",
       "last_update": "2026-12-03"
     },
     {
-      "name": "贝林厄姆红牌风波",
+      "name": "C罗千球",
       "status": "进行中",
-      "since": "2026-11-30",
-      "keywords_en": [
-        "Bellingham red card Alaves",
-        "Bellingham appeal"
-      ],
-      "summary": "11月28日皇马对阿拉维斯贝林厄姆染红，赛后自辩、马德里媒体开炮双标、12月2日上诉被驳回，多方持续回应。",
+      "since": "2026-11-01",
+      "keywords_en": ["Ronaldo 1000 goals", "Ronaldo 1000th goal", "Al Nassr Ronaldo goals"],
+      "summary": "C罗生涯进球逼近1000球，围绕千球执念、利雅得胜利围绕他打、助攻荒等的争论。",
+      "last_update": "2026-12-03"
+    },
+    {
+      "name": "梅西去向和退役",
+      "status": "进行中",
+      "since": "2026-11-01",
+      "keywords_en": ["Messi retirement", "Messi Barcelona return", "Messi Newell's", "Messi Inter Miami contract"],
+      "summary": "梅西退出国家队后的去向：回巴萨踢一场、回纽维尔、留迈阿密、进阿根廷教练组等说法。",
+      "last_update": "2026-12-01"
+    },
+    {
+      "name": "迷你罗进利雅得胜利一线队",
+      "status": "进行中",
+      "since": "2026-11-24",
+      "keywords_en": ["Cristiano Ronaldo Jr Al Nassr first team", "Ronaldo Jr"],
+      "summary": "C罗儿子迷你罗被提拔到利雅得胜利一线队训练，父子可能同场。",
+      "last_update": "2026-12-02"
+    },
+    {
+      "name": "特维斯告别赛梅罗同队",
+      "status": "进行中",
+      "since": "2026-11-26",
+      "keywords_en": ["Tevez farewell match Messi Ronaldo"],
+      "summary": "特维斯12月20日告别赛，梅西已确认参加，C罗被邀请，可能首次同队。",
       "last_update": "2026-12-02"
     }
   ]

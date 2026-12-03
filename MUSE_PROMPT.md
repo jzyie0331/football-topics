@@ -16,7 +16,7 @@
 
 三个板块的选题方法一样：**找“人说的话”和正在被吵的事**，不找流水账。下面以梅罗板块为例说明，对标号的选题规律（你要找的就是这种东西）：
 - **对标号九成围绕梅西和 C罗**：名人怎么评价他们、他们本人说了什么、两人的对比、他们身边的人和事。这是读者最稳的基本盘，所以梅罗板块占比最大。
-- **素材来自粉丝圈，不是新闻稿**：最早出现在 X（推特）上的梅罗粉丝号和足球语录号（“🚨🗣️ 某某透露……”这种格式），当天就被搬运到微博，在评论区引发梅粉、罗粉互掐。很多条懂球帝、直播吧根本没报。
+- **素材来自粉丝圈，不是新闻稿**：最早出现在 X（推特）上的梅罗粉丝号和足球语录号（“🚨🗣️ 某某透露……”这种格式），几小时到一两天内会被英文足球网站整理成报道，同时被搬运到微博，在评论区引发梅粉、罗粉互掐。很多条懂球帝、直播吧根本没报。**你不用打开 X**，从英文足球网站和微博就能拿到绝大部分。
 - **不抢时效，挑已经发酵的**：对标号通常在素材出现 2~19 天后才写。所以近两周内出现、而且还在被讨论的素材都可以收。
 - **一段采访拆成多条**：比如罗马里奥采访瓜迪奥拉，对标号拆成了 4 篇。所以每条素材要把**所有能单独成文的原话**都摘出来（见 `quotes` 字段）。
 - **长线剧情连续追**：比如“C罗退出国家队”，对标号一个月写了 27 篇各方反应。
@@ -27,35 +27,47 @@
 1. `git pull`，读最新的 `MUSE_PROMPT.md`、`data/storylines.json`、`data/watchlist.json`。
 2. 读最近 7 天的 `data/YYYY-MM-DD.json`，用来去重（见第五节）。
 
-### 1. 扫 X（推特）：主要来源
-- **关键词搜索**，只看最近 48 小时（`since:` 写前天日期），按热门排序。每组至少翻一页：
-  - `🗣️ Messi`、`🗣️ Ronaldo`、`🚨 Messi`、`🚨 Ronaldo`、`🚨 Cristiano`
-  - `Messi min_faves:500`、`Ronaldo min_faves:500`、`"Cristiano Ronaldo" min_faves:500`
-  - `Messi Ronaldo GOAT`、`Messi or Ronaldo`
-  - 西语、葡语：`Messi declaraciones`、`Cristiano Ronaldo revelou`、`Messi revelou`
+### 1. 扫英文足球网站：替代 X，主要来源
+这些网站会把 X 上传开的球星语录、采访片段整理成报道，不需要登录。每个网站看最近 48 小时的足球新闻，用站内搜索或者首页列表都行：
+- **语录搬运最多的**：World Soccer Talk、Sportskeeda（足球频道）、Yardbarker（soccer）、GiveMeSport、SportBible、Football365、101 Great Goals、Planet Football
+- **聚合类**：OneFootball、AllFootball、LiveScore 新闻、FotMob 新闻、GOAL
+- **用新闻搜索补漏**：在 Google 新闻或 Bing 新闻里搜下面这些词，时间选“过去 24 小时”或“过去一周”：
+  - `Messi reveals`、`Messi said`、`Messi admits`、`on Messi`
+  - `Cristiano Ronaldo reveals`、`Ronaldo said`、`on Cristiano Ronaldo`
+  - `Messi Ronaldo GOAT`、`better than Messi`、`better than Ronaldo`
   - 每条活跃剧情线（`storylines.json`）的英文关键词各搜一次
-- **逐个看 `watchlist.json` 里的 X 账号**最近 48 小时发的帖子。
-- 记下每条的点赞、转发、浏览数和发帖时间。
+- 同一句话被 3 家以上网站报道，说明已经传开了，记进 `heat`。
 
-### 2. 扫微博：看中文粉丝圈在吵什么
-- 进 **梅西超话**、**C罗超话**，看热门和最新。
-- 搜“梅西”“C罗”“梅罗”，按热度和评论数看。
+### 2. 扫各国当地媒体：一手采访的来源
+英文网站的很多语录，原始出处是球员所在国家的媒体或电视节目。按人去对应国家的媒体找，经常能拿到英文站还没转的内容：
+- **C罗**：葡萄牙《球报》A Bola、Record、O Jogo；沙特的 Arab News 体育版、Saudi Gazette、利雅得胜利官网
+- **梅西**：阿根廷 Olé、TyC Sports、Clarín 体育版；美国 MLS 官网、ESPN FC、Miami Herald 体育版
+- **内马尔、巴西球员**：巴西 ge.globo、UOL Esporte、Band 电视台节目报道
+- **西甲相关**：Marca、AS、Mundo Deportivo、Sport，以及 El Chiringuito 节目的报道
+- **英超相关**：BBC Sport、Sky Sports、The Athletic（免费部分）、talkSPORT
+- 原文是西语、葡语的，`original` 字段保留原文，`text` 照实翻译。
+
+### 3. 扫微博：中文粉丝圈在吵什么（已登录，作为主要来源之一）
+- **梅西超话**、**C罗超话**：热门和最新各看一遍。X 上的语录大多当天就会被粉丝搬到这里，带“🚨”“突发”“某某透露”字样的帖子重点看。
+- **微博搜索**：搜“梅西”“C罗”“梅罗”，以及当天热门球星的名字，分别按“热门”和“实时”看。
+- **微博热搜榜和体育榜**：足球相关的话题都点进去看。
 - **重点看评论数，不是转发数**：评论区梅粉、罗粉在互掐的，就是好素材。
-- 留意“懂球帝/直播吧都没搬”“媒体不报”这类评论，这种素材标记 `cn_coverage: "仅粉丝搬运"`。
+- 留意“懂球帝/直播吧都没搬”“媒体不报”这类评论，这种素材标 `cn_coverage: "仅粉丝搬运"`。
+- 经常第一时间搬运外网语录的微博博主，记进 `watchlist.json` 的 `weibo_accounts`，以后每天先看他们。
 
-### 3. 查长采访和播客：一挖就是多条
-- 查 `watchlist.json` 里的节目最近一周有没有新一期或新切片：Romario TV、Stick to Football、The Overlap、Rio Ferdinand Presents、The Wayne Rooney Show、Podpah、Abre Aspas，以及 Olé、TyC Sports、A Bola、Marca 的长访谈。
+### 4. 查长采访和播客：一挖就是多条
+- 查 `watchlist.json` 里的节目最近一周有没有新一期或新切片，优先看 YouTube 上的官方频道：Romario TV、Stick to Football、The Overlap、Rio Ferdinand Presents、The Wayne Rooney Show、Podpah、Abre Aspas、Viva el Futbol，以及 Olé、TyC Sports、A Bola、Marca 的长访谈。
 - 一期节目里只要提到梅西或 C罗，就把**每一句能单独成文的话**都放进 `quotes`。
 
-### 4. 追剧情线
+### 5. 追剧情线
 - `storylines.json` 里每条状态为“进行中”的线，都去查最近 48 小时有没有新的人发言、新的进展、新的球迷反应。有就收，`storyline` 字段填线名，`is_followup` 填 `true`。
 - 发现新的长线话题（同一件事 3 天内被 3 个以上不同的人回应），就加进 `storylines.json`。
 - 连续 7 天没有新进展的线，状态改成“沉寂”。
 
-### 5. 扫国际足球和中国足球热点
+### 6. 扫国际足球和中国足球热点
 **国际足球**：
-- X：搜其他热门球星和名帅的名字加 `🗣️` 或 `min_faves:1000`（姆巴佩、哈兰德、亚马尔、内马尔、贝林厄姆、维尼修斯、萨拉赫、瓜迪奥拉、穆里尼奥、安切洛蒂等），再看 X 的足球趋势。
-- Reddit `r/soccer` 当天按热度排的前 50 帖。
+- 第 1、2 步的网站里，再搜其他热门球星和名帅（哈兰德、亚马尔、内马尔、贝林厄姆、维尼修斯、萨拉赫、瓜迪奥拉、穆里尼奥、安切洛蒂等）。
+- Reddit `r/soccer` 当天按热度排的前 50 帖（打不开就跳过，在 `notes` 里记一句）。
 - 英国、西班牙、意大利、巴西、阿根廷媒体当天转发最多的采访和争议报道。
 - 今日头条体育频道里国际足球的爆文（阅读、评论高的），看中文读者对哪些国际话题有兴趣。
 
@@ -64,22 +76,22 @@
 - 懂球帝、直播吧当天评论最多的新闻；虎扑足球区、步行街的热帖。
 - 今日头条体育频道爆文（国足、中超、青少年队、女足相关，阅读 5 万以上的都看一下）。
 - 足球名嘴、名宿、前国脚在微博和直播里的言论（比如董路、黄健翔、李毅、徐亮、范志毅等），以及球员、主教练的赛后发言。
-- 抖音体育热榜上的足球话题。
+- 抖音体育热榜、B站体育区热门里的足球话题。
 
-### 6. 旧素材回收
-- 老采访、老片段如果**最近 72 小时在 X 或微博上被重新翻出来热议**，也收。`said_at` 写原话的真实年份，`content` 里说明“为什么这两天又被翻出来”。
+### 7. 旧素材回收
+- 老采访、老片段如果**最近 72 小时在微博、英文足球网站或短视频平台上被重新翻出来热议**，也收。`said_at` 写原话的真实年份，`content` 里说明“为什么这两天又被翻出来”。
 
-### 7. 交叉验证（能做就做）
+### 8. 交叉验证（能做就做）
 - 用搜狗微信搜索、头条搜索查一下同一件事中文圈有没有人写过、阅读多少，写进 `cn_coverage` 和 `heat`。
 - 已经有公众号写到 10 万+ 的，照样收，并在 `heat` 里注明，因为同一个题换个角度还能再写。
 
-### 8. 核实原话
+### 9. 核实原话
 - **尽量找到原始出处**：原视频、原播客、原报道。找到了 `verify` 填“已核原始出处”，并把原始链接放进 `sources`，`type` 填“原始”。
-- 只找到粉丝号转述的，`verify` 填“仅二手转述”。
+- 只找到英文聚合网站或粉丝号转述的，`verify` 填“仅二手转述”。
 - 疑似编造的（找不到任何原始出处、只有一个小号在发、说法前后矛盾），`verify` 填“存疑”，仍然收，但在 `content` 里写明疑点。
 - **原话照实翻译**：外文原句放进 `original`，不要润色，不要改写成更刺激的说法。
 
-### 9. 写文件并提交
+### 10. 写文件并提交
 1. 新建 `data/YYYY-MM-DD.json`（格式见第四节），条目按热度等级 S → A → B 排序。
 2. 更新 `data/storylines.json` 和 `data/watchlist.json`（见第六节）。
 3. 修改 `data/index.json`：把当天日期加进 `dates`，`updated` 改成当前时间。
@@ -117,7 +129,7 @@
       "storyline": "",
       "is_followup": false,
       "heat_level": "S",
-      "heat": "X：@fcbmessiaddict 4544浏览、275赞；@CrewsMat10 8263浏览；微博梅西超话热帖评论120+",
+      "heat": "World Soccer Talk、LiveScore、Sports Illustrated 等 4 家英文站报道；YouTube 切片 12 万播放；微博梅西超话热帖评论 120+",
       "title": "瓜迪奥拉在罗马里奥节目里谈梅西：离开巴萨后从没想过把梅西带到别的球队",
       "speaker": "瓜迪奥拉",
       "about": ["梅西", "C罗"],
@@ -125,7 +137,7 @@
         { "text": "我从没给他打过电话。我是巴萨球迷，我更希望他留在那里。", "original": "I never called him. I'm a Barca fan; I preferred him to stay there.", "note": "罗马里奥问他离开巴萨后是否想过把梅西带到拜仁或曼城" },
         { "text": "如果梅西没有C罗、C罗没有梅西，他们的巅峰会更短。", "original": "Se Messi não tivesse o Cristiano e se CR7 não tivesse o Messi, o auge deles teria sido menor.", "note": "同一期节目" }
       ],
-      "content": "瓜迪奥拉做客罗马里奥的网络节目 Romario TV，谈到梅西、内马尔、C罗和意大利帅位。切片 11 月 25 日起在 X 上的梅西粉丝号传播，同一期节目里他还提到当年在拜仁曾劝内马尔加盟。",
+      "content": "瓜迪奥拉做客罗马里奥的网络节目 Romario TV，谈到梅西、内马尔、C罗和意大利帅位。切片 11 月 25 日起在梅西粉丝圈传播，多家英文足球网站跟进报道，同一期节目里他还提到当年在拜仁曾劝内马尔加盟。",
       "said_at": "2026-11-24",
       "surfaced_at": "2026-11-25 17:40",
       "cn_coverage": "仅粉丝搬运",
@@ -133,7 +145,7 @@
       "image": "data/img/2026-12-04-01.jpg",
       "sources": [
         { "name": "Romario TV（原始）", "url": "https://具体链接", "type": "原始" },
-        { "name": "X @fcbmessiaddict", "url": "https://x.com/...", "type": "X" },
+        { "name": "LiveScore", "url": "https://www.livescore.com/...", "type": "网站" },
         { "name": "World Soccer Talk", "url": "https://...", "type": "媒体" }
       ]
     }
@@ -151,8 +163,8 @@
 
 | 等级 | 满足任意一条 |
 |---|---|
-| `S` | X 单条点赞 ≥ 3000 或浏览 ≥ 20 万；微博单条评论 ≥ 300；上了微博热搜；头条同题阅读 ≥ 10 万；公众号同题 10 万+；Reddit r/soccer 单帖 ≥ 1 万赞 |
-| `A` | X 单条点赞 500~3000；微博单条评论 80~300；懂球帝或直播吧单条评论 ≥ 1000；头条同题阅读 2~10 万；Reddit 单帖 3000~1 万赞；3 个以上不同的号在搬运 |
+| `S` | 微博单条评论 ≥ 300；上了微博热搜；6 家以上英文足球网站报道；YouTube 切片播放 ≥ 50 万；头条同题阅读 ≥ 10 万；公众号同题 10 万+；Reddit r/soccer 单帖 ≥ 1 万赞 |
+| `A` | 微博单条评论 80~300；3~5 家英文足球网站报道；YouTube 切片播放 10~50 万；懂球帝或直播吧单条评论 ≥ 1000；头条同题阅读 2~10 万；Reddit 单帖 3000~1 万赞；3 个以上不同的微博号在搬运 |
 | `B` | 其余 |
 
 - `heat`：把你看到的数字原样写上，注明平台和账号。看不到数字就写“未见明显传播”。
@@ -162,11 +174,11 @@
 - `quotes`：**每一句能单独成文的原话一条**，最多 6 条。`text` 是中文翻译，`original` 是外文原句（本来就是中文就留空），`note` 写语境（被问了什么、在什么场合）。没有原话的素材（比如数据、球迷舆论）可以是空数组 `[]`。
 - `content`：背景说明，100~200 字：时间、场合、节目名，这两天为什么在传，有什么疑点。
 - `said_at`：原话的真实日期；老采访写原始年份，比如 `"2008-11"`。
-- `surfaced_at`：这一次开始在 X 或微博传播的时间（北京时间）。
+- `surfaced_at`：这一次开始被网站报道或在微博传播的最早时间（北京时间）。
 - `cn_coverage`：`"未见中文报道"`、`"仅粉丝搬运"`、`"中文媒体已报"`、`"公众号已写过"` 四选一。
 - `verify`：`"已核原始出处"`、`"仅二手转述"`、`"存疑"` 三选一。
 - `image`：只给 S 和 A 级配图，每天最多 20 张，宽 600px、单张 120KB 以内，存到 `data/img/YYYY-MM-DD-序号.jpg`。其余留空 `""`。不要用国内图床、INS 外链等容易失效的链接。
-- `sources`：每条至少 1 个，`type` 是 `"原始"`、`"X"`、`"微博"`、`"媒体"`、`"公众号"` 之一。**严禁引用盗版直播站、菠菜站和内容农场**（如 24直播网、低调看、DailyFoxNews、Dearborn、Akron Legal News、Singju Post、Sportbursts 这类）。
+- `sources`：每条至少 1 个，`type` 是 `"原始"`、`"网站"`、`"微博"`、`"媒体"`、`"视频"`、`"公众号"` 之一。**严禁引用盗版直播站、菠菜站和内容农场**（如 24直播网、低调看、DailyFoxNews、Dearborn、Akron Legal News、Singju Post、Sportbursts、freeaitoolsayoob 这类）。内容前后矛盾的（比如日期、数字和已知记录对不上），`verify` 填“存疑”。
 
 ## 五、去重
 
@@ -191,19 +203,20 @@
 ```json
 {
   "updated": "2026-12-04 08:00",
-  "x_accounts": [
-    { "handle": "MessiXtraHQ", "side": "梅西", "note": "梅西语录搬运，格式 🚨🗣️" }
+  "sites": ["World Soccer Talk", "Sportskeeda", "Yardbarker", "GiveMeSport", "LiveScore", "OneFootball"],
+  "weibo_accounts": [
+    { "name": "（发现后填写）", "side": "梅西", "note": "第一时间搬运外网梅西语录" }
   ],
   "weibo": ["梅西超话", "C罗超话", "微博热搜·体育"],
   "cn_commentators": ["董路", "黄健翔", "李毅", "徐亮", "范志毅"],
   "shows": ["Romario TV", "Stick to Football", "The Overlap", "Rio Ferdinand Presents", "The Wayne Rooney Show", "Podpah", "Abre Aspas"]
 }
 ```
-- 某个账号连续几天产出 A 级以上的素材，就加进来；连续两周没有产出，就删掉。
-- C罗那边的语录号和粉丝号用同样的办法找出来加进来，两边数量尽量平衡。
-- 国际足球、中国足球板块里反复产出好素材的账号（X 账号、微博博主、名嘴）也加进来。
+- 某个网站或微博账号连续几天产出 A 级以上的素材，就加进来；连续两周没有产出，就删掉。
+- 梅西、C罗两边的微博搬运号都要找，数量尽量平衡。
+- 国际足球、中国足球板块里反复产出好素材的账号（网站、微博博主、名嘴）也加进来。
 
 ## 七、做不到的时候
 
-- 如果打不开 X 或微博（需要登录、被限流、搜不到），**不要用新闻网站凑数**。在当天 JSON 的顶层加一个 `"notes"` 字段，写清楚哪一步没做成、原因是什么，然后照常提交已经收到的内容。
+- 如果某个网站或微博打不开（需要登录、被限流、搜不到），**不要拿普通新闻战报凑数**。在当天 JSON 的顶层加一个 `"notes"` 字段，写清楚哪一步没做成、原因是什么，然后照常提交已经收到的内容。
 - 只改 `data/` 目录，不要动 `index.html`、`assets/` 和 `MUSE_PROMPT.md`。

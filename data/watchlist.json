@@ -1,17 +1,53 @@
 {
-  "updated": "2026-12-03 16:40",
-  "x_accounts": [
-    {
-      "handle": "MessiXtraHQ",
-      "side": "梅西",
-      "note": "梅西语录搬运，格式 🚨🗣️"
-    }
+  "updated": "2026-12-03 19:00",
+  "sites": [
+    "World Soccer Talk",
+    "Sportskeeda",
+    "Yardbarker",
+    "GiveMeSport",
+    "SportBible",
+    "Football365",
+    "LiveScore",
+    "OneFootball",
+    "AllFootball"
   ],
+  "local_media": {
+    "C罗": [
+      "A Bola",
+      "Record",
+      "O Jogo",
+      "Arab News",
+      "利雅得胜利官网"
+    ],
+    "梅西": [
+      "Olé",
+      "TyC Sports",
+      "Clarín",
+      "MLS官网",
+      "ESPN FC"
+    ],
+    "巴西": [
+      "ge.globo",
+      "UOL Esporte"
+    ],
+    "西甲": [
+      "Marca",
+      "AS",
+      "Mundo Deportivo",
+      "Sport"
+    ],
+    "英超": [
+      "BBC Sport",
+      "Sky Sports",
+      "talkSPORT"
+    ]
+  },
   "weibo": [
     "梅西超话",
     "C罗超话",
     "微博热搜·体育"
   ],
+  "weibo_accounts": [],
   "cn_commentators": [
     "董路",
     "黄健翔",
@@ -26,6 +62,14 @@
     "Rio Ferdinand Presents",
     "The Wayne Rooney Show",
     "Podpah",
-    "Abre Aspas"
+    "Abre Aspas",
+    "Viva el Futbol"
+  ],
+  "other": [
+    "Reddit r/soccer",
+    "今日头条体育频道",
+    "懂球帝",
+    "直播吧",
+    "虎扑足球区"
   ]
 }

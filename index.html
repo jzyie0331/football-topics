@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>⚽ 足球资讯</title>
+  <title>⚽ 足球选题素材库</title>
   <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
@@ -13,15 +13,16 @@
       <div class="brand">
         <span class="logo">⚽</span>
         <div>
-          <h1>足球资讯</h1>
+          <h1>足球选题素材库</h1>
           <p class="sub" id="updated">加载中…</p>
         </div>
       </div>
       <div class="search">
-        <input id="search" type="search" placeholder="搜索球星、名宿或关键词…" />
+        <input id="search" type="search" placeholder="搜索说话人、球星、原话或关键词…" />
       </div>
     </div>
-    <nav class="channel-bar" id="channelBar" aria-label="频道导航"></nav>
+    <nav class="channel-bar" id="channelBar" aria-label="类型导航"></nav>
+    <div class="filter-bar" id="filterBar" hidden></div>
   </header>
 
   <div class="layout">
@@ -35,6 +36,7 @@
         <h2 id="dayTitle">—</h2>
         <span class="day-count" id="dayCount"></span>
       </div>
+      <p class="notes" id="notes" hidden></p>
       <section class="grid" id="list"></section>
       <p class="empty" id="empty" hidden>这个频道今天没有内容</p>
     </main>
