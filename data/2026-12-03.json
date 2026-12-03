@@ -44,7 +44,7 @@
         {
           "name": "SportBible",
           "url": "https://www.sportbible.com/football/football-news/cristiano-ronaldo-lionel-messi-carlos-tevez-farewell-game-boca-juniors-771570-20261202",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "TNT Sports",
@@ -54,7 +54,7 @@
         {
           "name": "Yardbarker",
           "url": "https://www.yardbarker.com/soccer/articles/cristiano_ronaldos_text_message_when_asked_to_be_in_lionel_messis_team/s1_17898_44653951",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -104,7 +104,7 @@
         {
           "name": "SoccerNews",
           "url": "https://www.soccernews.com/wonderful-experience-for-ronaldo-to-train-alongside-his-son-says-al-nassr-boss-postecoglou/409345/",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "Ballon d'Or官网",
@@ -138,17 +138,17 @@
         {
           "name": "theScore",
           "url": "https://www.thescore.com/news/3504186",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "LiveScore",
           "url": "https://www.livescore.com/en/news/football/more/cristiano-ronaldo-scores-and-misses-a-penalty-as-he-closes-in-on-1000-career-goals-goal/",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "Bolavip",
           "url": "https://bolavip.com/en/soccer/cristiano-ronaldo-lionel-messis-numbers-stand-out-as-neymar-reaches-500-career-goals-at-34",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -198,7 +198,7 @@
         {
           "name": "AllFootball",
           "url": "https://www.allfootballapp.com/articles/6159120-haaland-thrilled-reach-etihad-century-important",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "曼城官网战报",
@@ -249,17 +249,17 @@
         {
           "name": "Sportskeeda",
           "url": "https://www.sportskeeda.com/football/news-it-s-one-sadnesses-i-career-neymar-reveals-messi-s-arrival-psg-changed-relationship-kylian-mbappe",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "Yardbarker",
           "url": "https://www.yardbarker.com/soccer/articles/neymar_jr_opens_up_about_his_time_at_psg_and_his_relationship_with_kylian_mbapp/s1_17871_44651631",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "DailySports",
           "url": "https://dailysports.net/news/a-friendship-ruined-by-messis-arrival-neymar-opens-up-about-his-painful-fallout-with-mbappe/",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -320,7 +320,7 @@
         {
           "name": "Football365",
           "url": "https://www.football365.com/news/shaw-shames-man-utd-teammate-not-following-rules-mistakes-every-game",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "NBC Sports",
@@ -414,7 +414,7 @@
       "sources": [
         {
           "name": "虎扑足球资讯（转微博原文）",
-          "type": "媒体",
+          "type": "网站",
           "url": "https://bbs.hupu.com/644384749.html"
         },
         {
@@ -530,12 +530,12 @@
         {
           "name": "SportBible",
           "url": "https://www.sportbible.com/football/football-news/cristiano-ronaldo-lionel-messi-carlos-tevez-farewell-game-boca-juniors-771570-20261202",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "Particle",
           "url": "https://particle.news/story/tevezs-farewell-at-la-bombonera-draws-messi-confirmation",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -564,7 +564,7 @@
         {
           "name": "SoccerMag",
           "url": "https://www.soccermag.com/soccer/ronaldo-jr-joins-al-nassr-first-team-training/",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "talkSPORT",
@@ -574,7 +574,7 @@
         {
           "name": "TribalFootball",
           "url": "https://www.tribalfootball.com/article/soccer-saudi-professional-league-ronaldo-s-son-called-up-to-train-with-al-nassr-first-team-at-just-16-years-old-1d069207-637a-4dbb-8d4a-a9a525948952",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -602,12 +602,12 @@
         {
           "name": "FutbolHorarios",
           "url": "https://futbolhorarios.com/articulos/cristiano-ronaldo-1000-goals/",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "GeoSuper",
           "url": "https://www.geosuper.tv/latest/61434-ronaldo-nears-1000-goals-but-misses-penalty-in-al-nassr-loss",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -652,7 +652,7 @@
         {
           "name": "A Sports",
           "url": "https://a-sports.tv/jorge-jesus-has-no-regrets-cristiano-ronaldo-retirement.amp",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -698,12 +698,12 @@
         {
           "name": "Media365",
           "url": "https://media365.in/jorge-jesus-enjoys-these-controversies-neymar-comes-out-swinging-for-cristiano-ronaldo-criticises-portugal-coach-for-stirring-up-absurd-row-football-news/",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "Bolavip",
           "url": "https://bolavip.com/en/soccer/cristiano-ronaldo-backed-by-neymar-with-jorge-jesus-in-the-eye-of-the-storm",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -742,12 +742,12 @@
         {
           "name": "World Soccer Talk",
           "url": "https://worldsoccertalk.com/news/lionel-messis-2026-ends-with-early-playoff-exit-what-does-the-future-hold-at-inter-miami/",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "Sportskeeda",
           "url": "https://www.sportskeeda.com/football/rumor-lionel-messi-stance-potential-loan-switch-argentine-side-comes-light-reports",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -787,12 +787,12 @@
         {
           "name": "MensXP",
           "url": "https://www.mensxp.com/amp/sports/football/186967-will-nico-paz-succeed-lionel-messi-in-arg-no-10-jersey-esp-legend-gives-honest-take.html",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "Nogomania",
           "url": "https://en.nogomania.com/read/The-quiet-artist-making-noise-across-Europe-What-Nico-Paz-and-Lionel-Messi-have-in-common",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -833,7 +833,7 @@
         {
           "name": "Yardbarker",
           "url": "https://www.yardbarker.com/soccer/articles/ronaldo_builds_his_perfect_footballer_with_oliver_bierhoff/s1_17790_44652582",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -879,12 +879,12 @@
         {
           "name": "GiveMeSport",
           "url": "https://www.givemesport.com/carlos-tevez-paul-scholes-better-lionel-messi-cristiano-ronaldo/",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "OneFootball",
           "url": "https://onefootball.com/en/news/carlos-tevez-opens-up-on-paul-scholes-and-bitter-man-utd-exit-43692397",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -930,12 +930,12 @@
         {
           "name": "GiveMeSport",
           "url": "https://www.givemesport.com/carlos-tevez-paul-scholes-better-lionel-messi-cristiano-ronaldo/",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "Lente Desportiva",
           "url": "https://lentedesportiva.com/not-messi-or-ronaldo-carlos-tevez-names-best-player-he-ever-played-with/",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -981,12 +981,12 @@
         {
           "name": "MensXP",
           "url": "https://www.mensxp.com/sports/football/186722-lamine-yamal-better-than-cristiano-ronaldo-and-lionel-messi-when-they-were-19-liverpool-legend-makes-bold-claim.html",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "FootballTransfers",
           "url": "https://footballtransfers.substack.com/p/is-lamine-yamal-really-better-than",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -1022,12 +1022,12 @@
         {
           "name": "Yardbarker",
           "url": "https://www.yardbarker.com/soccer/articles/cassano_juventus_are_poor_and_need_a_new_manager_neymar_is_far_better_than_cristiano_ronaldo/s1_17790_44645519",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "Sportskeeda",
           "url": "https://www.sportskeeda.com/football/news-ex-real-madrid-star-says-neymar-far-better-cristiano-ronaldo-knew-sell",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -1071,7 +1071,7 @@
         {
           "name": "OneFootball",
           "url": "https://onefootball.com/en/news/cristiano-ronaldo-admits-202627-could-be-his-final-season-43286876",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -1116,12 +1116,12 @@
         {
           "name": "Yardbarker",
           "url": "https://www.yardbarker.com/soccer/articles/why_cristiano_ronaldo_thinks_he_is_better_than_lionel_messi_in_his_own_words/s1_17664_44519026",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "AllFootball",
           "url": "https://m.allfootballapp.com/amp/news/Headline/Football-News/3734076",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -1155,7 +1155,7 @@
         {
           "name": "LiveScore",
           "url": "https://www.livescore.com/en/news/football/more/cristiano-ronaldo-beats-lionel-messi-to-win-prestigious-ballon-dor-honor-si/",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "Dubawa核查",
@@ -1189,12 +1189,12 @@
         {
           "name": "SportsCafe",
           "url": "https://sportscafe.in/football/articles/2026/dec/02/messi-outshines-ronaldo-in-2026-goal-tally-despite-cr-7-s-career-lead",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "World Soccer Talk",
           "url": "https://worldsoccertalk.com/amp/news/lionel-messi-closes-2026-with-41-goals-despite-inter-miamis-mls-heartbreak-when-will-he-play-again/",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -1230,12 +1230,12 @@
         {
           "name": "Bolavip",
           "url": "https://bolavip.com/en/soccer/cristiano-ronaldo-lionel-messis-numbers-stand-out-as-neymar-reaches-500-career-goals-at-34",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "GeoSuper",
           "url": "https://www.geosuper.tv/latest/61704-brazilian-star-neymar-surpasses-500-career-goals-in-santos-victory",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -1268,7 +1268,7 @@
         {
           "name": "Particle",
           "url": "http://particle.news/story/messi-makes-mls-best-xi-for-third-straight-year-and-wins-second-consecutive-golden-boot",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -1368,7 +1368,7 @@
         {
           "name": "SportBible",
           "url": "https://www.sportbible.com/football/la-liga/real-madrid/jude-bellingham-jose-mourinho-real-madrid-ban-796521-20261203",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "虎扑",
@@ -1489,7 +1489,7 @@
         {
           "name": "Yardbarker",
           "url": "https://www.yardbarker.com/soccer/articles/he_is_a_reference_enzo_maresca_praises_erling_haaland_captaincy_in_ruben_dias_absence_as_striker_reaches_100_etihad_goals/s1_17790_44656676",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -1525,17 +1525,17 @@
         {
           "name": "LiveScore",
           "url": "https://www.livescore.com/en/news/football/laliga/lamine-yamal-makes-barcelona-history-matches-incredible-kylian-mbappe-record-si/",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "Yardbarker",
           "url": "https://www.yardbarker.com/soccer/articles/mr_who_lamine_yamal_brutally_mocks_real_madrid_fans_after_inspiring_barcelona_to_dominant_deportivo_victory/s1_17790_44645486",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "Yardbarker",
           "url": "https://www.yardbarker.com/soccer/articles/yamal_mocks_real_madrid_fans_with_a_provocative_question/s1_17790_44638055",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -1595,7 +1595,7 @@
         {
           "name": "Yardbarker",
           "url": "https://www.yardbarker.com/soccer/articles/simeone_we_lack_messi_cristiano_and_mbappe_and_i_wished_i_had_yamal_for_20_minutes/s1_17790_44655641",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -1645,7 +1645,7 @@
         {
           "name": "Sportingpedia",
           "url": "https://www.sportingpedia.com/2026/12/03/barcelona-prevail-2-1-over-atletico-madrid-as-lamine-yamal-scores-and-leaves-injured/",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -1690,7 +1690,7 @@
         {
           "name": "FotMob",
           "url": "https://www.fotmob.com/news/vkf039dhp6ow1bhqfp1k1pp5b/Flick-in-awe-of-%27phenomenon%27-Raphinha-ahead-of-Atleti-showdown?utm_medium=rss&utm_source=rss",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "theScore",
@@ -1700,7 +1700,7 @@
         {
           "name": "AllFootball",
           "url": "https://www.allfootballapp.com/articles/6148458-flick-awe-phenomenon-raphinha-ahead-atleti",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -1756,17 +1756,17 @@
         {
           "name": "ManagingBarca",
           "url": "https://managingbarca.com/news/neymar-breaks-silence-on-barcelona-exit/",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "FootyRoom",
           "url": "https://footyroom.co/articles/neymar-breaks-his-silence-the-truth-about-leaving-barcelona-his-fallout-with-mbappe-and-the-move-that-never-happened-6b0f1e55f6cd500c93260533",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "Particle",
           "url": "http://particle.news/story/neymar-lays-out-mbapp-rift-failed-city-move-and-reasons-for-leaving-psg",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -1822,17 +1822,17 @@
         {
           "name": "AllFootball",
           "url": "https://www.allfootballapp.com/articles/6155648-neymar-slams-ancelotti-uncertainty-over-world",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "Yardbarker",
           "url": "https://www.yardbarker.com/soccer/articles/pressure_before_the_world_cup_neymar_reveals_details_of_his_call_with_ancelotti_over_brazil_squad/s1_17790_44648158",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "Yardbarker",
           "url": "https://www.yardbarker.com/soccer/articles/neymar_opens_fire_on_ancelotti_and_blames_him_for_his_world_cup_injury/s1_17790_44650972",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -1877,12 +1877,12 @@
         {
           "name": "Yardbarker",
           "url": "https://www.yardbarker.com/soccer/articles/mbappe_breaks_his_own_rule_to_defend_girlfriend_ester_expsito_and_a_content_creator_hits_back_with_shocking_insults/s1_17790_44649252",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "DailySports",
           "url": "https://dailysports.net/news/scandal-escalates-spanish-streamer-hits-back-at-mbappe/",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -1988,7 +1988,7 @@
         {
           "name": "LiveScore",
           "url": "https://www.livescore.com/en/news/football/premier-league/luke-shaw-and-mauricio-pochettino-admit-manchester-uniteds-performances-are-not-good-enough-red-devil-armada/",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "Liverpool.com",
@@ -1998,7 +1998,7 @@
         {
           "name": "Flashscore",
           "url": "https://www.flashscore.co.uk/news/football-premier-league-pochettino-urges-man-utd-to-keep-working-as-terrible-form-continues/l8cjsgde/",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -2038,7 +2038,7 @@
         {
           "name": "FotMob",
           "url": "https://www.fotmob.com/news/ul2vgrhq1xab1vwb08n3ms8p1-Chelsea-2-1-Crystal-Palace:-Estevao-completes-stunning-stoppage-time-turnaround",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "theScore",
@@ -2077,7 +2077,7 @@
         {
           "name": "LiveScore",
           "url": "https://www.livescore.com/en/news/football/club-world-cup/real-madrid-player-ratings-vs-real-sociedad-arda-guler-takes-centre-stage-as-mourinhos-side-dismantle-the-hosts-after-the-break-goal/",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -2122,12 +2122,12 @@
       "sources": [
         {
           "name": "虎扑足球资讯",
-          "type": "媒体",
+          "type": "网站",
           "url": "https://bbs.hupu.com/644389306.html"
         },
         {
           "name": "虎扑足球资讯（城超冠军盘点）",
-          "type": "媒体",
+          "type": "网站",
           "url": "https://bbs.hupu.com/644392517.html"
         }
       ]
@@ -2168,12 +2168,12 @@
       "sources": [
         {
           "name": "虎扑足球资讯（转微博）",
-          "type": "媒体",
+          "type": "网站",
           "url": "https://bbs.hupu.com/644393688.html"
         },
         {
           "name": "虎扑中国足球区（万项妈妈感谢湖北帖）",
-          "type": "媒体",
+          "type": "网站",
           "url": "https://bbs.hupu.com/644384824.html"
         },
         {
@@ -2224,7 +2224,7 @@
       "sources": [
         {
           "name": "虎扑足球资讯（转首尔体育）",
-          "type": "媒体",
+          "type": "网站",
           "url": "https://bbs.hupu.com/644353018.html"
         },
         {
@@ -2270,7 +2270,7 @@
       "sources": [
         {
           "name": "直播吧",
-          "type": "媒体",
+          "type": "网站",
           "url": "https://news.zhibo8.com/zuqiu/2026-12-01/6b0ec44d9cd51native.htm"
         },
         {
@@ -2331,12 +2331,12 @@
       "sources": [
         {
           "name": "直播吧",
-          "type": "媒体",
+          "type": "网站",
           "url": "https://news.zhibo8.com/zuqiu/2026-12-02/6b0fd9c233f35native.htm"
         },
         {
           "name": "虎扑足球资讯",
-          "type": "媒体",
+          "type": "网站",
           "url": "https://bbs.hupu.com/644371099.html"
         },
         {
@@ -2387,12 +2387,12 @@
       "sources": [
         {
           "name": "虎扑足球资讯（博主消息）",
-          "type": "媒体",
+          "type": "网站",
           "url": "https://bbs.hupu.com/644387009.html"
         },
         {
           "name": "虎扑足球资讯（转体坛）",
-          "type": "媒体",
+          "type": "网站",
           "url": "https://bbs.hupu.com/644368879.html"
         },
         {
@@ -2433,12 +2433,12 @@
       "sources": [
         {
           "name": "直播吧（转体坛周报）",
-          "type": "媒体",
+          "type": "网站",
           "url": "https://news.zhibo8.com/zuqiu/2026-12-03/6b1134964239dnative.htm"
         },
         {
           "name": "虎扑足球资讯（转中东报）",
-          "type": "媒体",
+          "type": "网站",
           "url": "https://bbs.hupu.com/644334033.html"
         },
         {
@@ -2484,7 +2484,7 @@
       "sources": [
         {
           "name": "虎扑足球资讯（转Sort Snak）",
-          "type": "媒体",
+          "type": "网站",
           "url": "https://bbs.hupu.com/644385214.html"
         }
       ]
@@ -2529,7 +2529,7 @@
       "sources": [
         {
           "name": "虎扑足球资讯",
-          "type": "媒体",
+          "type": "网站",
           "url": "https://bbs.hupu.com/644388568.html"
         }
       ]
@@ -2575,12 +2575,12 @@
       "sources": [
         {
           "name": "虎扑中国足球区",
-          "type": "媒体",
+          "type": "网站",
           "url": "https://bbs.hupu.com/644378403.html"
         },
         {
           "name": "虎扑中国足球区（董路是敌我矛盾帖）",
-          "type": "媒体",
+          "type": "网站",
           "url": "https://bbs.hupu.com/644380823.html"
         }
       ]
@@ -2691,7 +2691,7 @@
         {
           "name": "Yardbarker",
           "url": "https://www.yardbarker.com/soccer/articles/cassano_juventus_are_poor_and_need_a_new_manager_neymar_is_far_better_than_cristiano_ronaldo/s1_17790_44645519",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -2732,7 +2732,7 @@
         {
           "name": "LiveScore",
           "url": "https://www.livescore.com/en/news/football/copa-america/pazzini-why-argentinas-no10-should-go-to-lautaro-not-nico-paz-goal/",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -2772,7 +2772,7 @@
         {
           "name": "MensXP",
           "url": "https://www.mensxp.com/amp/sports/football/186967-will-nico-paz-succeed-lionel-messi-in-arg-no-10-jersey-esp-legend-gives-honest-take.html",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -2812,7 +2812,7 @@
         {
           "name": "AllFootball",
           "url": "https://m.allfootballapp.com/amp/news/Headline/39I-won-Champions-League-and-Premier-League-%E2%80%93-I-know-who-the-greatest-player-ever-is39/3842259",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -2847,7 +2847,7 @@
         {
           "name": "AllFootball",
           "url": "https://m.allfootballapp.com/amp/news/Headline/%E2%80%98Not-Cristiano-Ronaldo%E2%80%99-Karim-Benzema-makes-shock-GOAT-pick/3765447",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -2897,12 +2897,12 @@
         {
           "name": "AllFootball",
           "url": "https://m.allfootballapp.com/amp/news/All/Messi-Man-marking-doesnt-bother-me-I-get-more-annoyed-when-I-play-bad/2185038",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "SportBible",
           "url": "https://www.sportbible.com/football/football-news/lionel-messi-toughest-opponent-argentina-843107-20231108",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -2947,7 +2947,7 @@
         {
           "name": "AllFootball",
           "url": "https://m.allfootballapp.com/amp/news/EPL/Messi-is-tougher-to-face-than-Ronaldo-says-ex-Man-City-defender/2017964",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -3222,7 +3222,7 @@
         {
           "name": "Yardbarker",
           "url": "https://www.yardbarker.com/soccer/articles/hes_on_a_yellow_and_i_know_what_i_have_to_do_referees_words_before_bellingham_red_card_revealed/s1_17790_44645578",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "TNT Sports",
@@ -3307,7 +3307,7 @@
         {
           "name": "RMC Sport（原始）",
           "url": "https://www.youtube.com/watch?v=tThDwHFo8yc",
-          "type": "原始"
+          "type": "视频"
         }
       ]
     },
@@ -3336,12 +3336,12 @@
         {
           "name": "World Soccer Talk",
           "url": "https://worldsoccertalk.com/amp/news/vinicius-junior-reaches-130-goals-for-real-madrid-how-far-is-he-from-cristiano-ronaldos-record/",
-          "type": "媒体"
+          "type": "网站"
         },
         {
           "name": "Sports Mole",
           "url": "https://www.sportsmole.co.uk/football/real-madrid/race-for-the-la-liga-title/feature/a-redeeming-success-spanish-media-hail-vinicius-as-brazilian-excels-in-real-madrid-win_610394.html",
-          "type": "媒体"
+          "type": "网站"
         }
       ]
     },
@@ -3401,7 +3401,7 @@
         },
         {
           "name": "直播吧（蒙哥马利合同澄清）",
-          "type": "媒体",
+          "type": "网站",
           "url": "https://news.zhibo8.com/zuqiu/2026-11-30/6b0d255007c08native.htm"
         }
       ]
@@ -3442,12 +3442,12 @@
       "sources": [
         {
           "name": "懂球帝",
-          "type": "媒体",
+          "type": "网站",
           "url": "https://pc.dongqiudi.com/articles/6627353.html"
         },
         {
           "name": "懂球帝（英博0国脚热议）",
-          "type": "媒体",
+          "type": "网站",
           "url": "https://pc.dongqiudi.com/articles/6635743.html"
         }
       ]
@@ -3492,7 +3492,7 @@
       "sources": [
         {
           "name": "虎扑足球资讯",
-          "type": "媒体",
+          "type": "网站",
           "url": "https://bbs.hupu.com/644354402.html"
         }
       ]
@@ -3547,12 +3547,12 @@
       "sources": [
         {
           "name": "虎扑足球资讯（转抖音）",
-          "type": "媒体",
+          "type": "网站",
           "url": "https://bbs.hupu.com/644360432.html"
         },
         {
           "name": "直播吧球迷宝",
-          "type": "媒体",
+          "type": "网站",
           "url": "https://qmb.zhibo8.com/news/web/zuqiu/2026-12-02/6b0f7e977f0ddnative.htm"
         },
         {
