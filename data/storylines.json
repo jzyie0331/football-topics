@@ -1,87 +1,99 @@
 {
-  "updated": "2026-12-03 19:22",
-  "lines": [
-    {
-      "name": "C罗退出国家队",
-      "status": "进行中",
-      "since": "2026-11-05",
-      "keywords_en": [
-        "Ronaldo Portugal retirement",
-        "Jorge Jesus Ronaldo",
-        "Ronaldo farewell match Portugal"
-      ],
-      "summary": "C罗11月5日宣布退出葡萄牙国家队，和主帅热苏斯的矛盾公开化。12月3日热苏斯再谈此事称本以为他会回来、不为其离开感到内疚，内马尔同节目反驳热苏斯称其从没当面说自己在新月结束了。",
-      "last_update": "2026-12-03"
-    },
-    {
-      "name": "C罗千球",
-      "status": "进行中",
-      "since": "2026-11-01",
-      "keywords_en": [
-        "Ronaldo 1000 goals",
-        "Ronaldo 1000th goal",
-        "Al Nassr Ronaldo goals"
-      ],
-      "summary": "C罗生涯进球更新至987球距千球差13球，12月至少6场比赛需场均2球才能年内达标；计数存1球争议，沙特联赛记982球、Opta记981球，分歧在对费萨里头球归属。",
-      "last_update": "2026-12-03"
-    },
-    {
-      "name": "梅西去向和退役",
-      "status": "进行中",
-      "since": "2026-11-01",
-      "keywords_en": [
-        "Messi retirement",
-        "Messi Barcelona return",
-        "Messi Newell's",
-        "Messi Inter Miami contract"
-      ],
-      "summary": "梅西2026年41球21助收官、连续三年入选MLS最佳阵容并连夺金靴；罗马诺否认租借纽维尔传闻称无任何谈判、可能留迈阿密超过2028年；尼科·帕斯接班与阿根廷10号归属引发卡萨诺、帕齐尼、法布雷加斯连环表态。",
-      "last_update": "2026-12-03"
-    },
-    {
-      "name": "迷你罗进利雅得胜利一线队",
-      "status": "进行中",
-      "since": "2026-11-24",
-      "keywords_en": [
-        "Cristiano Ronaldo Jr Al Nassr first team",
-        "Ronaldo Jr"
-      ],
-      "summary": "迷你罗凭U17对吉达联合梅开二度获一线队训练机会，波斯特科格鲁称C罗看儿子训练罕见紧张；罗马诺澄清父子同日到训练基地但未同堂训练，称父子同场是两人真正希望促成的事。",
-      "last_update": "2026-12-03"
-    },
-    {
-      "name": "特维斯告别赛梅罗同队",
-      "status": "进行中",
-      "since": "2026-11-26",
-      "keywords_en": [
-        "Tevez farewell match Messi Ronaldo"
-      ],
-      "summary": "特维斯12月20日告别赛梅西已确认，C罗回复需先获利雅得胜利许可、请给他时间且想等到最后时刻，当天利雅得胜利有沙特超级杯半决赛；特维斯公布17日晚宴、18日回贫民窟小比赛、20日正赛三日行程，并回忆梅西训练预告进两球。",
-      "last_update": "2026-12-03"
-    },
-    {
-      "name": "U17国足流量争议",
-      "status": "进行中",
-      "since": "2026-12-03",
-      "keywords_en": [
-        "China U17 World Cup",
-        "Wan Xiang",
-        "Dong Lu"
-      ],
-      "summary": "U17国足世界杯止步32强后凌晨抵沪解散，浮嶋敏去留无官方说法；万项母亲发文感谢星辉又晒辱骂私信，董路力挺、李璇声援、袁甲谈流量弊大于利，青训流量与网暴争议持续发酵。",
-      "last_update": "2026-12-03"
-    },
-    {
-      "name": "曼联保级危机",
-      "status": "进行中",
-      "since": "2026-12-02",
-      "keywords_en": [
-        "Manchester United relegation",
-        "Pochettino Manchester United",
-        "Luke Shaw Yoro"
-      ],
-      "summary": "曼联联赛11轮不胜排名倒数第二、波切蒂诺三连败，卢克·肖赛后点名防线跟人规则，B费与第四官员争吵登微博体育榜，贝克汉姆等名宿谈曼联困境，降级连锁危机被热议。",
-      "last_update": "2026-12-03"
-    }
-  ]
+ "updated": "2026-12-03 22:55",
+ "lines": [
+  {
+   "name": "C罗退出国家队",
+   "status": "进行中",
+   "since": "2026-11-05",
+   "keywords_en": [
+    "Ronaldo Portugal retirement",
+    "Jorge Jesus Ronaldo",
+    "Ronaldo farewell match Portugal"
+   ],
+   "summary": "C罗11月5日宣布退出葡萄牙国家队，和主帅热苏斯的矛盾公开化。12月3日热苏斯再谈此事称本以为他会回来、不为其离开感到内疚，内马尔同节目反驳热苏斯称其从没当面说自己在新月结束了。",
+   "last_update": "2026-12-03"
+  },
+  {
+   "name": "C罗千球",
+   "status": "进行中",
+   "since": "2026-11-01",
+   "keywords_en": [
+    "Ronaldo 1000 goals",
+    "Ronaldo 1000th goal",
+    "Al Nassr Ronaldo goals"
+   ],
+   "summary": "C罗生涯进球更新至987球距千球差13球，12月至少6场比赛需场均2球才能年内达标；计数存1球争议，沙特联赛记982球、Opta记981球，分歧在对费萨里头球归属。",
+   "last_update": "2026-12-03"
+  },
+  {
+   "name": "梅西去向和退役",
+   "status": "进行中",
+   "since": "2026-11-01",
+   "keywords_en": [
+    "Messi retirement",
+    "Messi Barcelona return",
+    "Messi Newell's",
+    "Messi Inter Miami contract"
+   ],
+   "summary": "梅西2026年41球21助收官、连续三年入选MLS最佳阵容并连夺金靴；罗马诺否认租借纽维尔传闻称无任何谈判、可能留迈阿密超过2028年；尼科·帕斯接班与阿根廷10号归属引发卡萨诺、帕齐尼、法布雷加斯连环表态。",
+   "last_update": "2026-12-03"
+  },
+  {
+   "name": "迷你罗进利雅得胜利一线队",
+   "status": "进行中",
+   "since": "2026-11-24",
+   "keywords_en": [
+    "Cristiano Ronaldo Jr Al Nassr first team",
+    "Ronaldo Jr"
+   ],
+   "summary": "迷你罗凭U17对吉达联合梅开二度获一线队训练机会，波斯特科格鲁称C罗看儿子训练罕见紧张；罗马诺澄清父子同日到训练基地但未同堂训练，称父子同场是两人真正希望促成的事。",
+   "last_update": "2026-12-03"
+  },
+  {
+   "name": "特维斯告别赛梅罗同队",
+   "status": "进行中",
+   "since": "2026-11-26",
+   "keywords_en": [
+    "Tevez farewell match Messi Ronaldo"
+   ],
+   "summary": "特维斯12月20日告别赛梅西已确认，C罗回复需先获利雅得胜利许可、请给他时间且想等到最后时刻，当天利雅得胜利有沙特超级杯半决赛；特维斯公布17日晚宴、18日回贫民窟小比赛、20日正赛三日行程，并回忆梅西训练预告进两球。",
+   "last_update": "2026-12-03"
+  },
+  {
+   "name": "U17国足流量争议",
+   "status": "进行中",
+   "since": "2026-12-03",
+   "keywords_en": [
+    "China U17 World Cup",
+    "Wan Xiang",
+    "Dong Lu"
+   ],
+   "summary": "U17国足世界杯止步32强后凌晨抵沪解散，浮嶋敏去留无官方说法；万项母亲发文感谢星辉又晒辱骂私信，董路力挺、李璇声援、袁甲谈流量弊大于利，青训流量与网暴争议持续发酵。",
+   "last_update": "2026-12-03"
+  },
+  {
+   "name": "曼联保级危机",
+   "status": "进行中",
+   "since": "2026-12-02",
+   "keywords_en": [
+    "Manchester United relegation",
+    "Pochettino Manchester United",
+    "Luke Shaw Yoro"
+   ],
+   "summary": "曼联联赛11轮不胜排名倒数第二、波切蒂诺三连败，卢克·肖赛后点名防线跟人规则，B费与第四官员争吵登微博体育榜，贝克汉姆等名宿谈曼联困境，降级连锁危机被热议。",
+   "last_update": "2026-12-03"
+  },
+  {
+   "name": "贝林厄姆红牌风波",
+   "status": "进行中",
+   "since": "2026-11-30",
+   "keywords_en": [
+    "Bellingham red card",
+    "Bellingham appeal",
+    "Bellingham ban"
+   ],
+   "summary": "贝林厄姆红牌判罚争议持续发酵，上诉被驳回后仍有球员、教练与媒体发声，12-03 仍有 3 条素材挂此线",
+   "last_update": "2026-12-03"
+  }
+ ]
 }
