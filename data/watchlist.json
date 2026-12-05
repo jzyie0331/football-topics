@@ -1,122 +1,134 @@
 {
- "updated": "2026-12-04 08:40",
- "sites": [
-  "World Soccer Talk",
-  "Sportskeeda",
-  "Yardbarker",
-  "GiveMeSport",
-  "SportBible",
-  "Football365",
-  "LiveScore",
-  "OneFootball",
-  "AllFootball",
-  "Reuters",
-  "TNT Sports",
-  "theScore",
-  "SoccerNews",
-  "Sports Illustrated",
-  "Sky Sports",
-  "Opta",
-  "ESPN"
- ],
- "local_media": {
-  "C罗": [
-   "A Bola",
-   "Record",
-   "O Jogo",
-   "Arab News",
-   "利雅得胜利官网"
+  "updated": "2026-12-05 08:50",
+  "sites": [
+    "World Soccer Talk",
+    "Sportskeeda",
+    "Yardbarker",
+    "GiveMeSport",
+    "SportBible",
+    "Football365",
+    "LiveScore",
+    "OneFootball",
+    "AllFootball",
+    "Reuters",
+    "TNT Sports",
+    "theScore",
+    "SoccerNews",
+    "Sports Illustrated",
+    "Sky Sports",
+    "Opta",
+    "ESPN",
+    "BuliNews",
+    "TEAMtalk"
   ],
-  "梅西": [
-   "Olé",
-   "TyC Sports",
-   "Clarín",
-   "MLS官网",
-   "ESPN FC"
+  "local_media": {
+    "C罗": [
+      "A Bola",
+      "Record",
+      "O Jogo",
+      "Arab News",
+      "利雅得胜利官网",
+      "沙特联赛官网"
+    ],
+    "梅西": [
+      "Olé",
+      "TyC Sports",
+      "Clarín",
+      "MLS官网",
+      "ESPN FC"
+    ],
+    "巴西": [
+      "ge.globo",
+      "UOL Esporte"
+    ],
+    "西甲": [
+      "Marca",
+      "AS",
+      "Mundo Deportivo",
+      "Sport"
+    ],
+    "英超": [
+      "BBC Sport",
+      "Sky Sports",
+      "talkSPORT"
+    ]
+  },
+  "weibo": [
+    "梅西超话",
+    "C罗超话",
+    "微博热搜·体育"
   ],
-  "巴西": [
-   "ge.globo",
-   "UOL Esporte"
+  "weibo_accounts": [
+    {
+      "name": "朵咩多咩",
+      "side": "梅西",
+      "note": "梅西超话高频搬运特维斯、艾马尔等谈梅西片段"
+    },
+    {
+      "name": "家里有八个金球",
+      "side": "梅西",
+      "note": "梅西超话搬运嘉宾名单、考古帖与斯卡洛尼表态"
+    },
+    {
+      "name": "迈阿密国际守梅者",
+      "side": "梅西",
+      "note": "搬运佩德里、帕雷德斯谈梅西与梅西年度数据"
+    },
+    {
+      "name": "_FirstSnow",
+      "side": "C罗",
+      "note": "C罗超话搬运迷你罗、马里亚诺等C罗相关帖，互动高"
+    },
+    {
+      "name": "鸡蛋糕说球Sean",
+      "side": "C罗",
+      "note": "C罗超话搬运卡瓦尼让号等语录帖并评曼联处境"
+    },
+    {
+      "name": "小李蹦蹦跶",
+      "side": "C罗",
+      "note": "搬运范德萨等曼联旧将回忆C罗训练"
+    },
+    {
+      "name": "大哥登硬额",
+      "side": "中国足球",
+      "note": "万项培养归属争议高互动帖，单帖评论261"
+    },
+    {
+      "name": "梨视频",
+      "side": "C罗",
+      "note": "12月5日C罗千球表态帖首发搬运，标注直播吧来源"
+    }
   ],
-  "西甲": [
-   "Marca",
-   "AS",
-   "Mundo Deportivo",
-   "Sport"
+  "cn_commentators": [
+    "董路",
+    "黄健翔",
+    "李毅",
+    "徐亮",
+    "范志毅",
+    "李璇",
+    "袁甲",
+    "詹俊"
   ],
-  "英超": [
-   "BBC Sport",
-   "Sky Sports",
-   "talkSPORT"
+  "shows": [
+    "Romario TV",
+    "Stick to Football",
+    "The Overlap",
+    "Rio Ferdinand Presents",
+    "The Wayne Rooney Show",
+    "Podpah",
+    "Abre Aspas",
+    "Viva el Futbol",
+    "The Football Dugout",
+    "Davoo Xeneize直播",
+    "Os Donos da Bola（Band）",
+    "Cronache di Spogliatoio"
+  ],
+  "other": [
+    "Reddit r/soccer",
+    "今日头条体育频道",
+    "懂球帝",
+    "直播吧",
+    "虎扑足球区"
   ]
- },
- "weibo": [
-  "梅西超话",
-  "C罗超话",
-  "微博热搜·体育"
- ],
- "weibo_accounts": [
-  {
-   "name": "朵咩多咩",
-   "side": "梅西",
-   "note": "梅西超话高频搬运特维斯、艾马尔等谈梅西片段"
-  },
-  {
-   "name": "家里有八个金球",
-   "side": "梅西",
-   "note": "梅西超话搬运嘉宾名单、考古帖与斯卡洛尼表态"
-  },
-  {
-   "name": "迈阿密国际守梅者",
-   "side": "梅西",
-   "note": "搬运佩德里、帕雷德斯谈梅西与梅西年度数据"
-  },
-  {
-   "name": "_FirstSnow",
-   "side": "C罗",
-   "note": "C罗超话搬运迷你罗、马里亚诺等C罗相关帖，互动高"
-  },
-  {
-   "name": "鸡蛋糕说球Sean",
-   "side": "C罗",
-   "note": "C罗超话搬运卡瓦尼让号等语录帖并评曼联处境"
-  },
-  {
-   "name": "小李蹦蹦跶",
-   "side": "C罗",
-   "note": "搬运范德萨等曼联旧将回忆C罗训练"
-  },
-  {
-   "name": "大哥登硬额",
-   "side": "中国足球",
-   "note": "万项培养归属争议高互动帖，单帖评论261"
-  }
- ],
- "cn_commentators": [
-  "董路",
-  "黄健翔",
-  "李毅",
-  "徐亮",
-  "范志毅",
-  "李璇",
-  "袁甲",
-  "詹俊"
- ],
- "shows": [
-  "Romario TV",
-  "Stick to Football",
-  "The Overlap",
-  "Rio Ferdinand Presents",
-  "The Wayne Rooney Show",
-  "Podpah",
-  "Abre Aspas",
-  "Viva el Futbol"
- ],
- "other": [
-  "Reddit r/soccer",
-  "今日头条体育频道",
-  "懂球帝",
-  "直播吧",
-  "虎扑足球区"
- ]
 }
