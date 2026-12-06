@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 08:50",
+  "updated": "2026-12-06 08:30",
   "sites": [
     "World Soccer Talk",
     "Sportskeeda",
@@ -19,7 +19,15 @@
     "Opta",
     "ESPN",
     "BuliNews",
-    "TEAMtalk"
+    "TEAMtalk",
+    "El Gol Digital",
+    "Madrid Universal",
+    "LowKickMMA（MMA站，跨界评价来源）",
+    "El Hasel",
+    "PGX",
+    "Football Italia",
+    "Futebol Interior",
+    "Master FM"
   ],
   "local_media": {
     "C罗": [
@@ -98,6 +106,61 @@
       "name": "梨视频",
       "side": "C罗",
       "note": "12月5日C罗千球表态帖首发搬运，标注直播吧来源"
+    },
+    {
+      "name": "rrmm1218",
+      "side": "梅西",
+      "note": "搬运瓜迪奥拉谈梅西采访片段"
+    },
+    {
+      "name": "英国足球那点事",
+      "side": "通用",
+      "note": "C罗让奖、赵松源巴萨、B费、曼联延期、内马尔慈善赛多条高互动搬运"
+    },
+    {
+      "name": "稀盐酸青训频道",
+      "side": "中国足球",
+      "note": "赵松源巴萨帖评180"
+    },
+    {
+      "name": "萨村小推",
+      "side": "中国足球",
+      "note": "巴萨与赵松源转述"
+    },
+    {
+      "name": "苗原Mark",
+      "side": "中国足球",
+      "note": "斋藤翔、李昊相关搬运"
+    },
+    {
+      "name": "谭飞",
+      "side": "中国足球",
+      "note": "名嘴，讽刺日本足球帖评230"
+    },
+    {
+      "name": "台湾小妹在南京",
+      "side": "梅西",
+      "note": "梅西侧搬运"
+    },
+    {
+      "name": "八座金球小神龙",
+      "side": "梅西",
+      "note": "梅西侧搬运"
+    },
+    {
+      "name": "Ronnie君",
+      "side": "C罗",
+      "note": "C罗侧搬运，让奖帖评15"
+    },
+    {
+      "name": "牛师傅Goat",
+      "side": "C罗",
+      "note": "C罗侧搬运"
+    },
+    {
+      "name": "云层里有小星星",
+      "side": "C罗",
+      "note": "C罗侧搬运"
     }
   ],
   "cn_commentators": [
@@ -108,7 +171,8 @@
     "范志毅",
     "李璇",
     "袁甲",
-    "詹俊"
+    "詹俊",
+    "谭飞"
   ],
   "shows": [
     "Romario TV",
@@ -122,7 +186,8 @@
     "The Football Dugout",
     "Davoo Xeneize直播",
     "Os Donos da Bola（Band）",
-    "Cronache di Spogliatoio"
+    "Cronache di Spogliatoio",
+    "PGX"
   ],
   "other": [
     "Reddit r/soccer",
