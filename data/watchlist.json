@@ -1,199 +1,230 @@
 {
-  "updated": "2026-12-06 08:30",
-  "sites": [
-    "World Soccer Talk",
-    "Sportskeeda",
-    "Yardbarker",
-    "GiveMeSport",
-    "SportBible",
-    "Football365",
-    "LiveScore",
-    "OneFootball",
-    "AllFootball",
-    "Reuters",
-    "TNT Sports",
-    "theScore",
-    "SoccerNews",
-    "Sports Illustrated",
-    "Sky Sports",
-    "Opta",
-    "ESPN",
-    "BuliNews",
-    "TEAMtalk",
-    "El Gol Digital",
-    "Madrid Universal",
-    "LowKickMMA（MMA站，跨界评价来源）",
-    "El Hasel",
-    "PGX",
-    "Football Italia",
-    "Futebol Interior",
-    "Master FM"
+ "updated": "2026-12-07 08:30",
+ "sites": [
+  "World Soccer Talk",
+  "Sportskeeda",
+  "Yardbarker",
+  "GiveMeSport",
+  "SportBible",
+  "Football365",
+  "LiveScore",
+  "OneFootball",
+  "AllFootball",
+  "Reuters",
+  "TNT Sports",
+  "theScore",
+  "SoccerNews",
+  "Sports Illustrated",
+  "Sky Sports",
+  "Opta",
+  "ESPN",
+  "BuliNews",
+  "TEAMtalk",
+  "El Gol Digital",
+  "Madrid Universal",
+  "LowKickMMA（MMA站，跨界评价来源）",
+  "El Hasel",
+  "PGX",
+  "Football Italia",
+  "Futebol Interior",
+  "Master FM",
+  "Cadena SER",
+  "Particle",
+  "Syria Scores",
+  "El País",
+  "Football Presse"
+ ],
+ "local_media": {
+  "C罗": [
+   "A Bola",
+   "Record",
+   "O Jogo",
+   "Arab News",
+   "利雅得胜利官网",
+   "沙特联赛官网"
   ],
-  "local_media": {
-    "C罗": [
-      "A Bola",
-      "Record",
-      "O Jogo",
-      "Arab News",
-      "利雅得胜利官网",
-      "沙特联赛官网"
-    ],
-    "梅西": [
-      "Olé",
-      "TyC Sports",
-      "Clarín",
-      "MLS官网",
-      "ESPN FC"
-    ],
-    "巴西": [
-      "ge.globo",
-      "UOL Esporte"
-    ],
-    "西甲": [
-      "Marca",
-      "AS",
-      "Mundo Deportivo",
-      "Sport"
-    ],
-    "英超": [
-      "BBC Sport",
-      "Sky Sports",
-      "talkSPORT"
-    ]
-  },
-  "weibo": [
-    "梅西超话",
-    "C罗超话",
-    "微博热搜·体育"
+  "梅西": [
+   "Olé",
+   "TyC Sports",
+   "Clarín",
+   "MLS官网",
+   "ESPN FC"
   ],
-  "weibo_accounts": [
-    {
-      "name": "朵咩多咩",
-      "side": "梅西",
-      "note": "梅西超话高频搬运特维斯、艾马尔等谈梅西片段"
-    },
-    {
-      "name": "家里有八个金球",
-      "side": "梅西",
-      "note": "梅西超话搬运嘉宾名单、考古帖与斯卡洛尼表态"
-    },
-    {
-      "name": "迈阿密国际守梅者",
-      "side": "梅西",
-      "note": "搬运佩德里、帕雷德斯谈梅西与梅西年度数据"
-    },
-    {
-      "name": "_FirstSnow",
-      "side": "C罗",
-      "note": "C罗超话搬运迷你罗、马里亚诺等C罗相关帖，互动高"
-    },
-    {
-      "name": "鸡蛋糕说球Sean",
-      "side": "C罗",
-      "note": "C罗超话搬运卡瓦尼让号等语录帖并评曼联处境"
-    },
-    {
-      "name": "小李蹦蹦跶",
-      "side": "C罗",
-      "note": "搬运范德萨等曼联旧将回忆C罗训练"
-    },
-    {
-      "name": "大哥登硬额",
-      "side": "中国足球",
-      "note": "万项培养归属争议高互动帖，单帖评论261"
-    },
-    {
-      "name": "梨视频",
-      "side": "C罗",
-      "note": "12月5日C罗千球表态帖首发搬运，标注直播吧来源"
-    },
-    {
-      "name": "rrmm1218",
-      "side": "梅西",
-      "note": "搬运瓜迪奥拉谈梅西采访片段"
-    },
-    {
-      "name": "英国足球那点事",
-      "side": "通用",
-      "note": "C罗让奖、赵松源巴萨、B费、曼联延期、内马尔慈善赛多条高互动搬运"
-    },
-    {
-      "name": "稀盐酸青训频道",
-      "side": "中国足球",
-      "note": "赵松源巴萨帖评180"
-    },
-    {
-      "name": "萨村小推",
-      "side": "中国足球",
-      "note": "巴萨与赵松源转述"
-    },
-    {
-      "name": "苗原Mark",
-      "side": "中国足球",
-      "note": "斋藤翔、李昊相关搬运"
-    },
-    {
-      "name": "谭飞",
-      "side": "中国足球",
-      "note": "名嘴，讽刺日本足球帖评230"
-    },
-    {
-      "name": "台湾小妹在南京",
-      "side": "梅西",
-      "note": "梅西侧搬运"
-    },
-    {
-      "name": "八座金球小神龙",
-      "side": "梅西",
-      "note": "梅西侧搬运"
-    },
-    {
-      "name": "Ronnie君",
-      "side": "C罗",
-      "note": "C罗侧搬运，让奖帖评15"
-    },
-    {
-      "name": "牛师傅Goat",
-      "side": "C罗",
-      "note": "C罗侧搬运"
-    },
-    {
-      "name": "云层里有小星星",
-      "side": "C罗",
-      "note": "C罗侧搬运"
-    }
+  "巴西": [
+   "ge.globo",
+   "UOL Esporte"
   ],
-  "cn_commentators": [
-    "董路",
-    "黄健翔",
-    "李毅",
-    "徐亮",
-    "范志毅",
-    "李璇",
-    "袁甲",
-    "詹俊",
-    "谭飞"
+  "西甲": [
+   "Marca",
+   "AS",
+   "Mundo Deportivo",
+   "Sport"
   ],
-  "shows": [
-    "Romario TV",
-    "Stick to Football",
-    "The Overlap",
-    "Rio Ferdinand Presents",
-    "The Wayne Rooney Show",
-    "Podpah",
-    "Abre Aspas",
-    "Viva el Futbol",
-    "The Football Dugout",
-    "Davoo Xeneize直播",
-    "Os Donos da Bola（Band）",
-    "Cronache di Spogliatoio",
-    "PGX"
-  ],
-  "other": [
-    "Reddit r/soccer",
-    "今日头条体育频道",
-    "懂球帝",
-    "直播吧",
-    "虎扑足球区"
+  "英超": [
+   "BBC Sport",
+   "Sky Sports",
+   "talkSPORT"
   ]
+ },
+ "weibo": [
+  "梅西超话",
+  "C罗超话",
+  "微博热搜·体育"
+ ],
+ "weibo_accounts": [
+  {
+   "name": "朵咩多咩",
+   "side": "梅西",
+   "note": "梅西超话高频搬运特维斯、艾马尔等谈梅西片段"
+  },
+  {
+   "name": "家里有八个金球",
+   "side": "梅西",
+   "note": "梅西超话搬运嘉宾名单、考古帖与斯卡洛尼表态"
+  },
+  {
+   "name": "迈阿密国际守梅者",
+   "side": "梅西",
+   "note": "搬运佩德里、帕雷德斯谈梅西与梅西年度数据"
+  },
+  {
+   "name": "_FirstSnow",
+   "side": "C罗",
+   "note": "C罗超话搬运迷你罗、马里亚诺等C罗相关帖，互动高"
+  },
+  {
+   "name": "鸡蛋糕说球Sean",
+   "side": "C罗",
+   "note": "C罗超话搬运卡瓦尼让号等语录帖并评曼联处境"
+  },
+  {
+   "name": "小李蹦蹦跶",
+   "side": "C罗",
+   "note": "搬运范德萨等曼联旧将回忆C罗训练"
+  },
+  {
+   "name": "大哥登硬额",
+   "side": "中国足球",
+   "note": "万项培养归属争议高互动帖，单帖评论261"
+  },
+  {
+   "name": "梨视频",
+   "side": "C罗",
+   "note": "12月5日C罗千球表态帖首发搬运，标注直播吧来源"
+  },
+  {
+   "name": "rrmm1218",
+   "side": "梅西",
+   "note": "搬运瓜迪奥拉谈梅西采访片段"
+  },
+  {
+   "name": "英国足球那点事",
+   "side": "通用",
+   "note": "C罗让奖、赵松源巴萨、B费、曼联延期、内马尔慈善赛多条高互动搬运"
+  },
+  {
+   "name": "稀盐酸青训频道",
+   "side": "中国足球",
+   "note": "赵松源巴萨帖评180"
+  },
+  {
+   "name": "萨村小推",
+   "side": "中国足球",
+   "note": "巴萨与赵松源转述"
+  },
+  {
+   "name": "苗原Mark",
+   "side": "中国足球",
+   "note": "斋藤翔、李昊相关搬运"
+  },
+  {
+   "name": "谭飞",
+   "side": "中国足球",
+   "note": "名嘴，讽刺日本足球帖评230"
+  },
+  {
+   "name": "台湾小妹在南京",
+   "side": "梅西",
+   "note": "梅西侧搬运"
+  },
+  {
+   "name": "八座金球小神龙",
+   "side": "梅西",
+   "note": "梅西侧搬运"
+  },
+  {
+   "name": "Ronnie君",
+   "side": "C罗",
+   "note": "C罗侧搬运，让奖帖评15"
+  },
+  {
+   "name": "牛师傅Goat",
+   "side": "C罗",
+   "note": "C罗侧搬运"
+  },
+  {
+   "name": "云层里有小星星",
+   "side": "C罗",
+   "note": "C罗侧搬运"
+  },
+  {
+   "name": "欧洲足球记录者",
+   "side": "梅西",
+   "note": "12月6日伊瓜因谈梅西语录帖评论237，体育大号"
+  },
+  {
+   "name": "草莓糯糯麻薯7",
+   "side": "C罗",
+   "note": "C罗超话搬运对库迪西亚赛前讲话"
+  },
+  {
+   "name": "今生只恋伯纳乌",
+   "side": "国际足球",
+   "note": "皇马侧🚨搬运穆里尼奥赛后语录，赛后1至2小时内连发"
+  },
+  {
+   "name": "皇马球迷语录",
+   "side": "国际足球",
+   "note": "搬运RMTV语录与皇马争议帖"
+  },
+  {
+   "name": "老方有腔调",
+   "side": "中国足球",
+   "note": "董路账号话题高评论转发帖"
+  }
+ ],
+ "cn_commentators": [
+  "董路",
+  "黄健翔",
+  "李毅",
+  "徐亮",
+  "范志毅",
+  "李璇",
+  "袁甲",
+  "詹俊",
+  "谭飞"
+ ],
+ "shows": [
+  "Romario TV",
+  "Stick to Football",
+  "The Overlap",
+  "Rio Ferdinand Presents",
+  "The Wayne Rooney Show",
+  "Podpah",
+  "Abre Aspas",
+  "Viva el Futbol",
+  "The Football Dugout",
+  "Davoo Xeneize直播",
+  "Os Donos da Bola（Band）",
+  "Cronache di Spogliatoio",
+  "PGX",
+  "Entre Césped y Pelotas"
+ ],
+ "other": [
+  "Reddit r/soccer",
+  "今日头条体育频道",
+  "懂球帝",
+  "直播吧",
+  "虎扑足球区"
+ ]
 }
