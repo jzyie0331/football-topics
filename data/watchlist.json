@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 08:30",
+ "updated": "2026-12-08 08:30",
  "sites": [
   "World Soccer Talk",
   "Sportskeeda",
@@ -32,7 +32,9 @@
   "Particle",
   "Syria Scores",
   "El País",
-  "Football Presse"
+  "Football Presse",
+  "Bold.dk",
+  "EuropeSays"
  ],
  "local_media": {
   "C罗": [
@@ -191,6 +193,21 @@
    "name": "老方有腔调",
    "side": "中国足球",
    "note": "董路账号话题高评论转发帖"
+  },
+  {
+   "name": "Messifanobserver",
+   "side": "梅西",
+   "note": "12月7日梅西超话高频搬运，单帖评论49"
+  },
+  {
+   "name": "海港吧",
+   "side": "中国足球",
+   "note": "海港夺冠帖评论102，足协杯后续讨论"
+  },
+  {
+   "name": "小小董叔",
+   "side": "中国足球",
+   "note": "董路回应被禁关注帖评论167"
   }
  ],
  "cn_commentators": [
