@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 08:30",
+ "updated": "2026-12-09 08:40",
  "sites": [
   "World Soccer Talk",
   "Sportskeeda",
@@ -34,7 +34,9 @@
   "El País",
   "Football Presse",
   "Bold.dk",
-  "EuropeSays"
+  "EuropeSays",
+  "Soccerway",
+  "SuperSport"
  ],
  "local_media": {
   "C罗": [
@@ -208,6 +210,16 @@
    "name": "小小董叔",
    "side": "中国足球",
    "note": "董路回应被禁关注帖评论167"
+  },
+  {
+   "name": "舱门即将关闭777",
+   "side": "C罗",
+   "note": "C罗侧搬运麦卡锡谈C罗、队报欧冠最佳11落选C罗等帖，互动高"
+  },
+  {
+   "name": "CrisM_",
+   "side": "C罗",
+   "note": "C罗超话搬运加姆迪道歉与C罗安慰帖"
   }
  ],
  "cn_commentators": [
