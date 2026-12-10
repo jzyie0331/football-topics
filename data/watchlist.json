@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 08:40",
+ "updated": "2026-12-10 08:40",
  "sites": [
   "World Soccer Talk",
   "Sportskeeda",
@@ -36,7 +36,10 @@
   "Bold.dk",
   "EuropeSays",
   "Soccerway",
-  "SuperSport"
+  "SuperSport",
+  "Sports Mole",
+  "Bolavip",
+  "Arseblog News"
  ],
  "local_media": {
   "C罗": [
@@ -220,6 +223,36 @@
    "name": "CrisM_",
    "side": "C罗",
    "note": "C罗超话搬运加姆迪道歉与C罗安慰帖"
+  },
+  {
+   "name": "陪英格兰度过漫长岁月",
+   "side": "国际足球",
+   "note": "12月10日贝林厄姆赛后采访首发搬运帖转42评13"
+  },
+  {
+   "name": "与伯纳乌同行",
+   "side": "国际足球",
+   "note": "皇马侧搬运穆里尼奥、阿尔特塔赛后原话"
+  },
+  {
+   "name": "伯纳乌纯白日记",
+   "side": "国际足球",
+   "note": "皇马侧🚨纪录帖，姆巴佩78球帖转12"
+  },
+  {
+   "name": "豆沙冰汤圆",
+   "side": "国际足球",
+   "note": "姆巴佩超话搬运解说原话与姆巴佩动态"
+  },
+  {
+   "name": "方芳的帽子戏法",
+   "side": "梅西",
+   "note": "12月10日帕雷德斯ESPN采访谈梅西搬运"
+  },
+  {
+   "name": "小张聊球分析",
+   "side": "中国足球",
+   "note": "12月10日王涛谈赵松源帖评107"
   }
  ],
  "cn_commentators": [
