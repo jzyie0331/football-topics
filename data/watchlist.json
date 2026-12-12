@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 08:18",
+ "updated": "2026-12-12 08:23",
  "sites": [
   "World Soccer Talk",
   "Sportskeeda",
@@ -39,7 +39,11 @@
   "SuperSport",
   "Sports Mole",
   "Bolavip",
-  "Arseblog News"
+  "Arseblog News",
+  "Barca Universal",
+  "Football London",
+  "DailySports",
+  "CBS Sports Golazo"
  ],
  "local_media": {
   "C罗": [
@@ -298,6 +302,26 @@
    "name": "卖萌谁在行",
    "side": "中国足球",
    "note": "邵佳一国足冬训评论帖评61"
+  },
+  {
+   "name": "陈呱呱阿",
+   "side": "梅西",
+   "note": "12月12日梅西侧搬运"
+  },
+  {
+   "name": "巴蒂-Goal",
+   "side": "梅西",
+   "note": "12月11日首发搬运德保罗曝梅西片场原话"
+  },
+  {
+   "name": "中国足球小将",
+   "side": "中国足球",
+   "note": "董路相关中国足球账号，12月12日有产出"
+  },
+  {
+   "name": "体育圈bot",
+   "side": "国际足球",
+   "note": "12月12日搬运曼城BDO审计讨论"
   }
  ],
  "cn_commentators": [
@@ -325,7 +349,8 @@
   "Os Donos da Bola（Band）",
   "Cronache di Spogliatoio",
   "PGX",
-  "Entre Césped y Pelotas"
+  "Entre Césped y Pelotas",
+  "CBS Sports Golazo"
  ],
  "other": [
   "Reddit r/soccer",
