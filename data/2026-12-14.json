@@ -1,0 +1,2882 @@
+{
+ "date": "2026-12-14",
+ "notes": "来源构成：共65条（梅罗27、国际足球23、中国足球15），S6/A10/B49。英文足球网站与各国当地媒体必扫：World Soccer Talk、Sportskeeda、Yardbarker、GiveMeSport、SportBible、Football365、101 Great Goals、Planet Football、OneFootball、LiveScore、GOAL、Sky Sports、talkSPORT、Sports Mole、Football Italia等近48小时；当地媒体A Bola/Record/O Jogo、Arab News/Saudi Gazette、Olé/TyC/Clarín、MLS官网/ESPN FC/Miami Herald、Marca/AS/Mundo Deportivo/Sport/El Chiringuito、BBC Sport、ge.globo/UOL均扫过，无新逐字原话处未冒充原文（BBC原文页未直接取到、相关引语经转述标仅二手转述；AS只有赛后评论与赛前发布会；ge.globo无内马尔本人新原话）。微博已登录扫收（12月14日08:02-08:07实测）：热搜主榜足球仅第5名水晶宫2比1曼联，体育榜第3名水晶宫2比1曼联、第5名曼联英超最弱、第6名霍芬海姆3比1拜仁、第8名詹俊谈曼联、第9名阿森纳4比1伯恩茅斯、第16名国际米兰3比3都灵、第47名拉齐奥2比1罗马；梅西、C罗、皇马、维尼修斯、曼城听证、董路、王钰栋、U17国足未进主榜与体育榜前50，梅西超话与C罗超话热门帖评论数普遍个位数至37，无高热新原话帖。头条必扫：国际与中国足球均扫今日头条，未检出可核实阅读量且可独立成条的爆文（只见赛前前瞻与聚合转述），未编造阅读数字；Reddit r/soccer未取到当日帖子数据，未计入定级；抖音/B站未搜到可核实12月13日中国足球热榜条目。补采衔接：12月13日周日三场与罗马德比8条赛后原话已收录，heat按12月14日晨间实际传播重核，赛前原话未混入；皇马维尼修斯与居莱尔本人赛后逐字原话未检索到，只收埃斯皮原话；曼城听证为媒体报道12月14日周一伦敦开始、官方未确认确切日期，未写已开庭。中国足球来源构成：虎扑、懂球帝、直播吧、新浪体育为主，毛伟杰体坛专访与常卫魏新华社混采仅见镜像站转载、无合规原发链接未收。去重：与最近7天仓库版及全部待推修复版（fixed-2026-12-03至12每一版）逐句对照，穆里尼奥赛后护维尼修斯与拉波尔塔拒巴黎报价两处跨板块重复已各保留一处。",
+ "items": [
+  {
+   "id": "2026-12-14-01",
+   "section": "国际足球",
+   "type": "争议冲突",
+   "storyline": "曼联保级危机",
+   "is_followup": true,
+   "heat_level": "S",
+   "heat": "12-13至12-14英文站6家报道同一赛后表态：Hayters、theScore、Sky Sports、TNT Sports、NBC Sports（12-13）、talkSPORT（12-14）；微博热搜主榜第5名水晶宫2比1曼联、体育榜第3名，体育榜第8名詹俊谈曼联1比2水晶宫；曼联官博赛果帖评论221、詹俊帖评论165（12月14日08:07实测）",
+   "title": "波切蒂诺称曼联1比2水晶宫不该输、必须相信能保级，称不能放弃",
+   "speaker": "毛里西奥·波切蒂诺",
+   "about": [
+    "曼联",
+    "水晶宫",
+    "艾登·海文"
+   ],
+   "quotes": [
+    {
+     "text": "我们需要相信。今天我们没赢是因为我们不够临床，但我认为球队比水晶宫好得多。但在足球里那不算数。你需要临床，需要比对手进更多球。",
+     "original": "We need to believe. Today we didn't win because we were not clinical enough but I think the team was much better than Palace. But in football that doesn't count. You need to be clinical and score more goals than the opponent.",
+     "note": "2026年12月13日水晶宫2比1曼联赛后，theScore转述"
+    },
+    {
+     "text": "现在我们可以谈很多事，但我们唯一知道的是我们需要赢球——零封也好不零封也好。我们需要赢球，这就是我们要做的。",
+     "original": "Now we can talk a lot about many things but the only thing we know is we need to win games, clean sheet or no clean sheet. We need to win games, that is what we need to do.",
+     "note": "同场赛后对TNT Sports谈连续18场丢球，SuperSport转述"
+    },
+    {
+     "text": "他是个年轻球员，他会犯错。但当你在曼联犯错，在那种情况下，错误看起来更大。",
+     "original": "He’s a young player and he can make a mistake. But when you make a mistake at Manchester United, in that situation, it looks bigger.",
+     "note": "同场赛后发布会谈海文失误致第二球，Hayters转录"
+    },
+    {
+     "text": "我认为我们有足够的质量去到另一个位置。现在要做的是努力工作，继续相信。我们不能放弃。",
+     "original": "I think we have enough quality to be in a different place. Now it’s about working hard and trying to keep believing. We cannot give up.",
+     "note": "同场赛后发布会，Hayters转录"
+    },
+    {
+     "text": "如果你排第19名，那意味着什么？这是个显而易见的问题。我认为你不需要答案。你排第19名，你就在努力避免那种局面。",
+     "original": "If you are 19th, what does that mean? That's an obvious question. I think you don't need an answer. You are 19th, you are fighting to try to avoid the situation.",
+     "note": "同场赛后回应talkSPORT保级提问，talkSPORT 12-14报道"
+    }
+   ],
+   "content": "新进展：保级战水晶宫主场2比1曼联，马特塔35、59分钟梅开二度，姆贝乌莫81分钟扳回一球；曼联15轮11分列第19，仅靠净胜球压过同分垫底的水晶宫，连续18场丢球，下轮客战榜首阿森纳。波切蒂诺赛后称机会远多于对手但不临床，并为海文辩护；官网发布会全文未取到，标仅二手转述。赛前信念竞赛原话已收12-13版，未混入。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-14 06:40",
+   "cn_coverage": "仅粉丝搬运",
+   "verify": "仅二手转述",
+   "image": "data/img/2026-12-14-01.jpg",
+   "sources": [
+    {
+     "name": "Hayters",
+     "url": "https://hayters.com/pochettino-backs-heaven-after-error-and-insists-man-utd-did-not-deserve-to-lose-to-crystal-palace/",
+     "type": "网站"
+    },
+    {
+     "name": "theScore",
+     "url": "https://www.thescore.com/news/3683286",
+     "type": "网站"
+    },
+    {
+     "name": "水晶宫官网赛报",
+     "url": "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/",
+     "type": "原始"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13622350/crystal-palace-2-1-man-utd-jean-philippe-mateta-double-condemns-pochettinos-side-to-defeat-as-palace-claim-vital-win",
+     "type": "媒体"
+    },
+    {
+     "name": "TNT Sports",
+     "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/crystal-palace-manchester-united_mtc21883194/live-commentary.shtml",
+     "type": "媒体"
+    },
+    {
+     "name": "NBC Sports",
+     "url": "https://www.nbcsports.com/soccer/news/mauricio-pochettino-reaction-what-did-manchester-united-boss-say-after-losing-to-last-place-crystal-palace",
+     "type": "媒体"
+    },
+    {
+     "name": "talkSPORT",
+     "url": "https://talksport.com/football/4765864/mauricio-pochettino-man-united-relegation-battle/",
+     "type": "媒体"
+    },
+    {
+     "name": "微博体育榜",
+     "url": "https://weibo.com/hot/sports",
+     "type": "微博"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-02",
+   "section": "国际足球",
+   "type": "剧情线",
+   "storyline": "曼城裁决后续",
+   "is_followup": true,
+   "heat_level": "S",
+   "heat": "12-13英文站7家报道听证时间：Sports Mole、BusinessDay、talkSPORT、theScore、Sports Illustrated、DailySports、Yardbarker（均2026-12-13刊出）",
+   "title": "媒体报道曼城上诉听证12月14日周一在伦敦开始、最长5天，官方未确认确切日期",
+   "speaker": "",
+   "about": [
+    "曼彻斯特城",
+    "英超"
+   ],
+   "quotes": [],
+   "content": "新进展：多家媒体12月13日报道，曼城针对114项财务规则违规有罪裁决的上诉听证预计12月14日周一在伦敦国际争议解决中心开始，程序最长5天、须在12月24日前完成，决定预计2027年1月作出。须注明这是媒体报道、待官方确认，英超官方此前只说将很快审理，未确认确切日期，不得写已开庭为定论；无当事人新原话，speaker留空。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-13 20:00",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "data/img/2026-12-14-02.jpg",
+   "sources": [
+    {
+     "name": "Sports Mole",
+     "url": "https://www.sportsmole.co.uk/football/man-city/news/when-will-man-citys-appeal-against-guilty-verdict-begin_611145.html",
+     "type": "网站"
+    },
+    {
+     "name": "BusinessDay",
+     "url": "https://businessday.ng/sports/article/man-city-appeal-against-114-premier-league-breaches-begins-monday/",
+     "type": "媒体"
+    },
+    {
+     "name": "talkSPORT",
+     "url": "https://talksport.com/football/4765271/man-city-guilty-appeal-hearing-date/",
+     "type": "媒体"
+    },
+    {
+     "name": "theScore",
+     "url": "https://cms-gcp.thescore.com/eng_fed/news/3682824",
+     "type": "网站"
+    },
+    {
+     "name": "Sports Illustrated",
+     "url": "https://www.si.com/soccer/man-city-learn-start-date-appeal-against-guilty-verdict",
+     "type": "媒体"
+    },
+    {
+     "name": "DailySports",
+     "url": "https://dailysports.net/news/manchester-city-to-appeal-guilty-verdict-decision-expected-in-january/",
+     "type": "网站"
+    },
+    {
+     "name": "Yardbarker",
+     "url": "https://www.yardbarker.com/soccer/articles/madrid_fury_manchester_city_near_the_moment_of_truth_so_what_about_the_negreira_case/s1_17790_44706886",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-03",
+   "section": "国际足球",
+   "type": "球星表态",
+   "storyline": "",
+   "is_followup": true,
+   "heat_level": "S",
+   "heat": "12-13英文站4家报道同一发布会：Sky Sports、theScore、LiveScore、Arseblog News（均2026-12-13刊出）；阿森纳官网发布会全文为原始出处；微博体育榜第9名阿森纳4比1伯恩茅斯、第15名詹俊谈阿森纳、第19名阿森纳终结6场不胜（12月14日08:07实测）",
+   "title": "阿尔特塔称阿森纳4比1伯恩茅斯是球员在输皇马后主动担责的结果，圣诞登顶但联赛难打",
+   "speaker": "米克尔·阿尔特塔",
+   "about": [
+    "阿森纳",
+    "伯恩茅斯",
+    "马丁·厄德高"
+   ],
+   "quotes": [
+    {
+     "text": "我认为这个结果是过去几周发生的事情的后果，尤其是我们输给皇马的原因，这要归功于球员。他们主动担起了责任，真的想在彼此之间做点什么，那种一起竞争、一起赢球的精神——这就是今天发生这一切的原因。",
+     "original": "I think the result is a consequence of what happened in the last few weeks, especially with the reasons for our defeat against Real Madrid, and that’s credit to the players. They took ownership, they really wanted to do something between them, and that spirit to compete and win together - that’s why this happened today.",
+     "note": "2026年12月13日阿森纳4比1伯恩茅斯赛后发布会，阿森纳官网全文"
+    },
+    {
+     "text": "我们很高兴能在圣诞节登顶，但我们不那么高兴的是，要理解这个联赛的水平，以及赢下足球比赛有多难。",
+     "original": "We’re very happy to be top at Christmas, we’re not that happy to understand the level of this league and how difficult it is to win football matches.",
+     "note": "同场赛后发布会谈圣诞登顶，阿森纳官网全文"
+    },
+    {
+     "text": "这是关于引领和激励他人，马丁每天都在这样做。我们看到了，他为小伙子们做了什么，他如何接受自己的角色，如何挑战别人，以及他在球场上能做到的事。他今天在这种情况下的表现是现象级的。",
+     "original": "It’s about leading and inspiring other people, and Martin does that every single day. We see that, what he’s done with the boys, how he accepts his role, how he challenges other people, and the way he can do what he can do on the pitch. What he did today in these circumstances is phenomenal.",
+     "note": "同场赛后发布会谈厄德高梅开二度，阿森纳官网全文"
+    },
+    {
+     "text": "每个人、每个主教练、每支球队都会被质疑。这不是每天都绝对完美——我们都会被质疑，这是我们工作的一部分，下周或下下周我们还会再被质疑。这很正常，这是我们设定的标准，我们必须接受。",
+     "original": "Every player, every manager, every team gets questioned. It’s not every day, absolute perfection - we all get questioned, it’s part of our job, and we’ll get questioned again next week, or the week after. That’s normal, that’s the standards we set and we have to accept that.",
+     "note": "同场赛后发布会谈布鲁诺·吉马良斯被质疑，阿森纳官网全文"
+    }
+   ],
+   "content": "新进展：英超第15轮阿森纳主场4比1伯恩茅斯，哈弗茨点球首开纪录、希尔头球扳平，厄德高点球加终场前进球梅开二度，布鲁诺·吉马良斯打入一球；阿森纳结束六场不胜，领先6分锁定圣诞榜首。阿尔特塔赛后发布会称球员在欧冠输皇马后开了球员会主动担责；引语逐字核对阿森纳官网发布会全文。赛前阿尔特塔拥抱困难等原话已收于12-13版，未混入。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-14 06:40",
+   "cn_coverage": "仅粉丝搬运",
+   "verify": "已核原始出处",
+   "image": "data/img/2026-12-14-03.jpg",
+   "sources": [
+    {
+     "name": "阿森纳官网发布会全文（原始）",
+     "url": "https://www.arsenal.com/news/every-word-from-artetas-post-bournemouth-press-conference-aA4il1V1MO1N",
+     "type": "原始"
+    },
+    {
+     "name": "Sky Sports赛报",
+     "url": "https://www.skysports.com/football/news/13622325/arsenal-4-1-bournemouth-martin-odegaard-scores-twice-as-gunners-go-six-points-clear-at-top-of-premier-league",
+     "type": "媒体"
+    },
+    {
+     "name": "theScore",
+     "url": "https://www.thescore.com/news/3682975",
+     "type": "网站"
+    },
+    {
+     "name": "LiveScore",
+     "url": "https://www.livescore.com/en/news/football/premier-league/arteta-praises-phenomenal-odegaard-as-arsenal-end-winless-run-with-bournemouth-win-football-muse/",
+     "type": "网站"
+    },
+    {
+     "name": "Arseblog News",
+     "url": "https://arseblog.news/2026/12/arteta-reacts-bournemouth-december-2026/",
+     "type": "网站"
+    },
+    {
+     "name": "微博体育榜",
+     "url": "https://weibo.com/hot/sports",
+     "type": "微博"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-04",
+   "section": "国际足球",
+   "type": "争议冲突",
+   "storyline": "",
+   "is_followup": true,
+   "heat_level": "S",
+   "heat": "12-13英文站3家报道德比吹球与罚下争议：Reuters、LiveScore、TNT Sports（均2026-12-13），另有意大利媒体转录；微博体育榜第47名拉齐奥2比1罗马（12月14日08:02实测）",
+   "title": "加斯佩里尼德比被罚下后炮轰VAR称吹掉苏莱进球是足球的犯罪，不懂球权就换个职业",
+   "speaker": "詹·皮耶罗·加斯佩里尼",
+   "about": [
+    "罗马",
+    "拉齐奥",
+    "马蒂亚斯·苏莱"
+   ],
+   "quotes": [
+    {
+     "text": "没什么好笑的，上半场肯定被扭曲了，然后我不知道下半场会不会以3比3结束，吹掉这样一个进球对足球来说是犯罪。对于能看、能反复看画面的人来说，这无法解释。",
+     "original": "Non c’è da ridere, primo tempo sicuro, poi non so se ne secondo tempo finiva 3-3, togliere un gol del genere è criminale per il calcio. Non è spiegabile, per gente che ha la facoltà di guardare e riguardare.",
+     "note": "2026年12月13日拉齐奥2比1罗马赛后发布会，Giallorossi.net转录"
+    },
+    {
+     "text": "这两个判罚不存在。这是两个无法理解的判罚，不能接受。它们超越了一切逻辑。球权就是球权。如果他们不懂这个，就去干别的职业吧。",
+     "original": "Non esistono questi due episodi. Sono due episodi incomprensibili, che non si possono accettare. Vanno al di là di ogni logica. Ma il possesso è possesso. Se non sanno questo, facciano un altro mestiere.",
+     "note": "同场赛后对DAZN谈苏莱吹球与马伦未判点球，Giallorossi.net转录"
+    },
+    {
+     "text": "不幸的是，我们掌握在那些为不存在的判罚强行找理由的人手里。这件事对于那些执裁多年、在VAR岗位工作多年的人来说，是不可接受的。",
+     "original": "Purtroppo siamo in mano a gente che si arrampica sugli specchi per giustificare delle scelte che non esistono. Ma questa roba è inaccettabile da gente che arbitra da anni e che fa quel mestiere lì, al VAR, da anni.",
+     "note": "同场赛后DAZN采访，Giallorossi.net转录"
+    }
+   ],
+   "content": "补入覆盖：罗马客场1比2拉齐奥，苏莱上半场补时进球因迪巴拉手球被VAR吹掉，加斯佩里尼抗议被直红罚下，扎卡尼73分钟点球定胜局；罗马33分落后榜首拉齐奥6分。加斯佩里尼赛后DAZN与发布会连珠炮轰吹球及马伦疑似点球未判；罗马官网发布会全文未取到，引语为Giallorossi.net等意大利媒体转录，标仅二手转述。赛前加斯佩里尼称德比不决定排名原话已收于12-13版第54条，未混入。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-14 06:40",
+   "cn_coverage": "仅粉丝搬运",
+   "verify": "仅二手转述",
+   "image": "data/img/2026-12-14-04.jpg",
+   "sources": [
+    {
+     "name": "Giallorossi.net",
+     "url": "https://www.giallorossi.net/interviste-postpartita-gasperini-episodi-inaccettabili-siamo-in-mano-a-gente-che-si-arrampica-sugli-specchi/",
+     "type": "网站"
+    },
+    {
+     "name": "LaRoma24",
+     "url": "https://laroma24.it/interviste-partita/lazio-roma-gasperini-tra-var-e-arbitro-sono-riusciti-a-travisare-due-episodi-evidenti-su-malen-una-trattenuta-tremenda-indiscutibile-per-chiunque-sa-di-calcio",
+     "type": "网站"
+    },
+    {
+     "name": "Reuters赛报",
+     "url": "https://www.reuters.com/sports/soccer/unbeaten-lazio-strike-blow-title-race-with-2-1-derby-victory-over-roma-2026-12-13/",
+     "type": "媒体"
+    },
+    {
+     "name": "LiveScore",
+     "url": "https://www.livescore.com/en/news/football/serie-a/serie-a-lazio-2-1-roma-zaccagni-penalty-wins-feisty-derby-for-leaders-football-italia/",
+     "type": "网站"
+    },
+    {
+     "name": "TNT Sports",
+     "url": "https://www.tntsports.co.uk/football/serie-a/2026-2027/gian-piero-gasperini-red-matias-soule-goal-disallowed-var-dramatic-lazio-v-roma_sto23364254/story.shtml",
+     "type": "媒体"
+    },
+    {
+     "name": "微博体育榜",
+     "url": "https://weibo.com/hot/sports",
+     "type": "微博"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-05",
+   "section": "国际足球",
+   "type": "球星表态",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "S",
+   "heat": "12-13 Bundesliga官网与theScore 2家报道塔赫赛后表态，未达A级门槛；微博体育榜第6名霍芬海姆3比1拜仁（12月14日08:07实测）",
+   "title": "塔赫称拜仁1比3霍芬海姆后别再谈谁缺席，要继续相信现有阵容",
+   "speaker": "约纳坦·塔赫",
+   "about": [
+    "拜仁慕尼黑",
+    "霍芬海姆"
+   ],
+   "quotes": [
+    {
+     "text": "我们需要停止谈论谁缺席。当然，有些球员本可以帮助我们，尤其如果他们在这里，但他们不在。这就是为什么每次都谈这个没有意义。关键是继续前进、相信自己，相信现在在这里的阵容。我确信如果我们这样做，我们会重新开始赢球。",
+     "original": "We need to stop talking about who's missing. Of course, there are players who could help us, especially if they were here, but they aren't. That's why there's no point in going on about it every time. It's about carrying on and believing in ourselves, believing in the squad that's here right now. I'm sure that if we do that, we'll start winning matches again.",
+     "note": "2026年12月13日霍芬海姆3比1拜仁赛后，Bundesliga官网刊载"
+    },
+    {
+     "text": "一个很好的总结是，我们就是不够好。我们需要更清醒，也不配带走任何东西。",
+     "original": "A good summary of the game is that we simply weren't good enough. We need to be more awake... And we didn't deserve to take anything back with us.",
+     "note": "同场赛后对DAZN，theScore转述"
+    }
+   ],
+   "content": "拜仁客场1比3霍芬海姆，遭遇孔帕尼任内首次两连败及本季联赛首败，滑落第四、落后榜首多特4分，凯恩、基米希、穆西亚拉等多名主力缺席。队长塔赫赛后拒绝以缺席为借口；引语见Bundesliga官网与theScore转述DAZN。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-14 02:00",
+   "cn_coverage": "仅粉丝搬运",
+   "verify": "仅二手转述",
+   "image": "data/img/2026-12-14-05.jpg",
+   "sources": [
+    {
+     "name": "Bundesliga官网",
+     "url": "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-hoffenheim-defeat-quotes-tah-kompany-pavlovic-40413",
+     "type": "媒体"
+    },
+    {
+     "name": "theScore",
+     "url": "https://www.thescore.com/bund/news/3683052",
+     "type": "网站"
+    },
+    {
+     "name": "微博体育榜",
+     "url": "https://weibo.com/hot/sports",
+     "type": "微博"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-06",
+   "section": "国际足球",
+   "type": "争议冲突",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "S",
+   "heat": "12-13 OneFootball与Yardbarker 2家英文站报道齐沃表态，另有国米官网刊载，未达A级英文站门槛；微博体育榜第16名国际米兰3比3都灵（12月14日08:07实测）",
+   "title": "齐沃称国米3比3都灵后必须接受现实，个人责任要为集体服务",
+   "speaker": "克里斯蒂安·齐沃",
+   "about": [
+    "国际米兰",
+    "都灵"
+   ],
+   "quotes": [
+    {
+     "text": "谈缺席的人很容易，但那样听起来像我们在找借口。我们必须接受现实，这对我们不是轻松的时刻。",
+     "original": "It's easy to talk about absentees, but then it seems like we are looking for excuses. We must accept reality, it is not an easy moment for us.",
+     "note": "2026年12月13日国米3比3都灵赛后对DAZN，国米官网刊载"
+    },
+    {
+     "text": "我们经常缺乏能量和努力，也缺乏那种能让我们避免某些局面的专注。我们需要团结。",
+     "original": "We often lack energy and effort, as well as that concentration which would allow us to avoid certain situations. We need unity.",
+     "note": "同场赛后DAZN采访"
+    },
+    {
+     "text": "这是个人责任为集体服务的问题。",
+     "original": "It's an issue of individual responsibility at the service of the collective.",
+     "note": "同场赛后谈定位球失球"
+    }
+   ],
+   "content": "国米主场3比3都灵，三度落后靠巴雷拉与劳塔罗双响扳平，近四轮联赛丢11球，34分落后榜首拉齐奥5分。齐沃赛后拒绝以缺席与比塞克纪律停赛为借口，强调个人责任为集体服务；引语逐字核对国米官网赛后刊载。赛果已与赛后报道核对。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-14 01:20",
+   "cn_coverage": "仅粉丝搬运",
+   "verify": "已核原始出处",
+   "image": "data/img/2026-12-14-06.jpg",
+   "sources": [
+    {
+     "name": "国际米兰官网（原始）",
+     "url": "https://www.inter.it/en/news/chivu-interview-inter-torino-serie-a-2026-27",
+     "type": "原始"
+    },
+    {
+     "name": "OneFootball",
+     "url": "https://onefootball.com.br/en/news/chivu-inter-must-accept-reality-and-be-at-service-of-the-collective-43954718",
+     "type": "网站"
+    },
+    {
+     "name": "Yardbarker",
+     "url": "https://www.yardbarker.com/soccer/articles/we_must_accept_reality_it_is_not_an_easy_moment_cristian_chivu_refuses_to_make_excuses_as_leaky_inter_concede_11_goals_in_four_serie_a_games_following_chaotic_3_3_torino_draw/s1_17790_44706450",
+     "type": "网站"
+    },
+    {
+     "name": "微博体育榜",
+     "url": "https://weibo.com/hot/sports",
+     "type": "微博"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-07",
+   "section": "梅罗",
+   "type": "对比反差",
+   "storyline": "姆巴佩追赶梅罗纪录",
+   "is_followup": true,
+   "heat_level": "A",
+   "heat": "Yardbarker、Elhasel、Get Football News Spain 3家英文站2026-12-13刊出",
+   "title": "姆巴佩点球打进生涯第459球，超过梅西28岁前458球成21世纪同龄进球最多者",
+   "speaker": "",
+   "about": [
+    "姆巴佩",
+    "梅西"
+   ],
+   "quotes": [],
+   "content": "新进展：2026年12月13日西甲，皇马主场5比0胜奥萨苏纳，姆巴佩23分钟点球首开纪录，贝尔纳多·席尔瓦、居莱尔、维尼修斯、卡洛斯·埃斯皮随后进球。此球为姆巴佩生涯第459球，据Stats Foot统计超过梅西28岁前的458球；皇马赛后40分，落后榜首巴萨8分。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-14 03:00",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "data/img/2026-12-14-07.jpg",
+   "sources": [
+    {
+     "name": "Yardbarker",
+     "url": "https://www.yardbarker.com/soccer/articles/mbappe_dethrones_messi_with_a_historic_record_unmatched_in_the_21st_century/s1_17790_44707239",
+     "type": "网站"
+    },
+    {
+     "name": "Elhasel",
+     "url": "https://elhasel.com/en/sports/11244",
+     "type": "网站"
+    },
+    {
+     "name": "Get Football News Spain",
+     "url": "https://getfootballnewsspain.com/real-madrid-star-mbappe-breaks-another-lionel-messi-goalscoring-record/?utm_source=bleacherreport&utm_medium=referral",
+     "type": "网站"
+    },
+    {
+     "name": "皇马官网赛报",
+     "url": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-madrid-osasuna-j16-liga-13-12-2026",
+     "type": "媒体"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-08",
+   "section": "梅罗",
+   "type": "剧情线",
+   "storyline": "C罗千球",
+   "is_followup": true,
+   "heat_level": "A",
+   "heat": "World Soccer Talk、Bolavip、AfroAsiaMedia 3家英文站2026-12-13刊出",
+   "title": "C罗姐姐埃尔玛：他接近1000球且很开心，我认为他会超过1000球",
+   "speaker": "埃尔玛·阿韦罗",
+   "about": [
+    "C罗"
+   ],
+   "quotes": [
+    {
+     "text": "他状态极好。这些是我们有时必须经历的阶段，都是学习过程的一部分。他状态很好，还在利雅得胜利进球，正如我们看到的，他接近1000球了。他很开心。",
+     "original": "He's doing wonderfully. These are stages we sometimes have to go through, and they are all part of the learning process. He's doing very well. He's still at Al Nassr, scoring goals as we're seeing, and he's almost at 1,000. He's happy.",
+     "note": "里斯本Gala dos Sonhos受访"
+    },
+    {
+     "text": "我认为他会超过它。",
+     "original": "I think he'll go beyond it.",
+     "note": "被问C罗能否达到1000球"
+    }
+   ],
+   "content": "新进展：同一场2026年12月12日里斯本受访中，埃尔玛谈千球进度：C罗12月12日对沙巴布打进生涯第989球，距1000球差11球（引用总数须留意第982球触球口径争议）。她称弟弟在利雅得胜利很开心，并判断他最终会超过1000球，不止停在四位数门槛。",
+   "said_at": "2026-12-12",
+   "surfaced_at": "2026-12-14 02:30",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "data/img/2026-12-14-08.jpg",
+   "sources": [
+    {
+     "name": "World Soccer Talk",
+     "url": "https://worldsoccertalk.com/news/cristiano-ronaldo-backed-to-go-beyond-1000-goal-milestone-as-sister-reveals-how-he-is-really-feeling/",
+     "type": "网站"
+    },
+    {
+     "name": "Bolavip",
+     "url": "https://bolavip.com/en/soccer/cristiano-ronaldo-predicted-to-go-beyond-1000-career-goals-by-sister-elma-aveiro",
+     "type": "网站"
+    },
+    {
+     "name": "AfroAsiaMedia",
+     "url": "https://afroasiamedia.com/en/articles/elma-aveiro-ronaldo-will-go-beyond-1-000-goals-as-she-reveals-he-is-wonderful-after-portugal-exit",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-09",
+   "section": "梅罗",
+   "type": "名人评价",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "A",
+   "heat": "Yardbarker、OneFootball、AfricaSoccer 3家英文站2026-12-13刊出（OneFootball两篇只计1家）",
+   "title": "拉波尔塔：梅西仍是足球史上最佳，亚马尔是天才但要让他写自己的历史",
+   "speaker": "拉波尔塔",
+   "about": [
+    "梅西",
+    "亚马尔"
+   ],
+   "quotes": [
+    {
+     "text": "莱奥仍是足球史上最佳球员，我尊重克鲁伊夫和马拉多纳的地位。",
+     "original": "Leo is still the best player in the history of football, with respect to the standing of Cruyff and Maradona.",
+     "note": "接受Tuttosport采访"
+    },
+    {
+     "text": "亚马尔是天才、非凡的球员，有巨大的创造力和成熟度，以及非凡的个人天赋。我们必须让他写自己的历史，陪在他身边帮助他。我们非常高兴拥有他。",
+     "original": "Yamal is a genius and an exceptional player, with an enormous amount of creativity and maturity, as well as extraordinary individual talent. We must let him write his own history and be by his side to help him. We are very happy to have him with us.",
+     "note": "同一采访"
+    }
+   ],
+   "content": "2026年12月13日多家英文站转述巴萨主席拉波尔塔接受Tuttosport的采访。他一面称梅西仍是史上最佳，一面称亚马尔是天才但应写自己的历史、避免直接与梅西比较；同访还谈弗里克任命与朗尼克推荐，本条聚焦梅西与亚马尔部分，原始采访未取到。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-13 22:00",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "data/img/2026-12-14-09.jpg",
+   "sources": [
+    {
+     "name": "Yardbarker",
+     "url": "https://www.yardbarker.com/soccer/articles/laporta_this_coach_was_behind_flicks_appointment_and_yamal_is_untouchable/s1_17790_44705199",
+     "type": "网站"
+    },
+    {
+     "name": "OneFootball",
+     "url": "https://onefootball.com.br/en/news/joan-laporta-talks-champions-league-ambitions-hansi-flick-lionel-messi-yamal-and-more-43952880",
+     "type": "网站"
+    },
+    {
+     "name": "AfricaSoccer",
+     "url": "https://africasoccer.com/laporta-ralf-rangnick-helped-barcelona-choose-hansi-flick-as-yamals-value-remains-beyond-price/",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-10",
+   "section": "梅罗",
+   "type": "名人评价",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "A",
+   "heat": "未见明显传播；微博英国足球那点事12月12日搬运亚马尔谈世界杯夺冠感受提梅西帖评论174（12月14日晨实测）",
+   "title": "亚马尔纪录片谈梅西：有点对不上，他用整个生涯才赢世界杯，我已赢欧洲杯和世界杯",
+   "speaker": "亚马尔",
+   "about": [
+    "亚马尔",
+    "梅西"
+   ],
+   "quotes": [
+    {
+     "text": "有点对不上，因为梅西用整个生涯才赢得世界杯，而我已经打进并赢得了欧洲杯，也赢了世界杯。",
+     "original": "Something doesn't add up, because Messi had his entire career to win a World Cup, whereas I've reached and won the European Championship, and the World Cup as well.",
+     "note": "西班牙世界杯纪录片，决赛胜阿根廷后所说"
+    },
+    {
+     "text": "史上最佳球员参与其中，光这一点就提供了半份兴奋。然后还有亲自和他交手的刺激，还有巴萨的联系。西班牙刚赢欧洲杯，阿根廷刚赢美洲杯。我们赢了法国，他们赢了英格兰。就这样！还有哪场决赛比这更令人兴奋？",
+     "original": "The best player in history is involved, and that alone provides half the excitement. Then there's the thrill of playing against him myself. And there's the FC Barcelona connection, too. Spain have just won the European Championship and Argentina the Copa America. We beat France and they beat England. That's it! What final has ever generated more excitement than this one?",
+     "note": "决赛前谈梅西"
+    }
+   ],
+   "content": "西班牙世界杯纪录片2026年12月11日在Prime Video上线，Yardbarker12月12日刊出亚马尔片段。19岁的他已是欧洲杯与世界杯双料冠军，梅西则第五次参赛、35岁才夺冠；亚马尔决赛前称梅西是史上最佳，赛后又以夺冠速度自比偶像，纪录片原片未核。",
+   "said_at": "2026-12-11",
+   "surfaced_at": "2026-12-13 06:00",
+   "cn_coverage": "仅粉丝搬运",
+   "verify": "仅二手转述",
+   "image": "data/img/2026-12-14-10.jpg",
+   "sources": [
+    {
+     "name": "Yardbarker",
+     "url": "https://www.yardbarker.com/soccer/articles/something_doesnt_add_up_lamine_yamal_opens_up_about_spains_world_cup_triumph_his_special_role_and_idol_leo_messi/s1_17790_44703172",
+     "type": "网站"
+    },
+    {
+     "name": "英国足球那点事（微博）",
+     "url": "https://weibo.com/3098510521/RvyQb3EtJ",
+     "type": "微博"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-11",
+   "section": "国际足球",
+   "type": "名人评价",
+   "storyline": "维尼修斯与穆里尼奥替补风波",
+   "is_followup": true,
+   "heat_level": "A",
+   "heat": "OneFootball 2026-12-12、Yardbarker与LiveScore 2026-12-12至13刊出，3家英文站",
+   "title": "克罗斯播客谈维尼修斯替补：已有姆巴佩迪奥曼德，再加他就失防守一致性",
+   "speaker": "托尼·克罗斯",
+   "about": [
+    "维尼修斯",
+    "姆巴佩",
+    "穆里尼奥"
+   ],
+   "quotes": [
+    {
+     "text": "如果你已有姆巴佩和迪奥曼德，再把维尼修斯这样的球员放进进攻端，不是替代他们而是与他们并列，就会失去防守一致性，而穆里尼奥更看重能更好防守。",
+     "original": "If you already have Mbappe and Diomande and you bring in another player like Vinicius in attack, not because of them but alongside them, it's to lose defensive consistency, and Mourinho values being able to defend better more.",
+     "note": "播客Einfach mal Luppen"
+    },
+    {
+     "text": "进攻端你有收获，但防守端会留下更多空当。",
+     "original": "You gain in attack, but you'll leave more gaps in defence.",
+     "note": "同一播客"
+    }
+   ],
+   "content": "新进展：皇马欧冠4比2胜阿森纳一役维尼修斯整场替补未登场，克罗斯在播客Einfach mal Luppen解释穆里尼奥的选择是防守平衡而非否定维尼修斯，OneFootball12月12日、Yardbarker与LiveScore随后刊出。他还称穆里尼奥让皇马更紧凑、适应得很好。",
+   "said_at": "2026-12-12",
+   "surfaced_at": "2026-12-12 20:30",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "data/img/2026-12-14-11.jpg",
+   "sources": [
+    {
+     "name": "OneFootball",
+     "url": "https://onefootball.com.br/en/news/toni-kroos-opines-on-vinicius-situation-at-real-madrid-if-you-already-have-mbappe-and-diomande-43947573",
+     "type": "网站"
+    },
+    {
+     "name": "Yardbarker",
+     "url": "https://www.yardbarker.com/soccer/articles/kroos_mourinho_has_made_real_more_solid_and_this_is_why_vinicius_is_being_left_out/s1_17790_44700929",
+     "type": "网站"
+    },
+    {
+     "name": "LiveScore",
+     "url": "https://www.livescore.com/en/news/football/laliga/its-something-they-couldnt-do-in-the-past-real-madrid-icon-toni-kroos-reveals-the-major-tactical-shift-jose-mourinho-has-brought-to-the-bernabeu-goal/",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-12",
+   "section": "国际足球",
+   "type": "球星表态",
+   "storyline": "曼联保级危机",
+   "is_followup": true,
+   "heat_level": "A",
+   "heat": "12-13英文站4家报道同一赛后采访：Side Action、The Eagles Beak、Sky Sports、The Times（均2026-12-13）",
+   "title": "托马斯·弗兰克迎水晶宫联赛首胜后称这种感觉无可比拟，今晚要喝一大杯红酒",
+   "speaker": "托马斯·弗兰克",
+   "about": [
+    "水晶宫",
+    "曼联",
+    "迪恩·亨德森"
+   ],
+   "quotes": [
+    {
+     "text": "赢下这样一场比赛后的感觉，难以置信。没有什么能比得上这样一场比赛后走进更衣室的感觉。",
+     "original": "The feeling after a win like this, unbelievable. Nothing beats the feeling going into the changing room after a game like that.",
+     "note": "2026年12月13日水晶宫2比1曼联赛后对TNT Sports，BBC直播转述"
+    },
+    {
+     "text": "迪恩·亨德森是一名出色的门将，他多年来已经证明了自己有多好。他做出了几次关键扑救，让我们留在比赛中。",
+     "original": "Dean Henderson is an excellent goalkeeper and he’s shown over the years how good he is. He made some big saves that kept us in the game.",
+     "note": "同场赛后TNT Sports采访"
+    },
+    {
+     "text": "我们需要在这里打造一座堡垒，我认为我们可以，球迷太棒了。今晚我要喝一大杯红酒。",
+     "original": "We need to create a fortress here and I think we can, the fans are amazing. I’ll be having a big glass of red wine tonight.",
+     "note": "同场赛后TNT Sports采访"
+    },
+    {
+     "text": "他夏天可以有所有离开的野心。一月他哪儿也不去。",
+     "original": "He can have all the ambitions to leave in the summer. He's going nowhere in January.",
+     "note": "同场赛后谈马特塔去留，The Times转述"
+    }
+   ],
+   "content": "新进展：水晶宫2比1曼联，马特塔梅开二度，弗兰克取得执教水晶宫联赛首胜，球队11分追平第19名曼联、自身仍列第20。弗兰克赛后对TNT Sports谈首胜感受并明确马特塔一月不走；TNT原始逐字稿未取到，引语为BBC直播经二手站及The Times转述，标仅二手转述。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-14 06:40",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "data/img/2026-12-14-12.jpg",
+   "sources": [
+    {
+     "name": "Side Action（转述BBC直播）",
+     "url": "https://sideaction.co.uk/sportsbook/news/crystal-palace-v-man-utd-result/",
+     "type": "网站"
+    },
+    {
+     "name": "The Eagles Beak",
+     "url": "https://theeaglesbeak.com/2026/12/13/palace-hit-their-stride-with-statement-victory-over-united/",
+     "type": "网站"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13622350/crystal-palace-2-1-man-utd-jean-philippe-mateta-double-condemns-pochettinos-side-to-defeat-as-palace-claim-vital-win",
+     "type": "媒体"
+    },
+    {
+     "name": "The Times",
+     "url": "https://www.thetimes.com/sport/football/article/crystal-palace-manchester-united-premier-league-score-result-0rdvlfrjz",
+     "type": "媒体"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-13",
+   "section": "国际足球",
+   "type": "争议冲突",
+   "storyline": "",
+   "is_followup": true,
+   "heat_level": "A",
+   "heat": "12-13英文站3家报道德比及赛后争议：Reuters、LiveScore、TNT Sports（均2026-12-13），另有意大利媒体转录发布会",
+   "title": "加图索率拉齐奥2比1罗马德比后称还差1分保级，称苏莱手球明显、相信裁判善意",
+   "speaker": "詹纳罗·加图索",
+   "about": [
+    "拉齐奥",
+    "罗马",
+    "马蒂亚斯·苏莱"
+   ],
+   "quotes": [
+    {
+     "text": "每个人都有自己的看法。如果你看那个手球，是明显的，他用手碰到了球。然后，你们知道，我最近也遭受过一些不公。我不喜欢谈这个；我相信，我再说一遍，我相信裁判的善意。但我认为在电视上看得很清楚，他用手碰到了球。",
+     "original": "Ognuno la pensa a modo suo. Se tu vedi il fallo di mano, è netto, la prende con la mano. Poi, sapete, è successo anche a me ultimamente di subire qualche torto. Non mi piace parlare; credo, e lo ripeto, nella buona fede degli arbitri. Però penso che in televisione si veda bene che prende la palla con la mano.",
+     "note": "2026年12月13日拉齐奥2比1罗马赛后发布会谈苏莱进球被吹，Pagineromaniste转录"
+    },
+    {
+     "text": "我们还差1分就到保级庆祝了，之后我们再向前看。",
+     "original": "Siamo a -1 dalla festa che dobbiamo fare. Poi guarderemo avanti.",
+     "note": "同场赛后对DAZN，ANSA转述；完整句为差1分到40分保级线"
+    },
+    {
+     "text": "我们享受这些时刻，现在已经不能回头了。心态、欲望、牺牲精神，道路我们已经划定。现在取决于我们继续下去，不要在小问题上松劲。",
+     "original": "Ci godiamo questi momenti, ormai non si può più tornare indietro: mentalità, voglia, senso di sacrificarsi, la strada l’abbiamo delineata. Sta a noi continuare e cercare di non mollare nelle piccole problematiche.",
+     "note": "同场赛后DAZN/发布会，Corriere dello Sport直播转录"
+    }
+   ],
+   "content": "罗马德比拉齐奥主场2比1罗马，诺斯林4分钟、马伦31分钟扳平、扎卡尼73分钟点球绝杀；苏莱进球因迪巴拉手球被VAR吹掉，加斯佩里尼抗议被罚下。拉齐奥39分领跑、罗马33分。加图索赛后回应吹球争议并以差1分保级降温；官网发布会全文未取到，标仅二手转述。赛前警告抗议吃牌原话已收12-13版，未混入。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-14 06:40",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "data/img/2026-12-14-13.jpg",
+   "sources": [
+    {
+     "name": "Pagineromaniste",
+     "url": "https://pagineromaniste.com/le-dichiarazioni-di-gattuso-e-frattesi-dopo-lazio-roma/",
+     "type": "网站"
+    },
+    {
+     "name": "Corriere delle Alpi（ANSA）",
+     "url": "https://www.corrierealpi.it/italia/calcio-lazio-gattuso-1-dalla-salvezza-poi-guarderemo-avanti-heb3l2dg",
+     "type": "媒体"
+    },
+    {
+     "name": "Reuters赛报",
+     "url": "https://www.reuters.com/sports/soccer/unbeaten-lazio-strike-blow-title-race-with-2-1-derby-victory-over-roma-2026-12-13/",
+     "type": "媒体"
+    },
+    {
+     "name": "LiveScore",
+     "url": "https://www.livescore.com/en/news/football/serie-a/serie-a-lazio-2-1-roma-zaccagni-penalty-wins-feisty-derby-for-leaders-football-italia/",
+     "type": "网站"
+    },
+    {
+     "name": "TNT Sports",
+     "url": "https://www.tntsports.co.uk/football/serie-a/2026-2027/gian-piero-gasperini-red-matias-soule-goal-disallowed-var-dramatic-lazio-v-roma_sto23364254/story.shtml",
+     "type": "媒体"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-14",
+   "section": "国际足球",
+   "type": "球星表态",
+   "storyline": "维尼修斯与穆里尼奥替补风波",
+   "is_followup": true,
+   "heat_level": "A",
+   "heat": "12-13英文站4家报道皇马5比0及穆里尼奥赛后表态：Managing Madrid、Reuters、FotMob、SuperSport（均2026-12-13），Flashscore转录发布会",
+   "title": "穆里尼奥称是时候让维尼修斯安静踢球，皇马5比0奥萨苏纳后谈100胜纪录称本可更好",
+   "speaker": "何塞·穆里尼奥",
+   "about": [
+    "皇家马德里",
+    "维尼修斯",
+    "奥萨苏纳"
+   ],
+   "quotes": [
+    {
+     "text": "是时候让他安静了，让他踢他的足球。他在场上没有麻烦，不挑衅对手，没有任何问题，他处在一个非常平静、非常成熟的状态。",
+     "original": "Es tiempo de dejarlo en paz y dejarle jugar su fútbol. No tiene líos dentro del campo, no tiene provocaciones con adversarios, no tiene ningún problema, está en un plan muy tranquilo, de mucha madurez.",
+     "note": "2026年12月13日皇马5比0奥萨苏纳赛后发布会谈维尼修斯，Flashscore转录"
+    },
+    {
+     "text": "我觉得他现在光着身子（笑）。他是个所有人都喜欢的孩子。不需要一个不可思议的进球来改变感觉。",
+     "original": "Creo que está desnudo (risas). Es un chico al que todos quieren. No hace falta un gol increíble para cambiar sensaciones.",
+     "note": "同场赛后发布会被问维尼修斯现在状态如何，Flashscore转录"
+    },
+    {
+     "text": "本可以更好。我们输掉了不该输的比赛，有些是自己的责任。但好吧，131场比赛100胜是个不错的数字。",
+     "original": "Podría haber sido mejor. Hemos perdido partidos que no deberíamos perder y algunos por culpa propia. Pero bien, es un buen número 100 victorias en 131 partidos.",
+     "note": "同场赛后发布会谈以131场达成西甲100胜、为皇马教练最快，Flashscore转录"
+    },
+    {
+     "text": "他很幸运，因为还有一个对贝林厄姆的点球。",
+     "original": "Ha tenido suerte, porque ha habido otro penalti a Jude Bellingham.",
+     "note": "同场赛后发布会回应蒙卡约拉对点球的说法，Flashscore转录；个别英文转述另有磁带过时句，Flashscore转录未见，收录时须再核原文"
+    },
+    {
+     "text": "他是个讨人喜欢、简单、开放的孩子。他是反明星。他在团队中有分量，但那是自然的分量，不是勉强的。",
+     "original": "Es un chico simpático, simple y abierto. Es la antiestrella. Tiene peso en el grupo, pero un peso natural, nada forzado.",
+     "note": "同场赛后发布会谈贝尔纳多·席尔瓦，Flashscore转录"
+    },
+    {
+     "text": "我觉得既可能也不可能。我们会赢下我们的比赛，另一边有一支伟大的球队、伟大的教练和伟大的球员。我们会尽力做到最好。",
+     "original": "Lo veo posible e imposible. Nosotros ganaremos nuestros partidos y al otro lado hay un gran equipo con un gran entrenador y grandes jugadores. Nosotros haremos lo mejor posible.",
+     "note": "同场赛后发布会谈追赶8分差距，Flashscore转录"
+    }
+   ],
+   "content": "新进展：皇马5比0奥萨苏纳，姆巴佩点球、贝尔纳多·席尔瓦、居莱尔、维尼修斯、埃斯皮87分钟依次进球；皇马40分列第2、落后巴萨8分。穆里尼奥131场达成西甲100胜为皇马教练最快。赛后发布会由Flashscore转录，皇马官网全文未取到，标仅二手转述。赛前护维尼修斯原话已收12-13版，未混入。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-14 06:43",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "data/img/2026-12-14-14.jpg",
+   "sources": [
+    {
+     "name": "Flashscore赛后发布会转录",
+     "url": "https://www.flashscore.cl/noticias/futbol-laliga-ea-sports-mourinho-tras-ganar-a-osasuna-creo-que-vinicius-esta-desnudo/OSdjbMgt/",
+     "type": "网站"
+    },
+    {
+     "name": "皇马官网赛报",
+     "url": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-madrid-osasuna-j16-liga-13-12-2026",
+     "type": "原始"
+    },
+    {
+     "name": "Managing Madrid",
+     "url": "https://www.managingmadrid.com/coach/116688/mourinho-100-wins-in-131-games-i-couldve-done-better",
+     "type": "网站"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/sports/soccer/real-hit-five-past-osasuna-atletico-stumble-again-2026-12-13/",
+     "type": "媒体"
+    },
+    {
+     "name": "FotMob",
+     "url": "https://www.fotmob.com/en-GB/news/1r0j8t593fl0t1h8q95hvnab0n-real-madrid-5-0-osasuna-mourinho-brings-up-century-laliga-victories-style",
+     "type": "网站"
+    },
+    {
+     "name": "SuperSport",
+     "url": "https://supersport.com/football/news/907de9a1-9199-453a-a40e-0aaeb65bf492/real-madrid-rout-osasuna-to-stay-in-liga-title-fight",
+     "type": "媒体"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-15",
+   "section": "国际足球",
+   "type": "争议冲突",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "A",
+   "heat": "12-13英文站3家报道西蒙尼赛后表态：TSN、SoccerNews、OneFootball（均2026-12-13）",
+   "title": "西蒙尼称马竞2比2瓦伦西亚后无话可说，要照镜子自我批评、闭嘴工作",
+   "speaker": "迭戈·西蒙尼",
+   "about": [
+    "马德里竞技",
+    "瓦伦西亚"
+   ],
+   "quotes": [
+    {
+     "text": "没什么好说的。当你想找一个词来解释两场比赛丢八球时——丢八球很少见——这非常困难。所以我不会去解释。",
+     "original": "Nothing to say. When you want to find a word to explain conceding eight goals in two games — eight goals is a rare occurrence — it's very difficult. So I'm not going to explain it.",
+     "note": "2026年12月13日马竞2比2瓦伦西亚赛后，SoccerNews转述"
+    },
+    {
+     "text": "我们需要自我批评，从我开始。",
+     "original": "We need to be self-critical, starting with me.",
+     "note": "同场赛后发布会"
+    },
+    {
+     "text": "我照镜子，批评球队没有做到的事，因为作为教练，确保他们做到是我的责任。",
+     "original": "I'll look in the mirror and critique the things that the team isn't doing: things that, as their coach, it is my responsibility to ensure they do.",
+     "note": "同场赛后发布会"
+    },
+    {
+     "text": "现在我们需要保持安静，努力工作。",
+     "original": "Now we just have to keep quiet and work.",
+     "note": "同场赛后谈接下来赛程"
+    }
+   ],
+   "content": "马竞主场2比2瓦伦西亚，两度领先被扳平，科佩特乌龙与格里马尔多任意球两度领先，萨迪克与丹朱马扳平，杜罗末段染红；马竞联赛三场不胜、落后巴萨13分。西蒙尼赛后称两场丢八球难以解释；发布会原始全文未取到，标仅二手转述。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-13 23:40",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "data/img/2026-12-14-15.jpg",
+   "sources": [
+    {
+     "name": "TSN",
+     "url": "https://www.tsn.ca/soccer/article/atletico-madrid-stumble-again-lose-more-ground-in-title-race-with-valencia-draw-n1-50745767/",
+     "type": "媒体"
+    },
+    {
+     "name": "SoccerNews",
+     "url": "https://www.soccernews.com/simeone-lost-for-words-as-atletico-extend-slump-after-valencia-draw/410023/",
+     "type": "网站"
+    },
+    {
+     "name": "OneFootball",
+     "url": "https://onefootball.com.br/en/news/simeone-ill-be-self-critical-to-get-more-out-of-the-team-43954247",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-16",
+   "section": "中国足球",
+   "type": "球迷舆论",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "A",
+   "heat": "虎扑青少年足球帖2026-12-13 16:00，实测119回复/13701浏览，回复达100计A级",
+   "title": "虎扑热议U13国字号名单选拔，嗨球少年等队0入选引争论",
+   "speaker": "",
+   "about": [
+    "U13国足",
+    "嗨球少年"
+   ],
+   "quotes": [
+    {
+     "text": "2026年U13中青赛的参赛要求是：2012年9月1日至2013年12月31日，那么U13选择的话如果要求2013年之后出生的，很多人入选不了不是很正常？",
+     "original": "",
+     "note": "虎扑网友解释年龄口径"
+    },
+    {
+     "text": "嗨球参加13中青赛的全是13的，其他不少是小12做主力，选u13国字号12自然没法参加。",
+     "original": "",
+     "note": "虎扑网友"
+    }
+   ],
+   "content": "12月13日虎扑青少年足球区热帖争论U13国字号名单，质疑嗨球少年0入选、广州0人、河南首发多为12年龄段等问题。另一派网友指出中青赛与国字号年龄口径不同，小12球员本就无法入选13年龄段名单，帖中关系户说法均为球迷猜测，未经证实。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-13 16:00",
+   "cn_coverage": "仅粉丝搬运",
+   "verify": "存疑",
+   "image": "",
+   "sources": [
+    {
+     "name": "虎扑",
+     "url": "https://bbs.hupu.com/644611979.html",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-17",
+   "section": "梅罗",
+   "type": "剧情线",
+   "storyline": "C罗退出国家队",
+   "is_followup": true,
+   "heat_level": "B",
+   "heat": "未见明显传播",
+   "title": "C罗姐姐埃尔玛：他退出国家队是自己解决、自己决定离开时间",
+   "speaker": "埃尔玛·阿韦罗",
+   "about": [
+    "C罗"
+   ],
+   "quotes": [
+    {
+     "text": "不，因为我看到我弟弟状态很好。那是他经历并自己解决的过程。我看得出他没事。他在自己决定该离开时离开了。",
+     "original": "No, because I saw that my brother was doing well. It was a process that he went through and resolved himself. I could see that he was fine. He left when he decided it was time to leave.",
+     "note": "被问是否因退出国家队风波难过"
+    }
+   ],
+   "content": "新进展：2026年12月12日晚，C罗姐姐埃尔玛·阿韦罗在里斯本Gala dos Sonhos受访，12月13日被多家英文站转述。她称弟弟状态很好，退出葡萄牙国家队是他自己走完并解决的过程，离开时间由他本人决定；原始采访链接未取到，引语为聚合转述文本。",
+   "said_at": "2026-12-12",
+   "surfaced_at": "2026-12-13 23:00",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "Soy Futbol",
+     "url": "https://www.soyfutbol.com/en/news/cristiano-ronaldos-sister-clarifies-forward-decided-his-portugal-exit-independently-20261213-0062.html",
+     "type": "网站"
+    },
+    {
+     "name": "AfroAsiaMedia",
+     "url": "https://afroasiamedia.com/en/articles/elma-aveiro-ronaldo-will-go-beyond-1-000-goals-as-she-reveals-he-is-wonderful-after-portugal-exit",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-18",
+   "section": "梅罗",
+   "type": "剧情线",
+   "storyline": "C罗退出国家队",
+   "is_followup": true,
+   "heat_level": "B",
+   "heat": "未见明显传播",
+   "title": "何塞·戈麦斯炮轰热苏斯与葡萄牙足协：当时处理得一团糟，希望关系修复",
+   "speaker": "何塞·戈麦斯",
+   "about": [
+    "C罗",
+    "热苏斯"
+   ],
+   "quotes": [
+    {
+     "text": "发生的事是灾难性的。我认为葡萄牙足协和若热（热苏斯）当时没有妥善处理，也没有管理好发生的事。我希望足协与克里斯蒂亚诺的关系能修复，因为他是葡萄牙历史最佳球员。",
+     "original": "What happened was disastrous. I think the Portuguese federation and Jorge (Jesus) did not handle the situation properly at the time, and they did not manage what happened well. I hope the relationship between the federation and Cristiano can be repaired, because he is the best player in Portugal's history.",
+     "note": "接受Al Arabiya采访，Yardbarker约12月10日刊出"
+    }
+   ],
+   "content": "新进展：胡拜尔主帅、葡萄牙教练何塞·戈麦斯接受Al Arabiya采访谈C罗退出国家队，Yardbarker于2026年12月10日前后刊出英文转述。他直言足协与热苏斯当时处理失当，希望双方修复关系，并称C罗是葡萄牙历史最佳球员；原始采访未取到。",
+   "said_at": "2026-12-10",
+   "surfaced_at": "2026-12-10 20:00",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "Yardbarker",
+     "url": "https://www.yardbarker.com/soccer/articles/jos_gomes_hits_out_at_jesus_over_ronaldo_and_reveals_truth_behind_trezeguet_links/s1_17790_44692433",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-19",
+   "section": "梅罗",
+   "type": "名人评价",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "B",
+   "heat": "未见明显传播",
+   "title": "何塞·戈麦斯：C罗仍是禁区内最佳葡萄牙球员，让进攻以他终结他必进球",
+   "speaker": "何塞·戈麦斯",
+   "about": [
+    "C罗"
+   ],
+   "quotes": [
+    {
+     "text": "在我看来，C罗仍是禁区内最佳的葡萄牙球员，也是最佳的纯中锋。他随时能进球，如果你把球队组织成让进攻以C罗终结，他无疑会进球。",
+     "original": "In my opinion, Ronaldo is still the best Portuguese player inside the penalty area and the best out-and-out striker. He can score at any moment, and if you organise your team so that attacks end with Ronaldo, he will undoubtedly score.",
+     "note": "同一Al Arabiya采访"
+    },
+    {
+     "text": "进球是足球最难的事。每支球队都需要能把球送进网的人。你可以踢得好，但没有能进球的人就赢不了，而C罗是能做到这点的有影响力球员。",
+     "original": "Scoring is the hardest thing in football. Every team needs players who can find the net. You can play well, but you won't win if you don't have a player who puts the ball in the goal, and Ronaldo is an influential player who is capable of doing that.",
+     "note": "同一采访"
+    }
+   ],
+   "content": "与上一条同属何塞·戈麦斯接受Al Arabiya的采访，前条已摘他炮轰足协与热苏斯部分，本条为未摘的技战术评价：他认为41岁的C罗仍是禁区内最可靠的终结者，球队应围绕他设计进攻终结。Yardbarker约2026年12月10日刊出英文转述。",
+   "said_at": "2026-12-10",
+   "surfaced_at": "2026-12-10 20:00",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "Yardbarker",
+     "url": "https://www.yardbarker.com/soccer/articles/jos_gomes_hits_out_at_jesus_over_ronaldo_and_reveals_truth_behind_trezeguet_links/s1_17790_44692433",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-20",
+   "section": "梅罗",
+   "type": "剧情线",
+   "storyline": "特维斯告别赛梅罗同队",
+   "is_followup": true,
+   "heat_level": "B",
+   "heat": "talkSPORT、Yardbarker 2家英文站2026-12-13刊出，未达A级家数",
+   "title": "56岁范德萨跟荷兰第三级别队训练，备战12月20日特维斯告别赛",
+   "speaker": "",
+   "about": [
+    "范德萨",
+    "梅西",
+    "特维斯"
+   ],
+   "quotes": [],
+   "content": "新进展：2026年12月13日talkSPORT与Yardbarker报道，56岁范德萨跟随荷兰第三级别球队VV Katwijk训练，为12月20日糖果盒球场特维斯告别赛保持状态。梅西已确认参加该场告别赛，C罗同日有利雅得胜利沙特超级杯半决赛，参加许可仍无官宣。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-13 22:00",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "talkSPORT",
+     "url": "https://talksport.com/football/4765028/edwin-van-der-sar-trains-return-football/",
+     "type": "媒体"
+    },
+    {
+     "name": "Yardbarker",
+     "url": "https://www.yardbarker.com/soccer/articles/edwin_van_der_sar_steps_up_preparations_for_la_bombonera_return_as_former_man_utd_goalkeeper_joins_third_division_side_ahead_of_carlos_tevez_testimonial/s1_17790_44706048",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-21",
+   "section": "梅罗",
+   "type": "剧情线",
+   "storyline": "特维斯告别赛梅罗同队",
+   "is_followup": true,
+   "heat_level": "B",
+   "heat": "Pergamino Virtual、Radio El Mundo Deportes、24x7 Noticias等阿根廷媒体2026-12-13刊出",
+   "title": "特维斯告别赛再添巴蒂斯塔利亚、科尔多瓦，音乐表演嘉宾确认",
+   "speaker": "",
+   "about": [
+    "特维斯",
+    "梅西"
+   ],
+   "quotes": [],
+   "content": "新进展：2026年12月13日多家阿根廷媒体转TyC Sports消息，特维斯12月20日告别赛新增确认嘉宾巴蒂斯塔利亚与奥斯卡·科尔多瓦，La Mona Jiménez、Los Manseros Santiagueños的音乐表演亦确认。梅西、鲁尼、阿圭罗等在名单中，C罗仍未确认，利雅得胜利赛程是主要障碍。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-13 23:30",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "Pergamino Virtual",
+     "url": "https://www.pergaminovirtual.com.ar/amp/la-despedida-de-carlos-tevez-suma-estrellas-messi-rooney-colapinto-y-un-show-musical-en-la-bombonera-17693.html",
+     "type": "媒体"
+    },
+    {
+     "name": "Radio El Mundo Deportes",
+     "url": "https://www.radioelmundodeportes.com/2026/12/13/la-despedida-de-carlos-tevez-sumo-dos-nuevos-invitados-historicos-todos-los-confirmados/",
+     "type": "媒体"
+    },
+    {
+     "name": "24x7 Noticias",
+     "url": "https://www.24x7noticias.com/principal/13/12/2026/carlos-tevez-confirmo-a-dos-leyendas-de-boca-para-su-partido-despedida-en-la-bombonera",
+     "type": "媒体"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-22",
+   "section": "梅罗",
+   "type": "剧情线",
+   "storyline": "梅西去向和退役",
+   "is_followup": true,
+   "heat_level": "B",
+   "heat": "未见明显传播",
+   "title": "基利·冈萨雷斯筹划迈阿密重建：至少三名新援，降低对梅西过度依赖",
+   "speaker": "",
+   "about": [
+    "梅西",
+    "迈阿密国际"
+   ],
+   "quotes": [],
+   "content": "新进展：2026年12月13日Pasión Fútbol报道，迈阿密国际季后赛首轮被哥伦布机员淘汰后，主帅基利·冈萨雷斯筹划防线重建、至少引进三名新援，以降低对梅西的过度依赖。球队常规赛打进80球，但季后赛两场0进球，梅西被限制时缺少替代进攻点；报道无基利逐字原话。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-14 00:30",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "Pasión Fútbol",
+     "url": "https://www.pasionfutbol.com/en/news/kily-gonzalez-prepares-inter-miami-overhaul-the-players-who-could-leave-lionel-messis-team-in-2027-20261213-0009.html",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-23",
+   "section": "梅罗",
+   "type": "剧情线",
+   "storyline": "梅西去向和退役",
+   "is_followup": true,
+   "heat_level": "B",
+   "heat": "未见明显传播",
+   "title": "迈阿密愿听取贝尔特拉梅报价，苏亚雷斯续约谈判中角色或变",
+   "speaker": "",
+   "about": [
+    "梅西",
+    "贝尔特拉梅",
+    "苏亚雷斯"
+   ],
+   "quotes": [],
+   "content": "新进展：2026年12月13日Pasión Fútbol援引AS与Sports Illustrated报道，迈阿密国际愿听取对指定球员贝尔特拉梅的报价，他2026年1月以约1500万美元从蒙特雷加盟、表现未达预期，合同至2028-29赛季。苏亚雷斯合同到期仍在谈判，常规赛17球12助攻，留队角色可能调整。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-14 06:30",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "Pasión Fútbol",
+     "url": "https://www.pasionfutbol.com/en/news/inter-miami-could-listen-to-offers-for-german-berterame-as-kily-gonzalez-reshapes-lionel-messis-team-for-2027-20261213-0017.html",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-24",
+   "section": "梅罗",
+   "type": "剧情线",
+   "storyline": "梅西去向和退役",
+   "is_followup": true,
+   "heat_level": "B",
+   "heat": "未见明显传播",
+   "title": "迈阿密谈判买断米卡埃尔，巴西报道称帕尔梅拉斯同意约500万美元出售",
+   "speaker": "",
+   "about": [
+    "梅西",
+    "迈阿密国际"
+   ],
+   "quotes": [],
+   "content": "新进展：2026年12月13日Pasión Fútbol报道，迈阿密国际12月10日确认正谈判留住巴西中卫米卡埃尔，巴西方面消息称帕尔梅拉斯已同意约500万美元出售，他可能签五年合同但俱乐部尚未官宣。这是基利·冈萨雷斯围绕梅西重建防线的第一步，法尔孔与雷吉隆未来仍未定。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-14 00:30",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "Pasión Fútbol",
+     "url": "https://www.pasionfutbol.com/en/news/inter-miami-negotiates-micaels-return-as-lionel-messis-team-prepares-to-rebuild-its-defense-for-2027-20261213-0008.html",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-25",
+   "section": "梅罗",
+   "type": "剧情线",
+   "storyline": "迷你罗进利雅得胜利一线队",
+   "is_followup": true,
+   "heat_level": "B",
+   "heat": "Yardbarker 2026-12-12刊出、Billionaires.Africa 2026-12-13再刊，未达A级家数",
+   "title": "迷你罗三年职业合同再发酵：年薪30万欧加15万奖金，商业收入或近90万欧",
+   "speaker": "",
+   "about": [
+    "迷你罗",
+    "C罗"
+   ],
+   "quotes": [],
+   "content": "新进展：2026年12月12至13日英文站再报迷你罗首份职业合同细节：三年期、年薪30万欧元加15万欧元奖金，商业收入可使年总额接近90万欧元。俱乐部仍未官宣，须先过沙特联赛财务控制部门；他11月30日首次跟一线队训练，尚无正式比赛首秀，合同与注册均未落地。",
+   "said_at": "2026-12-12",
+   "surfaced_at": "2026-12-13 20:00",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "Yardbarker",
+     "url": "https://www.yardbarker.com/soccer/articles/cristiano_ronaldo_jr_set_for_first_professional_contract_with_al_nassr_worth_nearly_1_million_a_year/s1_17790_44700990",
+     "type": "网站"
+    },
+    {
+     "name": "Billionaires.Africa",
+     "url": "https://www.billionaires.africa/2026/12/13/portuguese-billionaire-cristiano-ronaldos-son-nears-first-al-nassr-contract-worth-up-to-eur900-000/",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-26",
+   "section": "梅罗",
+   "type": "对比反差",
+   "storyline": "",
+   "is_followup": true,
+   "heat_level": "B",
+   "heat": "未见明显传播",
+   "title": "环球足球奖最终轮投票12月14日截止，全球投票超600万，梅西C罗分列不同名单",
+   "speaker": "",
+   "about": [
+    "梅西",
+    "C罗"
+   ],
+   "quotes": [],
+   "content": "新进展：2026年环球足球奖12月28日在迪拜举行，最终轮投票至12月14日，全球投票已超600万。梅西入围最佳男球员14人及最佳前锋名单，C罗未进最佳男球员名单、入围最佳中东球员6人，与菲利克斯、布努、鲁本·内维斯、拉希米、托尼竞争；名单本身12月12日已收，本条为投票截止与票数新进展。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-13 21:00",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "Mid-East.info",
+     "url": "https://mid-east.info/worldwide-voting-surpasses-six-million-for-17th-beyond-developments-globe-soccer-awards-as-atlantis-the-palm-confirmed-as-host-venue/",
+     "type": "网站"
+    },
+    {
+     "name": "AfricaSoccer",
+     "url": "https://africasoccer.com/hakimi-messi-mbappe-2026-globe-soccer-awards/",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-27",
+   "section": "梅罗",
+   "type": "剧情线",
+   "storyline": "",
+   "is_followup": true,
+   "heat_level": "B",
+   "heat": "未见明显传播",
+   "title": "内马尔希望雷纳托·高乔执教桑托斯，MSN迈阿密重聚进一步落空",
+   "speaker": "",
+   "about": [
+    "内马尔",
+    "梅西",
+    "苏亚雷斯"
+   ],
+   "quotes": [],
+   "content": "新进展：2026年12月13日OneFootball报道，桑托斯主席特谢拉连任后足球部门结构预计不变、内马尔父亲继续任CEO，内马尔希望雷纳托·高乔接任主帅，库卡合同至12月31日预计不留，迪尼斯、多里瓦尔亦是候选。内马尔留队重建，令其与梅西、苏亚雷斯在迈阿密重聚的传闻进一步落空。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-14 01:00",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "OneFootball",
+     "url": "https://onefootball.com.br/en/news/neymar-wants-renato-gaucho-at-santos-heres-the-situation-43954927",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-28",
+   "section": "梅罗",
+   "type": "名人评价",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "B",
+   "heat": "未见明显传播",
+   "title": "拉波尔塔：三四年前已拒绝巴黎2.5亿欧求购亚马尔，他是战略资产无价",
+   "speaker": "拉波尔塔",
+   "about": [
+    "亚马尔",
+    "梅西"
+   ],
+   "quotes": [
+    {
+     "text": "三四年前，我们已经拒绝了巴黎圣日耳曼对亚马尔2.5亿欧元的报价。",
+     "original": "Three or four years ago, we already rejected an offer of €250 million from PSG for Lamine Yamal.",
+     "note": "Tuttosport采访"
+    },
+    {
+     "text": "亚马尔是我们的战略资产，无法用价格衡量。",
+     "original": "Lamine is a strategic asset for us, and no price can be put on him.",
+     "note": "同一采访"
+    }
+   ],
+   "content": "与上一条同属拉波尔塔2026年12月13日被转述的Tuttosport采访，前条已摘梅西与亚马尔评价，本条为未摘的转会表态：巴萨三四年前拒绝巴黎2.5亿欧元报价，亚马尔被定性为无价的战略资产。报价细节仅见转述，无巴黎方面确认，成稿须标明。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-13 22:00",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "OneFootball",
+     "url": "https://onefootball.com.br/en/news/laporta-calls-lamine-yamal-a-genius-but-says-messi-comparisons-must-stop-43953947",
+     "type": "网站"
+    },
+    {
+     "name": "Yardbarker",
+     "url": "https://www.yardbarker.com/soccer/articles/laporta_this_coach_was_behind_flicks_appointment_and_yamal_is_untouchable/s1_17790_44705199",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-29",
+   "section": "梅罗",
+   "type": "名人评价",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "B",
+   "heat": "未见明显传播",
+   "title": "费尔南多·略伦特：梅西是史上最佳，他持续展现的东西令人敬畏",
+   "speaker": "费尔南多·略伦特",
+   "about": [
+    "梅西"
+   ],
+   "quotes": [
+    {
+     "text": "史上最佳球员。",
+     "original": "the greatest player in history",
+     "note": "纽约FIFA Football Legends活动受访谈梅西"
+    },
+    {
+     "text": "他持续展现的东西令人敬畏，尤其是对年轻人。这是给所有年轻球员的一课——一个展现不断进步、创造历史之饥渴的榜样。",
+     "original": "What he continues to demonstrate is awe-inspiring, especially for young people. It's a lesson for all young players—a role model showing that hunger to constantly improve and make history",
+     "note": "同一活动"
+    }
+   ],
+   "content": "All Football于2026年12月12至14日再刊费尔南多·略伦特在纽约FIFA Football Legends活动的采访，他回忆2010年世界杯决赛前夜的紧张，并称梅西是史上最佳、是年轻人榜样。活动具体日期报道未写明，said_at按再刊窗口记12月12日，成稿勿写死采访日。",
+   "said_at": "2026-12-12",
+   "surfaced_at": "2026-12-14 08:00",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "All Football",
+     "url": "https://m.allfootballapp.com/amp/news/Headline/Llorente-Messi-is-the-greatest-player-in-history-a-role-model-for-youth/4836810",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-30",
+   "section": "梅罗",
+   "type": "名人评价",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "B",
+   "heat": "未见明显传播",
+   "title": "大罗沉默选射手环节只为贝利表态：贝利是史上最佳，他是另一个级别",
+   "speaker": "罗纳尔多（大罗）",
+   "about": [
+    "贝利",
+    "C罗",
+    "梅西"
+   ],
+   "quotes": [
+    {
+     "text": "贝利是史上最佳。他是另一个级别。",
+     "original": "Pele is the best of all time. He is another level.",
+     "note": "保持沉默直到听到比自己强的射手环节"
+    }
+   ],
+   "content": "2026年12月13日GiveMeSport内容被转述：大罗在保持沉默直到听到比自己强的射手环节中，对凯恩、亨利、姆巴佩、伊布、劳尔、鲁尼、C罗均未表态，只对贝利开口称其史上最佳、另一个级别。原始视频与GiveMeSport原文链接未取到，仅有转述站，成稿须标二手。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-13 21:00",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "Meterplane",
+     "url": "https://meterplane.com/a/35294-ronaldo-nazario-named-the-only-striker-better-than-him-in-history",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-31",
+   "section": "梅罗",
+   "type": "往事旧闻",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "B",
+   "heat": "Times of India系内容2026-12-13再刊，Tribal Football等旧刊同题",
+   "title": "斯科拉里忆梅西质问金球投票：你从不投我，他答C罗像我儿子",
+   "speaker": "斯科拉里",
+   "about": [
+    "梅西",
+    "C罗"
+   ],
+   "quotes": [
+    {
+     "text": "梅西对我说：头儿，你从不把金球奖票投给我，你总是投克里斯蒂亚诺。我回答：我必须投克里斯蒂亚诺，他对我像儿子一样。",
+     "original": "Messi told me: 'Boss, you never voted for me for the Ballon d'Or, you always voted for Cristiano.' And I replied: 'I have to vote for Cristiano, he's like a son to me.'",
+     "note": "Abre Aspas节目回忆"
+    }
+   ],
+   "content": "斯科拉里在Abre Aspas节目的旧访谈2026年12月13日被Times of India系内容再刊翻红：他曾执教葡萄牙国家队，称梅西当面质问他金球投票从不投自己，他以C罗像儿子作答。原访谈为2026年5月前后刊出，said_at按5月记，成稿须写明是旧话再刊而非新采访。",
+   "said_at": "2026-05",
+   "surfaced_at": "2026-12-13 16:30",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "Tribal Football",
+     "url": "https://www.tribalfootball.com/article/former-portugal-boss-scolari-shares-insight-on-ronaldo-vs-messi-da44f53d-9581-4a2c-8178-371ee50a8b7f",
+     "type": "网站"
+    },
+    {
+     "name": "SportBlits",
+     "url": "https://sportblits.com/felipe-scolari-messi-ronaldo-ballon-dor-votes/",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-32",
+   "section": "梅罗",
+   "type": "名人评价",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "B",
+   "heat": "未见明显传播",
+   "title": "斯科拉里：梅西是天才闭眼也知球在哪，C罗不是天生天才、靠意志成天才",
+   "speaker": "斯科拉里",
+   "about": [
+    "梅西",
+    "C罗"
+   ],
+   "quotes": [
+    {
+     "text": "梅西是天才。如果他闭上眼睛，他知道球在哪里。克里斯蒂亚诺不是天生的天才。他靠意志和投入成为了天才。",
+     "original": "Messi is a genius. If he closes his eyes, he knows where the ball is. Cristiano wasn't born a genius. He became a genius through his will and dedication.",
+     "note": "Abre Aspas节目"
+    }
+   ],
+   "content": "与上一条同属斯科拉里Abre Aspas旧访谈，2026年12月13日再刊翻红，前条已摘金球投票回忆，本条为未摘的天赋论：梅西是天生天才，C罗靠意志与投入后天成为天才。他还回忆弗格森当年常致电担心年轻C罗训练过度，原始节目未核。",
+   "said_at": "2026-05",
+   "surfaced_at": "2026-12-13 16:30",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "Tribal Football",
+     "url": "https://www.tribalfootball.com/article/former-portugal-boss-scolari-shares-insight-on-ronaldo-vs-messi-da44f53d-9581-4a2c-8178-371ee50a8b7f",
+     "type": "网站"
+    },
+    {
+     "name": "SportBlits",
+     "url": "https://sportblits.com/felipe-scolari-messi-ronaldo-ballon-dor-votes/",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-33",
+   "section": "梅罗",
+   "type": "名人评价",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "B",
+   "heat": "懂球帝早报2026-12-13收录该纪录片片段",
+   "title": "西班牙纪录片披露德拉富恩特备战葡萄牙：唯一不能让他单独待着的是罗纳尔多",
+   "speaker": "德拉富恩特",
+   "about": [
+    "C罗"
+   ],
+   "quotes": [
+    {
+     "text": "唯一一个永远不能让他单独待着的是罗纳尔多。",
+     "original": "El único que no puede estar nunca solo es Ronaldo.",
+     "note": "纪录片中德拉富恩特在对葡萄牙的淘汰赛前讲话"
+    }
+   ],
+   "content": "2026年12月11日西班牙足协与Prime Video合作的世界杯夺冠纪录片上线，懂球帝12月13日早报收录其中片段：德拉富恩特备战葡萄牙时强调必须时刻盯防C罗。纪录片记录西班牙52天夺冠历程、决赛1比0加时胜阿根廷；本条引语为中文转述，西语原句未取到，original留空。",
+   "said_at": "2026-12-11",
+   "surfaced_at": "2026-12-13 08:00",
+   "cn_coverage": "中文媒体已报",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "懂球帝",
+     "url": "https://pc.dongqiudi.com/articles/6752987.html",
+     "type": "媒体"
+    },
+    {
+     "name": "El País",
+     "url": "https://elpais.com/deportes/futbol/2026-12-11/los-52-dias-de-espana-en-el-mundial-la-musica-que-pedia-de-la-fuente-el-golf-lamentable-de-cucurella-y-la-siesta-final-de-lamine-yamal.html",
+     "type": "媒体"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-34",
+   "section": "梅罗",
+   "type": "往事旧闻",
+   "storyline": "特维斯告别赛梅罗同队",
+   "is_followup": true,
+   "heat_level": "B",
+   "heat": "GiveMeSport 2026-12-05刊出，结合12月20日告别赛再被提起",
+   "title": "埃弗拉忆2022世界杯决赛后在车里哭：我没预料到，三天都在痛",
+   "speaker": "埃弗拉",
+   "about": [
+    "梅西",
+    "姆巴佩"
+   ],
+   "quotes": [
+    {
+     "text": "我现场看了比赛，我哭了。我没预料到。法国对阿根廷，我说实话，我去了车里哭了。三天我都在痛。",
+     "original": "I watched the match live and I cried. I did not expect it. France-Argentina, I tell you the truth, I went to my car and I cried. For three days I was in pain.",
+     "note": "回忆2022世界杯决赛"
+    },
+    {
+     "text": "姆巴佩上演帽子戏法。你在决赛进三球却没赢下决赛。你看这多不可思议！",
+     "original": "Kylian [Mbappe] scores a hat-trick. You score a hat-trick, three goals in the final and you don't win the final. You see it was incredible!",
+     "note": "同一回忆"
+    }
+   ],
+   "content": "新进展：GiveMeSport2026年12月5日刊出埃弗拉旧话，因他与梅西12月20日将在特维斯告别赛同队再被提起。埃弗拉称边路对位梅西自己能应付，但2022年世界杯决赛法国输给梅西的阿根廷后，他在车里哭了三天；原话出处节目未注明，属二手转述。",
+   "said_at": "2022-12",
+   "surfaced_at": "2026-12-05 20:00",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "GiveMeSport",
+     "url": "https://www.givemesport.com/lionel-messi-cristiano-ronaldo-patrice-evra-cried-football-soccer/",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-35",
+   "section": "梅罗",
+   "type": "往事旧闻",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "B",
+   "heat": "DailySports 2026-10-13刊出，近两日被再引",
+   "title": "皮尔斯·摩根称C罗私下说梅西是他见过最佳球员，不算没现场看过的自己",
+   "speaker": "皮尔斯·摩根",
+   "about": [
+    "C罗",
+    "梅西"
+   ],
+   "quotes": [
+    {
+     "text": "我第一次在都灵和克里斯蒂亚诺共进晚餐时，他说梅西是他见过的最佳球员。不算他自己，因为他没现场看过自己踢球。",
+     "original": "When I first had dinner with Cristiano in Turin, he said Messi was the best player he'd ever seen. Excluding himself, because he hadn't watched him live.",
+     "note": "摩根转述都灵晚餐私下对话"
+    }
+   ],
+   "content": "皮尔斯·摩根2026年10月12至13日透露的旧话近两日被再引：他称C罗在尤文时期都灵晚餐私下说梅西是自己见过的最佳球员。这是摩根单方转述的私下对话，非C罗公开原话，无第二信源印证，成稿必须写明转述性质，不得写成C罗公开表态。",
+   "said_at": "2026-10-12",
+   "surfaced_at": "2026-12-13 20:00",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "DailySports",
+     "url": "https://dailysports.net/news/hes-the-best-ive-ever-seen-morgan-reveals-what-ronaldo-personally-told-him-about-messi/",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-36",
+   "section": "梅罗",
+   "type": "往事旧闻",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "B",
+   "heat": "金球奖官方2026-12-07公布投票记录，英文站12月7至13日转述",
+   "title": "金球奖公布2010至2015队长投票：梅西与C罗从未投给对方",
+   "speaker": "",
+   "about": [
+    "梅西",
+    "C罗"
+   ],
+   "quotes": [],
+   "content": "2026年12月7日金球奖官方公布2010至2015年国家队队长投票记录，英文站随后转述：梅西六届前三均未投C罗，C罗亦从未投梅西且2011、2012两年未投票。莱万、施魏因施泰格、戈丁、费迪南德、朴智星等也从未投过两人中至少一人，该旧记录本周被重新热议。",
+   "said_at": "2026-12-07",
+   "surfaced_at": "2026-12-07 23:00",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "WiseVoter",
+     "url": "https://wisevoter.com/world/2026/12/07/ronaldo-messi-never-voted-ballon-dor",
+     "type": "网站"
+    },
+    {
+     "name": "Bundle",
+     "url": "https://www.bundle.app/en/sports/petty-goat-rivalry-cristiano-ronaldo-and-lionel-messi-literally-never-voted-for-each-other-in-the-ballon-dor-2b1ec161-2a73-588f-ae91-9bd874111400",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-37",
+   "section": "梅罗",
+   "type": "赛场热点",
+   "storyline": "C罗千球",
+   "is_followup": true,
+   "heat_level": "B",
+   "heat": "World Soccer Talk、Yardbarker 2家英文站2026-12-13刊出",
+   "title": "C罗助攻萨穆·科斯塔绝杀，结束自2月以来近10个月俱乐部国家队助攻荒",
+   "speaker": "",
+   "about": [
+    "C罗",
+    "萨穆·科斯塔"
+   ],
+   "quotes": [],
+   "content": "新进展：2026年12月12日利雅得胜利2比1沙巴布，C罗84分钟助攻萨穆·科斯塔绝杀，英文站12月13日集中整理数据：这是他自2026年2月对纳杰马以来俱乐部与国家队首个助攻、本季首助、2026年第2助，生涯助攻262次；萨穆是自2025年10月菲利克斯以来首位在沙特联赛接到C罗助攻的葡萄牙球员。战报本身12月13日已收，本条为助攻荒数据角度。",
+   "said_at": "2026-12-12",
+   "surfaced_at": "2026-12-13 22:00",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "World Soccer Talk",
+     "url": "https://worldsoccertalk.com/news/cristiano-ronaldo-has-new-reason-to-celebrate-after-ending-al-nassr-drought-that-lasted-since-february-2026/",
+     "type": "网站"
+    },
+    {
+     "name": "Yardbarker",
+     "url": "https://www.yardbarker.com/soccer/articles/after_10_months_ronaldo_makes_headlines_with_historic_assist_for_al_nassr/s1_17790_44706213",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-38",
+   "section": "梅罗",
+   "type": "争议冲突",
+   "storyline": "",
+   "is_followup": true,
+   "heat_level": "B",
+   "heat": "OneFootball、SoccerNews、Football360 2026-12-13刊出同一发布会不同片段",
+   "title": "波斯特科格鲁赛后未摘句：不想谈引援，要提高球员标准而不是贬低他们",
+   "speaker": "安格·波斯特科格鲁",
+   "about": [
+    "利雅得胜利",
+    "C罗"
+   ],
+   "quotes": [
+    {
+     "text": "我不想谈新引援。我想提高我的球员的标准、让他们变得更好，而不是贬低他们。",
+     "original": "I don't want to talk about new signings. I want to raise my players' standards and better them, not belittle them.",
+     "note": "沙巴布赛后发布会"
+    },
+    {
+     "text": "球队精神非常好，因为我每天在训练中看到他们。必须尊重那些没首发的球员，他们心态很好。",
+     "original": "There's a very good team spirit because I see them every day at training. You have to respect that the players who are not starting have a good mentality.",
+     "note": "同一发布会"
+    },
+    {
+     "text": "我信任他们；我每天看他们训练，我信任他们。我不在乎他们是沙特人还是外援；这不让我担心。",
+     "original": "I trust them; I watch them every day and I trust them. I don't care if they're Saudi or they're foreigners; it doesn't worry me.",
+     "note": "同一发布会"
+    }
+   ],
+   "content": "新进展：2026年12月12日利雅得胜利2比1沙巴布同一场赛后发布会，12月13日已收他回击记者部分，本条为未摘句：他拒绝谈引援、强调信任替补与本土球员。OneFootball、SoccerNews、Football360于12月13日刊出不同片段，引语为英文转述文本。",
+   "said_at": "2026-12-12",
+   "surfaced_at": "2026-12-13 20:00",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "OneFootball",
+     "url": "https://onefootball.com.br/en/news/postecoglou-hails-spirit-as-ronaldo-inspired-comeback-takes-al-nassr-joint-top-43952600",
+     "type": "网站"
+    },
+    {
+     "name": "SoccerNews",
+     "url": "https://www.soccernews.com/postecoglou-after-al-nassrs-ronaldo-inspired-win-i-dont-want-to-talk-about-new-signings/409983/",
+     "type": "网站"
+    },
+    {
+     "name": "Football360",
+     "url": "https://football360.com.au/ange-postecoglou-al-nassr-saudi-media-press-conference/",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-39",
+   "section": "梅罗",
+   "type": "剧情线",
+   "storyline": "C罗千球",
+   "is_followup": true,
+   "heat_level": "B",
+   "heat": "World Soccer Talk 2026-12-13刊出赛程调整报道",
+   "title": "利雅得胜利对费哈拟提前开球至当地17时30分，等沙特联赛批准",
+   "speaker": "",
+   "about": [
+    "C罗",
+    "利雅得胜利"
+   ],
+   "quotes": [],
+   "content": "新进展：2026年12月13日World Soccer Talk援引沙特记者阿卜杜勒阿齐兹·奥赛米报道，利雅得胜利与费哈已同意将12月16日联赛第16轮开球由当地20时提前至17时30分，仍待沙特联赛批准。胜利15轮37分列第二，费哈15分列第十二；此役是C罗989球后冲击990球的下一场，伊尼戈·马丁内斯已恢复合练。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-14 06:00",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "World Soccer Talk",
+     "url": "https://worldsoccertalk.com/news/cristiano-ronaldos-al-nassr-secures-saudi-pro-league-fixture-change-ahead-of-al-fayha-clash-with-one-final-hurdle-remaining/",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-40",
+   "section": "国际足球",
+   "type": "球星表态",
+   "storyline": "",
+   "is_followup": true,
+   "heat_level": "B",
+   "heat": "12-13 Sky Sports赛报与Reuters报道厄德高赛后采访，共2家，未达A级英文站门槛",
+   "title": "厄德高梅开二度后称阿森纳展现了强大心态，为球队熬过艰难时刻感到骄傲",
+   "speaker": "马丁·厄德高",
+   "about": [
+    "阿森纳",
+    "伯恩茅斯",
+    "凯·哈弗茨"
+   ],
+   "quotes": [
+    {
+     "text": "我觉得我们开局不错，进球改变了势头。我觉得我们掌控了比赛，展现了强大的心态和团队精神。下半场我们统治了比赛，打进了几个好球。我们经历了艰难的几周，最终以一场漂亮的胜利过关。",
+     "original": "I thought we started the game good and the goals changed the momentum. I thought we took control of the game and we showed great mentality and great team spirit. The second half we dominated and scored some good goals. We've had a few tough weeks and we got over the line with a good win.",
+     "note": "2026年12月13日阿森纳4比1伯恩茅斯赛后接受Sky Sports采访，Sky/Reuters转述"
+    },
+    {
+     "text": "就是非常开心。我为球队感到骄傲，为他们熬过艰难时刻、并以今天这样的方式回应感到骄傲。太棒了。",
+     "original": "Just really happy. I'm just proud of the team, you know, for getting through a tough moment and responding in the way we did today. Brilliant.",
+     "note": "同场赛后Sky Sports采访"
+    },
+    {
+     "text": "我们就是商量一下，谁感觉好谁来罚。凯说他想罚第一个，说实话他也想罚第二个，但他让给了我。我们都罚进了，这才是最重要的。",
+     "original": "We just speak and whoever feels good. Kai Havertz was up for the first one and to be fair, he wanted to take the second one as well but he gave it to me. We both scored, though, that's the main thing.",
+     "note": "同场赛后谈两粒点球分工，Yardbarker转述Sky采访"
+    }
+   ],
+   "content": "新进展：厄德高在阿森纳4比1伯恩茅斯一役点球加运动战梅开二度，本季联赛已进8球，阿森纳结束六场不胜并以6分优势领跑。赛后他对Sky Sports谈球队心态与两粒点球由他与哈弗茨分罚；Sky原始视频逐字稿未取到，引语为Sky赛报与Reuters等转述，标仅二手转述。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-14 06:40",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "Sky Sports赛报（转述Sky采访）",
+     "url": "https://www.skysports.com/football/news/13622325/arsenal-4-1-bournemouth-martin-odegaard-scores-twice-as-gunners-go-six-points-clear-at-top-of-premier-league",
+     "type": "媒体"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/sports/soccer/arsenal-snap-six-game-winless-run-with-4-1-victory-over-bournemouth-2026-12-13/",
+     "type": "媒体"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-41",
+   "section": "国际足球",
+   "type": "球星表态",
+   "storyline": "曼联保级危机",
+   "is_followup": true,
+   "heat_level": "B",
+   "heat": "12-13水晶宫官网赛后专文与赛报刊载，未见3家以上英文站转载同一原话",
+   "title": "马特塔梅开二度助水晶宫2比1曼联后称这是巨大的胜利，称亨德森是俱乐部传奇",
+   "speaker": "让-菲利普·马特塔",
+   "about": [
+    "水晶宫",
+    "曼联",
+    "迪恩·亨德森"
+   ],
+   "quotes": [
+    {
+     "text": "太巨大了，太巨大了。我们有一个很好的团队，一位大队长，他每天训练都顶级。现在我们赢下了这宝贵的三分，我们继续前进。",
+     "original": "It's massive, massive. We have a good group, a big captain who is top every single day in training. Now we win these first three points and we keep going.",
+     "note": "2026年12月13日水晶宫2比1曼联赛后，水晶宫官网刊载"
+    },
+    {
+     "text": "他是这家俱乐部的传奇。我一直这么说。他又一次救了我们，他还会继续救我们。我非常尊重他，让我们赢更多比赛。",
+     "original": "He's the legend of this club. I'm always saying this. He saves us again and he will keep saving us. I respect him a lot, and let's win more games.",
+     "note": "同场赛后谈门将亨德森，水晶宫官网刊载"
+    }
+   ],
+   "content": "新进展：马特塔上下半场各入一球，水晶宫2比1曼联取得托马斯·弗兰克上任后联赛首胜，积分追平曼联同为11分仍列第20，曼联列第19。马特塔赛后称赞多次扑救的亨德森为俱乐部传奇；引语逐字核对水晶宫官网赛后专文，赛果与官网赛报一致。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-14 06:40",
+   "cn_coverage": "未见中文报道",
+   "verify": "已核原始出处",
+   "image": "",
+   "sources": [
+    {
+     "name": "水晶宫官网（原始）",
+     "url": "https://www.cpfc.co.uk/news/homepage-hero-article/mateta-we-gave-everything-for-the-three-points/",
+     "type": "原始"
+    },
+    {
+     "name": "水晶宫官网赛报",
+     "url": "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/",
+     "type": "原始"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-42",
+   "section": "国际足球",
+   "type": "名人评价",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "B",
+   "heat": "12-13 Sports Mole与OneFootball 2家英文站报道拉波尔塔Tuttosport专访，未达A级门槛",
+   "title": "拉波尔塔称当年他和拉伊奥拉都想让哈兰德签约巴萨，最终曼城经济实力占上风",
+   "speaker": "胡安·拉波尔塔",
+   "about": [
+    "哈兰德",
+    "拉波尔塔"
+   ],
+   "quotes": [
+    {
+     "text": "我们俩都想让埃尔林签约巴萨，但我们的经济状况非常微妙。米诺一直到最后一刻都在试图找到让各方满意的方案，但曼城的经济实力最终占了上风。",
+     "original": "Both of us wanted Erling to sign for Barcelona, but our economic situation was very delicate. Mino tried until the last moment to find a solution that satisfied all parties, but Manchester City's economic power ended up prevailing.",
+     "note": "同篇专访谈2021至2022年求购哈兰德"
+    }
+   ],
+   "content": "拉波尔塔在Tuttosport专访中披露巴萨三四年前拒绝巴黎对亚马尔的2.5亿欧元报价，并回顾当年因财政状况错失哈兰德、拉伊奥拉曾努力促成。与12-13版拉波尔塔El Desmarque专访为不同场合、不同原话，未重复摘录；Tuttosport原文未取到，标仅二手转述。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-13 22:47",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "Sports Mole",
+     "url": "https://www.sportsmole.co.uk/football/barcelona/transfer-talk/news/laporta-explains-why-barcelona-did-not-sign-haaland-and-rejected-gbp212-5m-for-yamal_611154.html",
+     "type": "网站"
+    },
+    {
+     "name": "OneFootball",
+     "url": "https://onefootball.com.br/en/news/laporta-calls-lamine-yamal-a-genius-but-says-messi-comparisons-must-stop-43953947",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-43",
+   "section": "国际足球",
+   "type": "球星表态",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "B",
+   "heat": "12-13 theScore与SuperSport 2家报道马扎赛后表态，未达A级门槛",
+   "title": "马扎称勒沃库森3比0不莱梅升第二后已在争冠行列，为什么不呢",
+   "speaker": "易卜拉欣·马扎",
+   "about": [
+    "勒沃库森",
+    "云达不莱梅"
+   ],
+   "quotes": [
+    {
+     "text": "是的，我们就在那里。我们在领跑者中间，和他们竞争。现在还有点早，但——为什么不呢？",
+     "original": "Yes, we're right there. We're up among the leaders, competing with them. It's still a bit early, but — well, why not?",
+     "note": "2026年12月13日不莱梅0比3勒沃库森赛后对DAZN，theScore转述"
+    },
+    {
+     "text": "我们全力以赴，专注于接下来的比赛。最后，如果它发生，它就会发生。",
+     "original": "We're giving it our best, focusing on the matches ahead. And in the end, if it happens, it happens.",
+     "note": "同场赛后DAZN采访"
+    }
+   ],
+   "content": "勒沃库森客场3比0不莱梅，科法内、莫雷拉、蒂尔曼进球，弗里德尔74分钟染红，勒沃库森升至第二、落后多特2分。最佳球员马扎赛后谈争冠；DAZN原始逐字稿未取到，标仅二手转述，赛果与勒沃库森官网核对一致。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-14 02:30",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "theScore",
+     "url": "https://www.thescore.com/bund/news/3683052",
+     "type": "网站"
+    },
+    {
+     "name": "SuperSport",
+     "url": "https://supersport.com/football/news/3d8f4287-190b-44dd-a5ef-cda1d48c733b/bayern-slip-to-fourth-after-first-bundesliga-defeat-since-january",
+     "type": "媒体"
+    },
+    {
+     "name": "勒沃库森官网赛报",
+     "url": "https://www.bayer04.de/en-us/news/bundesliga/bayer-04-up-to-second-with-3-0-win-at-werder-bremen",
+     "type": "原始"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-44",
+   "section": "国际足球",
+   "type": "球星表态",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "B",
+   "heat": "12-13 SuperSport与theScore 2家报道马赛客胜里昂，未达A级门槛",
+   "title": "热内西奥称马赛2比1里昂后排名不无意义但很紧，好势头很脆弱",
+   "speaker": "布鲁诺·热内西奥",
+   "about": [
+    "马赛",
+    "里昂",
+    "阿明·古伊里"
+   ],
+   "quotes": [
+    {
+     "text": "这显然非常令人满意。联赛排名并非毫无意义，但它非常紧，还有20场比赛。关键是保持清醒，就像我们在更艰难时期做的那样。我们现在状态很好，但它很脆弱，联赛竞争非常激烈。",
+     "original": "It's obviously very satisfying. The league table isn't necessarily insignificant, but it's very tight and there are still 20 matches left to play. The key is to keep a clear head, just as we did during the tougher times. We're in a good spell right now but it's fragile and the league is so competitive.",
+     "note": "2026年12月13日里昂1比2马赛赛后，SuperSport转述"
+    }
+   ],
+   "content": "法甲奥林匹克德比马赛客场2比1里昂，古伊里梅开二度、阿特卡梅扳回一球，马赛巩固第二、落后巴黎8分，里昂列第四。热内西奥赛后降温称好势头脆弱、联赛竞争激烈；原始发布会全文未取到，引语为SuperSport转述，标仅二手转述，赛果与theScore核对一致。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-14 05:50",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "SuperSport",
+     "url": "https://supersport.com/football/news/89c232b8-7f8b-4da1-882e-5fd1acc98c78/gouiri-double-fires-marseille-past-lyon-cuts-gap-to-psg",
+     "type": "媒体"
+    },
+    {
+     "name": "theScore",
+     "url": "https://origin-cms.thescore.com/fra_fed/news/3683284",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-45",
+   "section": "国际足球",
+   "type": "争议冲突",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "B",
+   "heat": "12-13 Football Italia与LiveScore 2家报道阿莱格里赛后表态，未达A级门槛",
+   "title": "阿莱格里拒等阿莫林采访16分钟后称那不勒斯问题不在平米兰而在对弱队丢分",
+   "speaker": "马西米利亚诺·阿莱格里",
+   "about": [
+    "那不勒斯",
+    "AC米兰",
+    "凯文·德布劳内"
+   ],
+   "quotes": [
+    {
+     "text": "强强对话都很均衡，但我们落后的地方是对萨索洛、威尼斯和莱切丢分。",
+     "original": "The head-to-head clashes were all fairly even, but where we are falling behind is dropping points against Sassuolo, Venezia and Lecce.",
+     "note": "2026年12月13日那不勒斯1比1米兰赛后发布会，Football Italia转述"
+    },
+    {
+     "text": "我不能责备小伙子们任何事，这是一场好表现，没赢下这场强强对话很遗憾。",
+     "original": "I cannot reproach the lads for anything, it was a good performance, and it's a pity we didn't win this head-to-head.",
+     "note": "同场赛后发布会"
+    },
+    {
+     "text": "我很高兴人们强调凯文给麦克托米奈那个精彩助攻。恕我直言，今晚场上有两位非凡的冠军，德布劳内和卢卡·莫德里奇。",
+     "original": "I am pleased that people highlight that marvellous assist from Kevin for the McTominay goal. With all due respect for the others, there were two extraordinary champions on the field tonight, De Bruyne and Luka Modric.",
+     "note": "同场赛后发布会谈德布劳内"
+    }
+   ],
+   "content": "那不勒斯主场1比1米兰，普利西奇46分钟凌空破门，麦克托米奈52分钟接德布劳内直塞扳平，米兰五连胜终结、34分列第三。阿莱格里因被要求等阿莫林采访16分钟拒绝DAZN采访，只开发布会；引语为Football Italia转述，标仅二手转述。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-14 05:00",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "Football Italia",
+     "url": "https://football-italia.net/allegri-hasty-napoli-de-bruyne-injury-update/",
+     "type": "网站"
+    },
+    {
+     "name": "LiveScore",
+     "url": "https://www.livescore.com/en/news/football/serie-a/serie-a-napoli-1-1-milan-allegri-pumps-brakes-on-winning-streak-football-italia/",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-46",
+   "section": "国际足球",
+   "type": "球星表态",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "B",
+   "heat": "12-13 Football Italia与SempreMilan 2家报道阿莫林赛后表态，未达A级门槛",
+   "title": "阿莫林称米兰若是真争冠队本该赢那不勒斯，但要给德布劳内记功",
+   "speaker": "鲁本·阿莫林",
+   "about": [
+    "AC米兰",
+    "那不勒斯",
+    "凯文·德布劳内"
+   ],
+   "quotes": [
+    {
+     "text": "我认为我们现在是更好的一队。我们进步很大，很多事做得好，我们成熟了，但如果我们想现在成为真正的竞争者，我们应该赢下这场比赛。",
+     "original": "I think we are a better team at this moment. We are improving a lot, doing a lot of things well, we are mature, but if we want to be a real contender at this moment, we should win this game.",
+     "note": "2026年12月13日那不勒斯1比1米兰赛后对DAZN，Football Italia转述"
+    },
+    {
+     "text": "问题是，你谈的是德布劳内，他时机把握得太好了。有时我们必须给对手记功。",
+     "original": "The trouble is, you are talking about De Bruyne, and he timed it so well. Sometimes, we have to give credit to the opponents.",
+     "note": "同场赛后谈麦克托米奈扳平球"
+    },
+    {
+     "text": "我对球员很满意，两天准备比赛，我们拿到一分，但感觉是我们本该赢下这场比赛。",
+     "original": "I'm really happy with the players, two days to prepare the game, we got one point, but the feeling is we should've won this game.",
+     "note": "同场赛后DAZN采访"
+    }
+   ],
+   "content": "米兰客场1比1那不勒斯，普利西奇46分钟凌空破门、麦克托米奈52分钟接德布劳内直塞扳平，米兰34分列第三、落后榜首拉齐奥5分，五连胜终结。阿莫林赛后称真争冠队应赢下此战；DAZN原始逐字稿未取到，标仅二手转述。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-14 05:00",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "Football Italia",
+     "url": "https://football-italia.net/amorim-if-milan-were-real-contenders-wed-win/",
+     "type": "网站"
+    },
+    {
+     "name": "SempreMilan",
+     "url": "https://sempremilan.com/amorim-napoli-milan-not-scudetto-contender/amp",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-47",
+   "section": "国际足球",
+   "type": "球星表态",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "B",
+   "heat": "12-13 Sky Sports与The Gazette 2家报道罗泽赛后表态，未达A级门槛",
+   "title": "罗泽称伯恩茅斯1比4阿森纳下半场前25分钟输在对抗，称阿森纳是聪明球队",
+   "speaker": "马尔科·罗泽",
+   "about": [
+    "伯恩茅斯",
+    "阿森纳"
+   ],
+   "quotes": [
+    {
+     "text": "总的来说输球令人沮丧，但如果你看比赛，我们上半场踢得非常非常好。不走运的点球，我们来得有点晚，回应得很好并进了球。然后下半场前25分钟，我们缺少赢下更多对抗。这是我认为比赛的关键因素。",
+     "original": "It's in general frustrating to lose games, but if you see the game, as you said, we played a really, really good first half. Unlucky penalty, we came a little bit too late and responded well and scored our goal. Then we lacked in the first 25 minutes of the second half, just to win more duels. This was, I think, the crucial factor in the game.",
+     "note": "2026年12月13日阿森纳4比1伯恩茅斯赛后发布会，Sky Sports转述"
+    },
+    {
+     "text": "阿森纳是聪明的球队。他们有能力回应你做的一切。如果你压迫得好，他们就打更多长传。",
+     "original": "Arsenal are a smart team. They have the quality to respond to everything you do. If you press well, they play more long balls.",
+     "note": "同场赛后发布会"
+    },
+    {
+     "text": "足球很简单。你必须奔跑，你必须赢下对抗。",
+     "original": "Football is quite simple. You have to run, you have to win duels.",
+     "note": "同场赛后，The Gazette转述"
+    }
+   ],
+   "content": "伯恩茅斯客场1比4阿森纳，希尔头球一度扳平，下半场连丢三球，各项赛事四场不胜；阿森纳领先6分锁定圣诞榜首。罗泽赛后称两粒点球判罚没问题、输在下半场前25分钟对抗；发布会原始全文未取到，标仅二手转述。赛果已与赛后报道核对。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-14 00:00",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13622325/arsenal-4-1-bournemouth-martin-odegaard-scores-twice-as-gunners-go-six-points-clear-at-top-of-premier-league",
+     "type": "媒体"
+    },
+    {
+     "name": "The Gazette",
+     "url": "https://www.the-gazette.co.uk/sport/national/26814419.mikel-arteta-hails-arsenal-players-taking-ownership-following-winless-run/",
+     "type": "媒体"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-48",
+   "section": "国际足球",
+   "type": "球星表态",
+   "storyline": "维尼修斯与穆里尼奥替补风波",
+   "is_followup": true,
+   "heat_level": "B",
+   "heat": "12-13 SuperSport与Vanguard经nuus.ng 2家报道埃斯皮赛后表态，未达A级门槛",
+   "title": "埃斯皮87分钟进球后称维尼修斯踢了一场伟大比赛，为他非常高兴",
+   "speaker": "卡洛斯·埃斯皮",
+   "about": [
+    "皇家马德里",
+    "维尼修斯",
+    "奥萨苏纳"
+   ],
+   "quotes": [
+    {
+     "text": "太壮观了，真的，维尼踢了一场伟大的比赛，我为他非常高兴……那是一个惊人的进球。",
+     "original": "It was spectacular, the truth is Vini had a great game, I'm really happy for him... and it was an amazing goal.",
+     "note": "2026年12月13日皇马5比0奥萨苏纳赛后对皇马电视台，SuperSport转述"
+    },
+    {
+     "text": "这个阵容里每个人都要贡献，我为他（回来了）非常高兴。",
+     "original": "Everyone in this squad has to chip in, I'm very happy for him (that he is back).",
+     "note": "同场赛后皇马电视台采访，Vanguard转述"
+    }
+   ],
+   "content": "新进展：埃斯皮替补登场87分钟打入皇马5比0奥萨苏纳第五球，皇马40分列第二、落后巴萨8分。维尼修斯与居莱尔本人赛后逐字原话今晨未检索到，只收埃斯皮对皇马电视台原话；电视台原始逐字稿未取到，标仅二手转述。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-14 07:00",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "SuperSport",
+     "url": "https://supersport.com/football/news/907de9a1-9199-453a-a40e-0aaeb65bf492/real-madrid-rout-osasuna-to-stay-in-liga-title-fight",
+     "type": "媒体"
+    },
+    {
+     "name": "nuus.ng（转Vanguard News）",
+     "url": "https://nuus.ng/real-madrid-close-gap-on-barcelona-with-5-0-osasuna-thrashing/",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-49",
+   "section": "国际足球",
+   "type": "球星表态",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "B",
+   "heat": "12-12 UOL Esporte报道特谢拉连任后表态，未见英文站转载",
+   "title": "特谢拉连任桑托斯主席后称将续约内马尔父亲任CEO并与库卡谈去留",
+   "speaker": "马塞洛·特谢拉",
+   "about": [
+    "桑托斯",
+    "内马尔"
+   ],
+   "quotes": [
+    {
+     "text": "我们一直在做规划。我们自然在等待选举，选举有点干扰，因为我们不能做决定。",
+     "original": "O planejamento estava sendo feito. Nós, naturalmente, aguardamos a eleição, que atrapalha um pouco, porque nós não podemos definir situações.",
+     "note": "2026年12月12日桑托斯主席选举后，UOL Esporte刊载"
+    },
+    {
+     "text": "我们和内马尔父亲谈了很多关于规划的事。他在国外，但也在为桑托斯工作。我们打算对所有部门做适当分析，正如我们正在做的，然后以非常直接的方式续约内马尔父亲的合同，也会对其他部门做评估。",
+     "original": "Temos conversado bastante com o Neymar Pai a respeito do planejamento. Ele está fora do país, mas trabalhando também pelo Santos Futebol Clube. Pretendemos fazer uma devida análise em todos os departamentos, como já estamos fazendo, e, de uma forma bem direta, vamos renovar o contrato do Neymar Pai e também fazer as avaliações dos demais departamentos.",
+     "note": "同场选举后表态，UOL Esporte刊载"
+    }
+   ],
+   "content": "特谢拉12月12日以6061票连任桑托斯主席，任期2027至2029年，称首要事项是与合同年底到期的主帅库卡谈续约，并续约内马尔父亲的CEO合同；内马尔本人合同12月31日到期。内马尔本人近48小时无新原话，本条为俱乐部主席表态，原文为葡语。",
+   "said_at": "2026-12-12",
+   "surfaced_at": "2026-12-13 20:00",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "UOL Esporte",
+     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/12/reeleito-teixeira-garante-neymar-pai-como-ceo-e-quer-definicao-de-cuca.ghtm",
+     "type": "媒体"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-50",
+   "section": "国际足球",
+   "type": "赛场热点",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "B",
+   "heat": "12-13维拉官网刊载埃梅里表态，Sky Sports与Bury Times报道，未达A级英文站门槛",
+   "title": "埃梅里称维拉6比0考文垂是美妙一天，杰克逊戴帽前三球越位今天没越位",
+   "speaker": "乌奈·埃梅里",
+   "about": [
+    "阿斯顿维拉",
+    "考文垂",
+    "尼古拉斯·杰克逊"
+   ],
+   "quotes": [
+    {
+     "text": "今天，美妙的一天——为我们的球迷，为阿斯顿维拉。",
+     "original": "Today, a fantastic day – for our supporters, for Aston Villa.",
+     "note": "2026年12月13日考文垂0比6维拉赛后对VillaTV，维拉官网刊载"
+    },
+    {
+     "text": "尤其是杰克逊今天，太棒了。最近几场比赛，即使进球，他也越位，今天他进了三球，他没有越位。",
+     "original": "Especially Jackson today, fantastic. The last matches, even scoring goals, he was offside, and today he scored three goals, he was not offside.",
+     "note": "同场赛后VillaTV采访"
+    }
+   ],
+   "content": "维拉客场6比0考文垂，杰克逊帽子戏法、阿利松梅开二度、曼赞比进球，联赛11场不败；埃梅里刚签长约至2031年，称这是为球迷的美妙一天。引语逐字核对维拉官网赛后刊载，赛果与Sky Sports核对一致。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-14 04:00",
+   "cn_coverage": "未见中文报道",
+   "verify": "已核原始出处",
+   "image": "",
+   "sources": [
+    {
+     "name": "阿斯顿维拉官网（原始）",
+     "url": "http://www.avfc.co.uk/news/2026/december/13/-a-fantastic-day----emery/",
+     "type": "原始"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13622334/coventry-0-6-aston-villa-nicolas-jackson-scores-hat-trick-as-unai-emerys-side-cruise-to-premier-league-win",
+     "type": "媒体"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-51",
+   "section": "国际足球",
+   "type": "争议冲突",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "B",
+   "heat": "12-13 Sky Sports与theScore 2家报道布莱顿2比1埃弗顿，未达A级门槛",
+   "title": "莫耶斯称埃弗顿补时应得点球、两个防守球员任一都可判，称本季还没得过点球",
+   "speaker": "大卫·莫耶斯",
+   "about": [
+    "埃弗顿",
+    "布莱顿",
+    "詹姆斯·塔尔科夫斯基"
+   ],
+   "quotes": [
+    {
+     "text": "那是点球。我认为对任一球员都可以判点球。第一个绊倒他，第二个推他。对任一个都可以判。",
+     "original": "It's a penalty. I think it could be a penalty off either player. The first one trips him and the second one pushes him. You could get it off either.",
+     "note": "2026年12月13日布莱顿2比1埃弗顿赛后，Sky Sports转述"
+    },
+    {
+     "text": "我不认为我们本赛季得过点球。上一个我认为是去年二月。",
+     "original": "I don't think we've had a penalty this season. The last one I think we had was in February last year.",
+     "note": "同场赛后谈补时塔尔科夫斯基倒地VAR未判"
+    }
+   ],
+   "content": "布莱顿主场2比1埃弗顿升至第三，格罗斯与科斯图拉斯进球、迪布林扳回一球，补时塔尔科夫斯基在禁区倒地，VAR维持不判点球。莫耶斯赛后抗议判罚并称本季未得点球；原始发布会全文未取到，标仅二手转述。赛果已与赛后报道核对。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-14 01:00",
+   "cn_coverage": "未见中文报道",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/brighton-vs-everton/report/559585",
+     "type": "媒体"
+    },
+    {
+     "name": "theScore",
+     "url": "https://www.thescore.com/epl/news/3682991",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-52",
+   "section": "中国足球",
+   "type": "剧情线",
+   "storyline": "U17国足流量争议",
+   "is_followup": true,
+   "heat_level": "B",
+   "heat": "直播吧2026-12-13 11:18转载塞媒；虎扑转载帖评论2条，未达A级门槛",
+   "title": "塞媒称万项有望参加贝尔格莱德红星一线队冬训",
+   "speaker": "",
+   "about": [
+    "万项",
+    "贝尔格莱德红星"
+   ],
+   "quotes": [
+    {
+     "text": "万项毫无疑问是红星青年队的中场发动机，他看起来正是主帅里埃拉喜欢的那类中场球员的典型代表。",
+     "original": "",
+     "note": "塞尔维亚媒体Meridian Sport评价，直播吧中文转述"
+    },
+    {
+     "text": "一眼就能看出，万项的水平已经超出了青年足球的层级，但迄今为止，他还没有机会在这位西班牙教头的麾下训练。每当球队计划安排他参加一线队合练时，他都恰好在随中国队征战。",
+     "original": "",
+     "note": "Meridian Sport，直播吧中文转述"
+    }
+   ],
+   "content": "新进展：塞尔维亚媒体Meridian Sport12月13日报道，17岁万项与丘基奇是红星青年队最有希望获一线队冬训征召的两名球员，两人均参加U17世界杯且秋季表现最稳定。塞媒称万项技术特点符合主帅里埃拉喜好，但此前每次计划合练都恰逢他随中国队征战。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-13 11:18",
+   "cn_coverage": "中文媒体已报",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "直播吧",
+     "url": "https://news.zhibo8.com/zuqiu/2026-12-13/6b1e0bb628b47native.htm",
+     "type": "网站"
+    },
+    {
+     "name": "虎扑",
+     "url": "https://bbs.hupu.com/644611315.html",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-53",
+   "section": "中国足球",
+   "type": "球迷舆论",
+   "storyline": "U17国足流量争议",
+   "is_followup": true,
+   "heat_level": "B",
+   "heat": "虎扑青少年足球帖2026-12-13 11:49，实测30回复/2714浏览",
+   "title": "万项红星冬训消息引虎扑争论：留队冬训还是回国青集训",
+   "speaker": "",
+   "about": [
+    "万项",
+    "U19国足"
+   ],
+   "quotes": [
+    {
+     "text": "久尔这边也要人，这可咋整",
+     "original": "",
+     "note": "虎扑楼主"
+    },
+    {
+     "text": "说白了万项这种公费出国的，回来踢是义务，合同上都写了，从出国前就知道。",
+     "original": "",
+     "note": "虎扑网友观点，未经证实"
+    },
+    {
+     "text": "那国青还是别招万项了，反正回来也不可能打主力",
+     "original": "",
+     "note": "虎扑网友"
+    }
+   ],
+   "content": "新进展：万项有望参加红星一线队冬训的消息传出后，虎扑网友争论他该留队争取一线队机会，还是回国参加国青集训与三大球赛事。一派认为个人发展优先、别再征召，另一派称公费出国回国是义务，合同说法未经证实；也有人提醒他明年4月满18岁后才能在一线队注册。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-13 11:49",
+   "cn_coverage": "仅粉丝搬运",
+   "verify": "存疑",
+   "image": "",
+   "sources": [
+    {
+     "name": "虎扑",
+     "url": "https://bbs.hupu.com/644606427.html",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-54",
+   "section": "中国足球",
+   "type": "名人评价",
+   "storyline": "U17国足流量争议",
+   "is_followup": false,
+   "heat_level": "B",
+   "heat": "直播吧2026-12-13 15:59转新华社报道，未见评论破千数据",
+   "title": "FIFA技术专家温特评中国U17：纪律严明，但欠缺最后阶段决策",
+   "speaker": "阿隆·温特",
+   "about": [
+    "中国U17",
+    "阿隆·温特"
+   ],
+   "quotes": [
+    {
+     "text": "在我看来，这是一支纪律严明、踢得很不错的球队。但我认为有所欠缺的是最后阶段的决策。",
+     "original": "",
+     "note": "12月12日国际足联技术研究小组线上媒体交流会，回答新华社提问"
+    },
+    {
+     "text": "从我看到的情况来说，他们很多方面做得不错，球员之间联系紧密，非常有纪律性。",
+     "original": "",
+     "note": "同上"
+    }
+   ],
+   "content": "国际足联技术研究小组成员、前荷兰国脚阿隆·温特12月12日在线上交流会评价中国U17。中国队本届U17世界杯小组赛0比5西班牙、2比2摩洛哥、8比0斐济，淘汰赛2比4塞尔维亚止步32强。温特称球队能推进到有威胁区域，但缺致命一击球员，禁区内决策需提高。",
+   "said_at": "2026-12-12",
+   "surfaced_at": "2026-12-13 15:59",
+   "cn_coverage": "中文媒体已报",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "直播吧",
+     "url": "https://news.zhibo8.com/zuqiu/2026-12-13/6b1e4fca9ac4bnative.htm",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-55",
+   "section": "中国足球",
+   "type": "争议冲突",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "B",
+   "heat": "懂球帝、直播吧12月13日上午报道，虎扑流言板同日转载，未见破千评论数据",
+   "title": "传承联赛上海老克勒2比1广州，范志毅冲进球场被郜林劝阻",
+   "speaker": "",
+   "about": [
+    "范志毅",
+    "郜林",
+    "荣昊"
+   ],
+   "quotes": [],
+   "content": "2026追风杯传承足球明星联赛超级组淘汰赛，上海老克勒2比1广州传承明星。第69分钟荣昊被徐德恩踢倒，裁判出示黄牌，场边范志毅推开旁人试图进入场内沟通，郜林等人上前劝说，范志毅最终离开。传承联赛前身为老甲A，2018年纳入足协人民足球序列，视频来源为舒四爷。",
+   "said_at": "2026-12-12",
+   "surfaced_at": "2026-12-13 10:31",
+   "cn_coverage": "中文媒体已报",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "懂球帝",
+     "url": "https://pc.dongqiudi.com/articles/6753527.html",
+     "type": "网站"
+    },
+    {
+     "name": "直播吧",
+     "url": "https://news.zhibo8.com/zuqiu/2026-12-13/6b1e06dfdf0a8native.htm",
+     "type": "网站"
+    },
+    {
+     "name": "虎扑",
+     "url": "https://bbs.hupu.com/644603199.html",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-56",
+   "section": "中国足球",
+   "type": "球迷舆论",
+   "storyline": "",
+   "is_followup": true,
+   "heat_level": "B",
+   "heat": "懂球帝转北青体育，实测评论109条，未达1000计B级",
+   "title": "三支国字号元旦前后冬训，球迷质疑国足集训必要性",
+   "speaker": "",
+   "about": [
+    "中国男足",
+    "邵佳一",
+    "安东尼奥"
+   ],
+   "quotes": [
+    {
+     "text": "国青因为备战亚青赛，集训很合理。国奥错过了11月的窗口期，明年6月得打预选赛，集训也很合理。你邵佳一凑什么热闹",
+     "original": "",
+     "note": "懂球帝热评，312赞"
+    },
+    {
+     "text": "国家队其实没必要集训",
+     "original": "",
+     "note": "懂球帝评论，150赞"
+    },
+    {
+     "text": "万项别招了，跟红星一线去吧",
+     "original": "",
+     "note": "懂球帝评论，93赞"
+    }
+   ],
+   "content": "新进展：北青体育12月13日报道，国足、2007年龄段U19国足与2005年龄段新国奥元旦前后先后冬训。安东尼奥国奥计划1月初在广东肇庆首期集训，备战2027年6月奥预赛预选赛；U19备战明年杭州U20亚洲杯。懂球帝评论区多名球迷质疑无大赛任务的国足此时集训占用俱乐部备战时间。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-13",
+   "cn_coverage": "中文媒体已报",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "懂球帝",
+     "url": "https://pc.dongqiudi.com/articles/6753720.html",
+     "type": "网站"
+    },
+    {
+     "name": "直播吧",
+     "url": "https://news.zhibo8.com/zuqiu/2026-12-13/6b1e2a947586fnative.htm",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-57",
+   "section": "中国足球",
+   "type": "争议冲突",
+   "storyline": "U17国足流量争议",
+   "is_followup": true,
+   "heat_level": "B",
+   "heat": "懂球帝2026-12-13 10:54报道，评论6条",
+   "title": "董路被禁言后09球员家长直播力挺，公开指责清华附中罗主任",
+   "speaker": "",
+   "about": [
+    "董路",
+    "清华附中"
+   ],
+   "quotes": [],
+   "content": "新进展：懂球帝12月13日报道，曾为足球小将成员、疑似北京八一学校就读的廖姓球员家长12日晚在阿伟直播间上麦，力挺被多平台禁言的董路，并大骂清华附中罗主任及黑子，言辞激烈。该家长还称老邝回国后与几位09家长聚餐，后续要继续爆料清华附中针对其子与赵松源的情况，身份与说法均待核实。",
+   "said_at": "2026-12-12",
+   "surfaced_at": "2026-12-13 10:54",
+   "cn_coverage": "中文媒体已报",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "懂球帝",
+     "url": "https://pc.dongqiudi.com/articles/6753477.html",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-58",
+   "section": "中国足球",
+   "type": "赛场热点",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "B",
+   "heat": "懂球帝12月13日视频报道，未见评论破千数据",
+   "title": "韦世豪携蓉城队友冬雨踢坝坝球，客串门将还多次飞铲",
+   "speaker": "",
+   "about": [
+    "韦世豪",
+    "成都蓉城"
+   ],
+   "quotes": [],
+   "content": "12月11日多位网友发布视频，韦世豪与廖荣祥、王东升、贺一然等成都蓉城球员在冬雨中踢坝坝球，现场还有B队青训球员参与。视频中韦世豪多次飞铲，还客串守门员。蓉城计划元旦后收队，新帅李霄鹏刚抵蓉，球迷在评论区调侃韦世豪带小弟隔空宣誓主权，属玩笑说法。",
+   "said_at": "2026-12-11",
+   "surfaced_at": "2026-12-13",
+   "cn_coverage": "中文媒体已报",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "懂球帝",
+     "url": "https://pc.dongqiudi.com/articles/6751957.html",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-59",
+   "section": "中国足球",
+   "type": "球迷舆论",
+   "storyline": "U17国足流量争议",
+   "is_followup": false,
+   "heat_level": "B",
+   "heat": "虎扑2026-12-13 14:29，1回复/992浏览",
+   "title": "虎扑网友称董路核心小将回国踢职业联赛前途艰难",
+   "speaker": "",
+   "about": [
+    "董路",
+    "吕孟洋"
+   ],
+   "quotes": [],
+   "content": "虎扑网友12月13日发帖推演，称董路强推吕孟洋与监管对立，吕孟洋、黄子杰、汪修昊等核心球员可能遭反噬，并列举各俱乐部03后、07后新生代骨干，认为董系小将回国加盟中超中甲会受抵制。该帖为球迷个人观点，无实证材料，杨铭锐、苗润东反讽教主培养等说法亦未经核实。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-13 14:29",
+   "cn_coverage": "仅粉丝搬运",
+   "verify": "存疑",
+   "image": "",
+   "sources": [
+    {
+     "name": "虎扑",
+     "url": "https://bbs.hupu.com/644610554.html",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-60",
+   "section": "中国足球",
+   "type": "球迷舆论",
+   "storyline": "U17国足流量争议",
+   "is_followup": false,
+   "heat_level": "B",
+   "heat": "虎扑2026-12-13 11:57，4回复/729浏览",
+   "title": "虎扑网友批评董路打法荒废基本功，称别到处打比赛",
+   "speaker": "",
+   "about": [
+    "董路",
+    "足球小将"
+   ],
+   "quotes": [],
+   "content": "虎扑网友12月13日发帖批评董路球队打法，称中卫站桩、边后卫靠速度堵枪眼、边锋大脚找中锋、靠打鸡血拼身体，担心基本功与伤病隐患，并援引孙兴慜、孙继海强调小时候不打比赛的观点。帖子为球迷技术讨论，无当事人回应，具体引语出处未在帖中给出。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-13 11:57",
+   "cn_coverage": "仅粉丝搬运",
+   "verify": "存疑",
+   "image": "",
+   "sources": [
+    {
+     "name": "虎扑",
+     "url": "https://bbs.hupu.com/644606717.html",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-61",
+   "section": "中国足球",
+   "type": "球迷舆论",
+   "storyline": "U17国足流量争议",
+   "is_followup": false,
+   "heat_level": "B",
+   "heat": "虎扑2026-12-13 13:26，11回复/897浏览",
+   "title": "虎扑热议吕孟洋新一年压力：09国少进职业队，他踢U19掉队",
+   "speaker": "",
+   "about": [
+    "吕孟洋",
+    "董路"
+   ],
+   "quotes": [],
+   "content": "虎扑网友12月13日讨论称，09年龄段国少球员新一年将大量进入中超中甲，吕孟洋目前踢U19B队、面临掉队压力，白象营销投入与梯队替补身份形成反差；也有网友反驳称他踢的是U19一级联赛，新一年至少能踢塞甲。双方说法均为球迷观点，球员去向未经俱乐部或当事人确认。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-13 13:26",
+   "cn_coverage": "仅粉丝搬运",
+   "verify": "存疑",
+   "image": "",
+   "sources": [
+    {
+     "name": "虎扑",
+     "url": "https://bbs.hupu.com/644609218.html",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-62",
+   "section": "中国足球",
+   "type": "球迷舆论",
+   "storyline": "U17国足流量争议",
+   "is_followup": false,
+   "heat_level": "B",
+   "heat": "虎扑2026-12-13 15:56，实测66回复/4232浏览，未达A级",
+   "title": "U13名单争议延烧，虎扑网友称想进国少就来嗨球引热议",
+   "speaker": "",
+   "about": [
+    "U13国足",
+    "嗨球少年",
+    "董路"
+   ],
+   "quotes": [
+    {
+     "text": "你就这样替嗨球宣传吧，想进国少就来嗨球，这下嗨球海选人数要迎来历史新高了",
+     "original": "",
+     "note": "虎扑网友，54亮"
+    },
+    {
+     "text": "反正不是嗨球，这次大连足协西班牙集训，嗨球可一个都没蹭上",
+     "original": "",
+     "note": "虎扑网友，30亮"
+    },
+    {
+     "text": "恒大六七个，没有小12的恒大就没有赢过嗨球",
+     "original": "",
+     "note": "虎扑网友，23亮"
+    }
+   ],
+   "content": "12月13日下午虎扑另一帖继续争论U13名单与嗨球少年关系，网友互指水军与董路支持者，焦点包括河南实验汉森首发多为12年龄段、大连足协西班牙集训未带嗨球球员、恒大入选人数等。帖中还提到大连龙卷风球员家长对落选的说法，均为网友转述，未经官方证实。",
+   "said_at": "2026-12-13",
+   "surfaced_at": "2026-12-13 15:56",
+   "cn_coverage": "仅粉丝搬运",
+   "verify": "存疑",
+   "image": "",
+   "sources": [
+    {
+     "name": "虎扑",
+     "url": "https://bbs.hupu.com/644611921.html",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-63",
+   "section": "中国足球",
+   "type": "对比反差",
+   "storyline": "王钰栋加盟中日德兰传闻",
+   "is_followup": true,
+   "heat_level": "B",
+   "heat": "虎扑浙江队区2026-12-09帖，实测17回复/2587浏览，12月11日仍在讨论",
+   "title": "王钰栋两季参与进球同为16个，身价涨至200万欧引虎扑讨论",
+   "speaker": "",
+   "about": [
+    "王钰栋",
+    "浙江队"
+   ],
+   "quotes": [
+    {
+     "text": "进球少了2个，助攻多了2个，总产出持平，身价涨了20万欧。",
+     "original": "",
+     "note": "虎扑楼主"
+    },
+    {
+     "text": "国字号加成我同意，但这两季公开能对上的还是进球助攻；20万这档更像在给下一站定价，不是把综合数据折算出来的。",
+     "original": "",
+     "note": "虎扑楼主"
+    },
+    {
+     "text": "价格早就谈完了啊，只是条款很细而已，全部达成500w+，当然不太可能全达成….",
+     "original": "",
+     "note": "虎扑网友说法，无公开出处"
+    }
+   ],
+   "content": "新进展：德转12月9日更新，王钰栋身价由180万欧涨至200万欧。虎扑网友对比其两季数据，2025赛季28场11球5助攻、2026赛季29场9球7助攻，参与进球同为16个，质疑涨价依据；讨论延伸到中日德兰传闻与所谓500万欧浮动条款，后者无公开出处，俱乐部至今未官宣。",
+   "said_at": "2026-12-09",
+   "surfaced_at": "2026-12-09 20:37",
+   "cn_coverage": "仅粉丝搬运",
+   "verify": "存疑",
+   "image": "",
+   "sources": [
+    {
+     "name": "虎扑",
+     "url": "https://bbs.hupu.com/644524736.html",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-64",
+   "section": "中国足球",
+   "type": "剧情线",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "B",
+   "heat": "直播吧2026-12-13 14:05报道，未见评论破千数据",
+   "title": "西部青训杯赣州开幕，足协副主席翟伟强调赛风赛纪",
+   "speaker": "",
+   "about": [
+    "中国足协",
+    "西部青训杯"
+   ],
+   "quotes": [],
+   "content": "12月12日第三届西部青训杯在赣州足球青训中心开幕，由足协与中国足球发展基金会主办，八个试点地区16支U14男女足共400余人参赛，赛程七天，男女最佳球员与22名明日之星将进足协精英球员库。赛风赛纪大会上足协副主席翟伟强调摒弃锦标主义、违纪露头就打，报道为转述无逐字引语。",
+   "said_at": "2026-12-12",
+   "surfaced_at": "2026-12-13 14:05",
+   "cn_coverage": "中文媒体已报",
+   "verify": "仅二手转述",
+   "image": "",
+   "sources": [
+    {
+     "name": "直播吧",
+     "url": "https://news.zhibo8.com/zuqiu/2026-12-13/6b1e34e541210native.htm",
+     "type": "网站"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-65",
+   "section": "中国足球",
+   "type": "争议冲突",
+   "storyline": "",
+   "is_followup": false,
+   "heat_level": "B",
+   "heat": "新浪体育2026-12-09报道称传闻未官宣，12月13日仍有转载传播",
+   "title": "中甲最佳尼康传闻离开广州豹，巴西多队询价未官宣",
+   "speaker": "",
+   "about": [
+    "尼康",
+    "广州豹"
+   ],
+   "quotes": [],
+   "content": "ESPN记者Felipe Silva报道经中文转载传播，称克里西乌马、维拉诺瓦与新奥里藏特已就广州豹外援尼康询价，他预计离开中国、2027年重返巴西。尼康本季贡献11球10助攻助广州豹冲超并当选中甲最佳球员。新浪体育12月9日报道明确称该传闻尚未官宣，俱乐部与球员均未确认。",
+   "said_at": "2026-12-09",
+   "surfaced_at": "2026-12-13",
+   "cn_coverage": "中文媒体已报",
+   "verify": "存疑",
+   "image": "",
+   "sources": [
+    {
+     "name": "新浪体育",
+     "url": "https://sports.sina.cn/2026-12-09/detail-inkcpttk6888874.d.html?vt=4",
+     "type": "网站"
+    }
+   ]
+  }
+ ]
+}
