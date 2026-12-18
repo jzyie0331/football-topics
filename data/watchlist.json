@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 08:30",
+ "updated": "2026-12-18 08:30",
  "sites": [
   "World Soccer Talk",
   "Sportskeeda",
@@ -45,7 +45,9 @@
   "DailySports",
   "CBS Sports Golazo",
   "Athlon Sports",
-  "Mawjo Sport"
+  "Mawjo Sport",
+  "The National",
+  "Pasion Futbol"
  ],
  "local_media": {
   "C罗": [
@@ -324,6 +326,21 @@
    "name": "体育圈bot",
    "side": "国际足球",
    "note": "12月12日搬运曼城BDO审计讨论"
+  },
+  {
+   "name": "暗恋是一件大事",
+   "side": "通用",
+   "note": "12月17日梅罗交叉求助帖评论1969，当日梅西C罗搜索最高评论"
+  },
+  {
+   "name": "猫狗体育Pro",
+   "side": "中国足球",
+   "note": "李昊炎巴萨U15帖，话题登体育榜第3名"
+  },
+  {
+   "name": "赢嘉体育",
+   "side": "C罗",
+   "note": "12月17日991球口径分歧帖评论131"
   }
  ],
  "cn_commentators": [
