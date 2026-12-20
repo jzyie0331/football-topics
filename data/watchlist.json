@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 08:40",
+ "updated": "2026-12-20 08:18",
  "sites": [
   "World Soccer Talk",
   "Sportskeeda",
@@ -47,7 +47,9 @@
   "Athlon Sports",
   "Mawjo Sport",
   "The National",
-  "Pasion Futbol"
+  "Pasion Futbol",
+  "NBC Sports",
+  "football.london"
  ],
  "local_media": {
   "C罗": [
@@ -341,6 +343,11 @@
    "name": "赢嘉体育",
    "side": "C罗",
    "note": "12月17日991球口径分歧帖评论131"
+  },
+  {
+   "name": "10号沛沛",
+   "side": "中国足球",
+   "note": "12月19日张雪约战孙继海董路帖评论694"
   }
  ],
  "cn_commentators": [
