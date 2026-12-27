@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 08:30",
+ "updated": "2026-12-27 08:20",
  "sites": [
   "World Soccer Talk",
   "Sportskeeda",
@@ -52,7 +52,8 @@
   "football.london",
   "Flashscore",
   "GHANAsoccernet",
-  "soccer.ru"
+  "soccer.ru",
+  "Premier League官网"
  ],
  "local_media": {
   "C罗": [
@@ -366,6 +367,11 @@
    "name": "体育课代表",
    "side": "C罗",
    "note": "12月25日C罗博物馆回应拆除雕像帖评论88"
+  },
+  {
+   "name": "埃莱夫赛",
+   "side": "中国足球",
+   "note": "12月26日张玉宁想加盟成都蓉城帖评论76"
   }
  ],
  "cn_commentators": [
