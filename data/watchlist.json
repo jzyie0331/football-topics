@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 08:20",
+ "updated": "2026-12-28 08:19",
  "sites": [
   "World Soccer Talk",
   "Sportskeeda",
@@ -53,7 +53,11 @@
   "Flashscore",
   "GHANAsoccernet",
   "soccer.ru",
-  "Premier League官网"
+  "Premier League官网",
+  "Football360",
+  "AlSaudiNews",
+  "Mundo Deportivo",
+  "Olé"
  ],
  "local_media": {
   "C罗": [
@@ -372,6 +376,16 @@
    "name": "埃莱夫赛",
    "side": "中国足球",
    "note": "12月26日张玉宁想加盟成都蓉城帖评论76"
+  },
+  {
+   "name": "玉玊则不汏",
+   "side": "梅西",
+   "note": "12月27日梅西阿根廷队史射手榜帖评论73"
+  },
+  {
+   "name": "北京国安官方微博",
+   "side": "中国足球",
+   "note": "12月27日张玉宁续约官宣帖评论862"
   }
  ],
  "cn_commentators": [
