@@ -1,0 +1,3276 @@
+{
+  "date": "2026-12-29",
+  "notes": "来源构成与扫描说明：英文足球网站与当地媒体（Olé、TyC Sports、MLS官网、Marca/AS、ge/UOL方向、BBC Sport等）扫最近48小时至一周，12月28日晚迪拜环球足球奖为梅罗与国际板块主要新原话来源；A Bola/Record/Arab News/Saudi Gazette/利雅得胜利官网未检出可独立成条的新原话，Marca/AS原站梅西条无新货、Clarín站内搜无结果，播客近一周未检出梅罗新切片。微博已登录实扫（12月29日08:01-08:06）：热搜与体育榜、梅西/C罗超话热门与最新、梅西/C罗/梅罗搜索热门；C罗环足奖四话题上热搜（停战第4、获最伟大特别奖第10、给门德斯颁奖第19、我和梅西快退役第3），U16名单上体育榜第19，梅西五人制老板消息经身边人士否认为圣婴日玩笑。头条必扫：国际与中国足球均用中文检索扫头条爆文，未检出阅读量可核、可独立成条的原话爆文，相关结果多为战报与转载站，未引用。虎扑、懂球帝、直播吧、搜狗微信已扫中国足球；董路防守原话仅英文转述、迈达纳专访未见葡语原文标仅二手转述，矢野克志帖标存疑。本版共77条。",
+  "items": [
+    {
+      "id": "2026-12-29-01",
+      "section": "梅罗",
+      "type": "球星表态",
+      "storyline": "梅西去向和退役",
+      "is_followup": true,
+      "heat_level": "S",
+      "heat": "微博热搜第3名 #C罗说我和梅西快退役了#、体育榜第11名（12月29日08:02-08:05实测）；Yardbarker、LiveScore、Sporting News等3家英文站2026-12-28报道同一原话",
+      "title": "C罗在环球足球奖称他和梅西很快都会退役，姆巴佩、亚马尔、居莱尔和菲利克斯是未来",
+      "speaker": "C罗",
+      "about": [
+        "C罗",
+        "梅西",
+        "姆巴佩"
+      ],
+      "quotes": [
+        {
+          "text": "这一代人，我和梅西，我们很快就会退役。像姆巴佩、亚马尔、居莱尔、若昂·菲利克斯这样的球员，他们是未来。孩子和球迷会把他们当榜样。",
+          "original": "This generation, me, Messi, we will retire very soon. These players like Mbappe, Lamine, Guler, Joao Felix, they are the future. The kids and football fans will follow them as role models.",
+          "note": "12月28日迪拜环球足球奖与姆巴佩同台对话"
+        }
+      ],
+      "content": "新进展：12月28日迪拜第17届环球足球奖，C罗与姆巴佩同台约15分钟并为他颁最佳男球员奖。C罗首次把自己与梅西的退役放在同一句里谈，未给日期；梅西本人未在迪拜作出对应表态，报道亦提醒这不是两人共同计划。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28",
+      "cn_coverage": "仅粉丝搬运",
+      "verify": "仅二手转述",
+      "image": "data/img/2026-12-29-01.jpg",
+      "sources": [
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/joint_interview_mbappe_tells_cristiano_you_are_my_legend_as_ronaldo_replies_my_son_loves_you_more_than_me/s1_17790_44769438",
+          "type": "网站"
+        },
+        {
+          "name": "LiveScore",
+          "url": "https://www.livescore.com/en/news/football/more/picture-messi-responds-in-his-own-way-after-ronaldo-wins-greatest-award-goal/",
+          "type": "网站"
+        },
+        {
+          "name": "Sporting News",
+          "url": "https://www.sportingnews.com/au/football/news/joao-felix-teammate-cristiano-ronaldo-share-cr7-retirement-plan/b4cc701a822315fec42c4e40",
+          "type": "网站"
+        },
+        {
+          "name": "Olé",
+          "url": "https://www.ole.com.ar/futbol-internacional/cristiano-ronaldo-anticipo-fin-retiro-lionel-messi-dijo-globe-soccer-awards_0_oCzHvUb7Lg.html",
+          "type": "媒体"
+        },
+        {
+          "name": "微博体育榜",
+          "url": "https://weibo.com/hot/sports",
+          "type": "微博"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-02",
+      "section": "梅罗",
+      "type": "球星表态",
+      "storyline": "C罗千球",
+      "is_followup": true,
+      "heat_level": "S",
+      "heat": "微博热搜第4名 #C罗呼吁各国领袖停止战争#、体育榜第1名（12月29日08:02实测）；Yardbarker、Arqam于2026-12-28报道，未见3家以上英文足球站同题",
+      "title": "C罗领奖结尾呼吁大国领导人停战，称世界需要和平",
+      "speaker": "C罗",
+      "about": [
+        "C罗"
+      ],
+      "quotes": [
+        {
+          "text": "如果允许我说最后一件事，对我来说是最重要的：拜托各位大领导，停止战争。世界需要和平。",
+          "original": "If you allow me to say the last thing, which for me is the most important: Please, to the big leaders, stop the war. The world needs peace.",
+          "note": "领The Greatest奖致辞结尾"
+        },
+        {
+          "text": "我们活在人们感到焦虑、因为这些战争不知道该怎么办的时代。我们必须结束它。我希望世界领导人在2027年聚到一起作出决定。",
+          "original": "We live in a time when people feel anxious and, because of all these wars, no longer know what to do. We have to put an end to that. I hope world leaders come together in 2027 and make a decision on this.",
+          "note": "Yardbarker所载同一发言"
+        },
+        {
+          "text": "人们需要和平、喜悦和有尊严的生活，对年轻一代尤其如此。这是我真诚的愿望。",
+          "original": "People need peace, joy and a dignified life. That is especially true for younger generations. That is what I sincerely wish for.",
+          "note": "同一发言"
+        }
+      ],
+      "content": "12月28日迪拜环球足球奖，C罗领The Greatest奖后没有以千球收尾，而是把最后一段留给停战呼吁。主办方新闻稿与Yardbarker均以此为题；不同转述在单复数措辞上略有出入，本条以主办方稿英文原句为准。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28",
+      "cn_coverage": "仅粉丝搬运",
+      "verify": "仅二手转述",
+      "image": "data/img/2026-12-29-02.jpg",
+      "sources": [
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/cristiano_ronaldo_pleads_with_world_leaders_stop_it/s1_17790_44769831",
+          "type": "网站"
+        },
+        {
+          "name": "Arqam",
+          "url": "https://en.arqam.news/602525/",
+          "type": "媒体"
+        },
+        {
+          "name": "微博博主小七童鞋777",
+          "url": "https://weibo.com/2169038490/Ry8HwniR6",
+          "type": "微博"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-03",
+      "section": "梅罗",
+      "type": "名人评价",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "S",
+      "heat": "微博热搜第19名 #C罗给门德斯颁奖#、体育榜第4名（12月29日08:02实测，08:05升至热搜第5名）",
+      "title": "C罗为门德斯颁奖称他值得再拿10奖，门德斯称千球是世界最大奖杯",
+      "speaker": "C罗",
+      "about": [
+        "豪尔赫·门德斯",
+        "C罗"
+      ],
+      "quotes": [
+        {
+          "text": "他值得再拿10个奖，因为他是了不起的人。",
+          "original": "deserves 10 more awards because he is a fantastic guy",
+          "note": "C罗颁最佳经纪人奖时所说，SportBible转述"
+        },
+        {
+          "text": "世界最大的奖杯。",
+          "original": "the biggest trophy in the world",
+          "note": "门德斯回应时形容千球里程碑，SportBible转述，非条目speaker原话"
+        }
+      ],
+      "content": "12月28日C罗亲自为长期经纪人门德斯颁环球足球奖最佳经纪人，称他忠诚、不可思议、值得再拿10奖。门德斯回应称初遇时C罗已是世界最佳，并把千球称作世界最大奖杯；逐字稿未见，故标仅二手转述。本条为12月28日晚至29日晨传播窗口内的新原话，未与基线已收句重复。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28",
+      "cn_coverage": "仅粉丝搬运",
+      "verify": "仅二手转述",
+      "image": "data/img/2026-12-29-03.jpg",
+      "sources": [
+        {
+          "name": "SportBible",
+          "url": "https://www.sportbible.com/football/football-news/cristiano-ronaldo-kylian-mbappe-jealous-trait-decade-longevity-901773-20261228",
+          "type": "网站"
+        },
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/mbappes_night_globe_soccer_awards_2026_winners_announced/s1_17790_44769672",
+          "type": "网站"
+        },
+        {
+          "name": "微博热搜榜",
+          "url": "https://weibo.com/hot/search",
+          "type": "微博"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-04",
+      "section": "梅罗",
+      "type": "赛场热点",
+      "storyline": "C罗千球",
+      "is_followup": true,
+      "heat_level": "S",
+      "heat": "微博热搜第10名 #C罗获环足奖最伟大特别奖#、体育榜第2名（12月29日08:02实测）；Yardbarker、Sports Illustrated、Athlon Sports于2026-12-28报道奖项结果，属结果报道未按语录家数定级",
+      "title": "C罗获The Greatest奖奖杯镶992颗水晶留8个空位，博洛尼颁奖",
+      "speaker": "",
+      "about": [
+        "C罗",
+        "若昂·菲利克斯"
+      ],
+      "quotes": [],
+      "content": "新进展：12月28日迪拜第17届环球足球奖，C罗未连夺中东最佳，该奖归队友菲利克斯；他随后获首届The Greatest奖，奖杯992颗水晶对应生涯进球并留8个空位待千球。颁奖人是当年提拔他进葡萄牙体育一线队的博洛尼，致敬视频含弗格森、穆里尼奥、齐达内、安切洛蒂画面。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28",
+      "cn_coverage": "仅粉丝搬运",
+      "verify": "仅二手转述",
+      "image": "data/img/2026-12-29-04.jpg",
+      "sources": [
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/cristiano_ronaldo_named_the_greatest/s1_17790_44769673",
+          "type": "网站"
+        },
+        {
+          "name": "Sports Illustrated",
+          "url": "https://www.si.com/soccer/not-al-nassr-best-cristiano-ronaldo-loses-award-teammate-wild-twist",
+          "type": "网站"
+        },
+        {
+          "name": "Athlon Sports",
+          "url": "https://athlonsports.com/soccer/globe-soccer-awards-2026-winners-ronaldo-yamal-mbappe-win",
+          "type": "网站"
+        },
+        {
+          "name": "微博博主小七童鞋777",
+          "url": "https://weibo.com/2169038490/Ry8F3g8s4",
+          "type": "微博"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-05",
+      "section": "中国足球",
+      "type": "球迷舆论",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "S",
+      "heat": "微博体育榜第19名 #足协公布U16国足集训名单#（12月29日08:02实测，话题热度约3.6万）",
+      "title": "足协公布U16国足2027年首期35人集训名单，周海滨带队1月深圳集结",
+      "speaker": "",
+      "about": [
+        "U16国足",
+        "周海滨"
+      ],
+      "quotes": [],
+      "content": "12月28日中国足协公布U16国足2027年首期集训名单，为备战2027年U17亚洲杯预选赛，球队将于2027年1月7日至2月2日在深圳市青少年足球训练基地集训，主教练周海滨，35名球员入选，鲁能足校7人最多、申花6人、恒大足校4人。名单今早登上微博体育榜第19名，是中国足球板块当日唯一上榜话题。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 19:27",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "直播吧",
+          "url": "https://news.zhibo8.com/zuqiu/2026-12-28/6b323640289f2native.htm",
+          "type": "网站"
+        },
+        {
+          "name": "微博体育榜",
+          "url": "https://weibo.com/hot/sports",
+          "type": "微博"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-06",
+      "section": "梅罗",
+      "type": "剧情线",
+      "storyline": "C罗千球",
+      "is_followup": true,
+      "heat_level": "A",
+      "heat": "Reuters、TNT Sports、SportBible、LiveScore等4家英文站2026-12-28报道",
+      "title": "C罗称千球会比首座欧冠和首座金球更重要，自己有点焦虑但压力是好事",
+      "speaker": "C罗",
+      "about": [
+        "C罗"
+      ],
+      "quotes": [
+        {
+          "text": "千球肯定会来，但要享受每一天，这就是我的方式。",
+          "original": "For sure 1,000 goals will come, but enjoy, day by day. This is the approach.",
+          "note": "领The Greatest奖时谈992球距千球差8球"
+        },
+        {
+          "text": "这大概会是我人生最重要的奖杯之一，甚至比我第一座欧冠或第一座金球还要好。我梦想着它。",
+          "original": "It will probably be one of the most important trophies of my life. It will be even better than my first Champions League win or Ballon d'Or. I think this is even more, I dream about it.",
+          "note": "同一场合"
+        },
+        {
+          "text": "我有点焦虑，但这只是人之常情。我给自己压力，世界也给我压力。但我觉得我应付得很好，希望第1000球快点来。",
+          "original": "I feel a bit anxious, but that's only human. I put pressure on myself, and the world does too. But I think I handle it quite well; I hope goal number 1000 comes soon.",
+          "note": "同一场合"
+        }
+      ],
+      "content": "新进展：C罗12月23日沙特超级杯决赛罚入第992球，12月28日在迪拜领The Greatest奖时把千球排在首座欧冠与首座金球之上。主流口径距千球差8球；他同时承认焦虑，未给达成日期，下一场可能是1月1日利雅得德比。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/sports/soccer/eight-shy-1000-goals-ronaldo-is-feeling-pressure-2026-12-28/",
+          "type": "媒体"
+        },
+        {
+          "name": "TNT Sports",
+          "url": "https://www.tntsports.co.uk/football/cristiano-ronaldo-1000-goals-ballon-dor-world-cup-retirement_sto23368132/story.shtml",
+          "type": "网站"
+        },
+        {
+          "name": "SportBible",
+          "url": "https://www.sportbible.com/football/football-news/cristiano-ronaldo-kylian-mbappe-jealous-trait-decade-longevity-901773-20261228",
+          "type": "网站"
+        },
+        {
+          "name": "LiveScore",
+          "url": "https://WWW.LIVESCORE.COM/en/news/football/more/cristiano-ronaldo-im-ready-to-retire-1000-goals-matter-most-mbapp-with-his-pace-id-have-scored-2000-goal/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-07",
+      "section": "梅罗",
+      "type": "剧情线",
+      "storyline": "C罗合同年去留",
+      "is_followup": true,
+      "heat_level": "A",
+      "heat": "World Soccer Talk、All Out Soccer、FOX Sports、Bolavip等4家英文站2026-12-28报道；微博博主杰夫12月29日07:37搬运帖评论6、转发6",
+      "title": "C罗透露妻子劝他再进8球就退役陪她，他称还没决定，看未来一到三个月",
+      "speaker": "C罗",
+      "about": [
+        "C罗",
+        "乔治娜"
+      ],
+      "quotes": [
+        {
+          "text": "我妻子对我说：来吧克里斯蒂亚诺，再进8球你就退役，多陪陪我。我说：走着瞧，走着瞧会发生什么。",
+          "original": "My wife said to me, 'Come on, Cristiano, just eight more goals and then you'll retire and spend more time with me.' And I said, 'Let's see. Let's see what happens!'",
+          "note": "复述当晚乘车来颁奖礼途中的对话"
+        },
+        {
+          "text": "至于未来，我不知道。我很想给你们答案，但我不知道会发生什么。所以我说，走着瞧未来一个月、两个月或三个月会发生什么。",
+          "original": "As for the future, I don't know. I would really like to give you an answer, but I don't know what's going to happen. That's why I say, let's see what happens in one month, two months or three months.",
+          "note": "被问退役时间"
+        },
+        {
+          "text": "我还感觉很好，还在进球，状态也很好。但有一件事我确定：这是我的人生和我的热情。",
+          "original": "I still feel good. I still score goals. I'm still in good shape. But one thing I'm sure: this is my life and this is my passion.",
+          "note": "同一场合"
+        }
+      ],
+      "content": "新进展：C罗现合同至2027年6月30日，12月28日领奖时公开妻子乔治娜的玩笑式劝退，并把决定窗口放到未来一到三个月，未承诺进千球即退役。此前续约意向报道已收，本条只收他本人当晚新原话。本条为12月28日晚至29日晨传播窗口内的新原话，未与基线已收句重复。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28",
+      "cn_coverage": "仅粉丝搬运",
+      "verify": "仅二手转述",
+      "image": "data/img/2026-12-29-07.jpg",
+      "sources": [
+        {
+          "name": "World Soccer Talk",
+          "url": "https://worldsoccertalk.com/news/cristiano-ronaldo-breaks-silence-on-possible-retirement-after-reaching-1000-goal-milestone-and-reveals-when-he-could-make-his-final-decision/",
+          "type": "网站"
+        },
+        {
+          "name": "All Out Soccer",
+          "url": "https://www.alloutsoccer.com/news/cristiano-ronaldo-soccer-retirement-timeline-2144719",
+          "type": "网站"
+        },
+        {
+          "name": "FOX Sports",
+          "url": "https://foxsports.com/stories/soccer/ronaldo-1000-goal-milestone-bigger-than-champions-league-ballon-dor",
+          "type": "网站"
+        },
+        {
+          "name": "Bolavip",
+          "url": "https://bolavip.com/en/soccer/cristiano-ronaldo-reveals-response-to-georgina-rodriguezs-retirement-petition-amid-1000th-goal-pursuit",
+          "type": "网站"
+        },
+        {
+          "name": "微博博主杰夫",
+          "url": "https://weibo.com/1573794683/Ry8HitXC9",
+          "type": "微博"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-08",
+      "section": "梅罗",
+      "type": "名人评价",
+      "storyline": "姆巴佩追赶梅罗纪录",
+      "is_followup": false,
+      "heat_level": "A",
+      "heat": "SportBible、Reuters、LiveScore等3家英文站2026-12-28报道",
+      "title": "姆巴佩称想从C罗身上拿走饥饿感，41岁接近千球几年前听来像玩笑",
+      "speaker": "姆巴佩",
+      "about": [
+        "姆巴佩",
+        "C罗"
+      ],
+      "quotes": [
+        {
+          "text": "全部！让我说，是饥饿感……每天都是顶级心态。没人记得你做过什么，你总得做得更多。这个人是榜样。",
+          "original": "Everything! Let me say, the hunger…every day, top mentality. No one remembers what you did, you always need to do more. This man is an example.",
+          "note": "被问想从偶像C罗身上拿走什么"
+        },
+        {
+          "text": "几年前如果你问我41岁还能踢、接近1000球可不可能，我会说这是玩笑，没人能做这种事。",
+          "original": "If you ask me a few years ago if it's possible to keep playing at age 41, to be close to 1000 goals, I would tell you that it's a joke. And that nobody can do these type of things.",
+          "note": "同一同台对话"
+        },
+        {
+          "text": "克里斯蒂亚诺激励了每一名前锋，我们现在想：好吧，我们现在也能做到了。但此刻功劳只属于克里斯蒂亚诺，他会是做到的人，他值得站在聚光灯下。",
+          "original": "Cristiano Ronaldo has inspired every striker, we now think: 'okay, we can do it now'. But for the moment the credit goes only to Cristiano Ronaldo. He is gonna be the guy who has done it. He deserves to be in the light.",
+          "note": "同一场合"
+        }
+      ],
+      "content": "12月28日姆巴佩从C罗手中接过环球足球奖最佳男球员与最佳前锋奖。两人同台时大屏幕放出姆巴佩少年卧室贴满C罗海报的照片，姆巴佩把C罗的饥饿感列为最想继承的品质，并称千球追赶激励了整代前锋。本条为12月28日晚至29日晨传播窗口内的新原话，未与基线已收句重复。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "SportBible",
+          "url": "https://www.sportbible.com/football/football-news/cristiano-ronaldo-kylian-mbappe-jealous-trait-decade-longevity-901773-20261228",
+          "type": "网站"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/sports/soccer/eight-shy-1000-goals-ronaldo-is-feeling-pressure-2026-12-28/",
+          "type": "媒体"
+        },
+        {
+          "name": "LiveScore",
+          "url": "https://WWW.LIVESCORE.COM/en/news/football/more/cristiano-ronaldo-im-ready-to-retire-1000-goals-matter-most-mbapp-with-his-pace-id-have-scored-2000-goal/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-09",
+      "section": "梅罗",
+      "type": "名人评价",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "A",
+      "heat": "TNT Sports、Sports Mole、Yardbarker等3家英文站2026-12-28报道",
+      "title": "C罗称姆巴佩保持下去会轻松赢金球，今年他和凯恩都配得上",
+      "speaker": "C罗",
+      "about": [
+        "姆巴佩",
+        "哈里·凯恩"
+      ],
+      "quotes": [
+        {
+          "text": "姆巴佩在马德里很成熟，表现处在很高水平，他是进球机器。如果他保持下去，他会赢金球。",
+          "original": "Mbappe is very mature at Madrid. He is performing at a very high level. He is a goalscoring machine. If he keeps this up, he will win the Ballon d'Or.",
+          "note": "TNT引Diario AS所载原话"
+        },
+        {
+          "text": "我想他很快会赢金球。在我看来他今年配得上，凯恩也配得上。如果他保持这样、不受伤，他会轻松赢下。",
+          "original": "I think he'll win the Ballon d'Or soon. In my opinion, he deserved it this year, as did Harry Kane. If he keeps going like this, and stays free from injury, he'll win it easily.",
+          "note": "同一场合"
+        },
+        {
+          "text": "我想基利安在马德里把压力处理得很好。他是很成熟的人，赢过很多奖杯，踢在不可思议的水平，是进球机器。",
+          "original": "I think Kylian has handled the pressure at Madrid very well. He is a very mature person, has won a huge number of trophies, plays at an incredible level and is a goalscoring machine.",
+          "note": "同一场合"
+        }
+      ],
+      "content": "姆巴佩2026年金球评选中排在凯恩之后，12月28日又在环球足球奖拿最佳男球员。C罗当晚为他颁奖并公开预言他将赢金球，同时维护凯恩今年获奖的合理性；原话经AS与多家英文站转述，未见原始逐字稿。本条为12月28日晚至29日晨传播窗口内的新原话，未与基线已收句重复。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "data/img/2026-12-29-09.jpg",
+      "sources": [
+        {
+          "name": "TNT Sports",
+          "url": "https://www.tntsports.co.uk/football/cristiano-ronaldo-1000-goals-ballon-dor-world-cup-retirement_sto23368132/story.shtml",
+          "type": "网站"
+        },
+        {
+          "name": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/real-madrid/ballon-dor/news/pressure-at-41-ronaldos-1000th-goal-claim-and-mbappe-verdict_611983.html",
+          "type": "网站"
+        },
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/joint_interview_mbappe_tells_cristiano_you_are_my_legend_as_ronaldo_replies_my_son_loves_you_more_than_me/s1_17790_44769438",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-10",
+      "section": "梅罗",
+      "type": "赛场热点",
+      "storyline": "",
+      "is_followup": true,
+      "heat_level": "A",
+      "heat": "DAZN、Yardbarker、LiveScore 12月28日报道颁奖结果，共3家英文站",
+      "title": "梅西环球足球奖最佳男球员与最佳前锋均负于姆巴佩",
+      "speaker": "",
+      "about": [
+        "梅西",
+        "姆巴佩"
+      ],
+      "quotes": [],
+      "content": "新进展：12月28日迪拜第17届环球足球奖揭晓，姆巴佩同时拿下最佳男球员和最佳前锋，梅西是两项的决选者之一但均未获奖；姆巴佩当晚还获西甲射手王。梅西此前入围名单已收，本条为结果新进展。这是他继金球奖第五后年末又一次与个人大奖擦肩。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-29 02:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "data/img/2026-12-29-10.jpg",
+      "sources": [
+        {
+          "name": "DAZN",
+          "url": "https://www.dazn.com/en-US/news/soccer/2026-globe-soccer-awards-kylian-mbappe-full-list-of-winners/l8y52fddkqpb1n92cquj46evv",
+          "type": "网站"
+        },
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/globe_soccer_awards_2026_mbappe_steals_the_show_with_special_recognition_for_hakimi_yamal_and_an_al_nassr_star/s1_17790_44769833",
+          "type": "网站"
+        },
+        {
+          "name": "LiveScore",
+          "url": "https://www.livescore.com/en/news/football/ligue-1/globe-soccer-awards-mbapp-beats-kane-this-time-as-yamal-and-psg-win-while-chivu-and-fabregas-miss-out-goal/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-11",
+      "section": "国际足球",
+      "type": "球星表态",
+      "storyline": "姆巴佩追赶梅罗纪录",
+      "is_followup": true,
+      "heat_level": "A",
+      "heat": "LiveScore、Yardbarker、DAZN 3家英文站12月28日报道环球足球奖结果；微博体育榜第6名 #环球足球奖#（12月29日08:02实测）",
+      "title": "姆巴佩在迪拜环球足球奖连夺年度最佳球员与最佳前锋，称本季目标是赢欧冠",
+      "speaker": "姆巴佩",
+      "about": [
+        "姆巴佩",
+        "皇家马德里"
+      ],
+      "quotes": [
+        {
+          "text": "我很开心，也很自豪。我要感谢所有提名者，能和他们在一起我很开心，也感谢皇家马德里，世界上最好的俱乐部。",
+          "original": "I am delighted with this award. Thanks to all the nominees. I am happy to be among them, and thanks to Real Madrid, the best club in the world.",
+          "note": "领最佳前锋奖时"
+        },
+        {
+          "text": "我本赛季的雄心是赢得欧冠，尽管对手很强，包括过去两个赛季都赢下这项赛事的巴黎圣日耳曼。",
+          "original": "My ambition this season is to win the UEFA Champions League title, despite the strength of our rivals, including Paris Saint-Germain, who have won the competition over the past two seasons.",
+          "note": "领年度最佳球员奖时"
+        },
+        {
+          "text": "有梦想就去追。做梦不要钱，没人能告诉你能走多远，你可以自由决定。",
+          "original": "When you have a dream, fight for it. Dreaming costs nothing, and nobody can tell you how far you can go. You are free to decide that.",
+          "note": "获奖感言谈孩子与梦想"
+        }
+      ],
+      "content": "12月28日晚第17届环球足球奖在迪拜举行，姆巴佩同时拿下2026年度最佳球员、最佳前锋和西甲金靴三奖，年度最佳由C罗亲手颁发。他上赛季为皇马打进42球、西甲25球欧冠15球均为赛事射手王，感言把目标明确指向本赛季欧冠。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 23:00",
+      "cn_coverage": "仅粉丝搬运",
+      "verify": "仅二手转述",
+      "image": "data/img/2026-12-29-11.jpg",
+      "sources": [
+        {
+          "name": "LiveScore",
+          "url": "https://www.livescore.com/en/news/football/laliga/mbappe-makes-bold-claim-about-real-madrid-winning-the-champions-league-as-ronaldo-responds-goal/",
+          "type": "网站"
+        },
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/mbappes_night_globe_soccer_awards_2026_winners_announced/s1_17790_44769672",
+          "type": "网站"
+        },
+        {
+          "name": "DAZN",
+          "url": "https://www.dazn.com/en-US/news/soccer/2026-globe-soccer-awards-kylian-mbappe-full-list-of-winners/l8y52fddkqpb1n92cquj46evv",
+          "type": "网站"
+        },
+        {
+          "name": "皇家马德里官网",
+          "url": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-premios-globe-soccer-al-mejor-jugador-y-al-mejor-delantero-de-2026-28-12-2026",
+          "type": "媒体"
+        },
+        {
+          "name": "微博体育榜",
+          "url": "https://weibo.com/hot/sports",
+          "type": "微博"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-12",
+      "section": "国际足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "A",
+      "heat": "Barca Universal、Barca Blaugranes、Yardbarker 3家英文站12月28日报道；微博体育榜第6名 #环球足球奖#（12月29日08:02实测）",
+      "title": "亚马尔在迪拜获西甲赛季最佳球员，称在巴萨不是压力而是享受并寄语孩子",
+      "speaker": "拉明·亚马尔",
+      "about": [
+        "亚马尔",
+        "巴塞罗那"
+      ],
+      "quotes": [
+        {
+          "text": "为我效力的俱乐部踢球是我的荣幸。我不把它看作压力，而是上场去享受。在我这个年纪能和这些队友共用一个更衣室是种特权，我很享受。",
+          "original": "Playing for the club I play for is an honor. I don't see it as pressure, I see it as going out there and enjoying myself. It's a privilege at my age to share a locker room with these teammates, and I enjoy it.",
+          "note": "领西甲赛季最佳球员奖时"
+        },
+        {
+          "text": "我也曾是个孩子，也有自己的偶像，所以每次看到孩子我都会和他们合影。一切发生得太快，但我非常开心。",
+          "original": "I was a child once and I had my idols, and every time I see a child I try to take a picture with them. It's all happened very fast but I'm very happy.",
+          "note": "同一场合"
+        },
+        {
+          "text": "不要听任何不让你享受的人的话。做你想做的、感受的，尤其不要把运动看成压力。享受吧，你们正处在该享受的年纪，生活过得很快，去踢足球吧。",
+          "original": "My advice to the younger ones is to ignore anyone who tries to stop them from enjoying themselves; to do what they want and feel, and above all, not to see sport as something to be under pressure. They should enjoy themselves, they're at the age to do so, life goes by very quickly, and they should play football.",
+          "note": "给年轻球员的建议"
+        }
+      ],
+      "content": "12月28日迪拜环球足球奖上，亚马尔拿下2025/26赛季最佳球员（MVP）与西甲赛季最佳球员两奖，由拉波尔塔颁奖。他因伤缺席了2026年末的比赛，预计1月2日对西班牙人的德比复出，领奖感言主打享受足球、拒绝压力。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 22:00",
+      "cn_coverage": "仅粉丝搬运",
+      "verify": "仅二手转述",
+      "image": "data/img/2026-12-29-12.jpg",
+      "sources": [
+        {
+          "name": "Barca Universal",
+          "url": "https://barcauniversal.com/lamine-yamal-says-he-is-proud-of-playing-for-barcelona-after-receiving-best-la-liga-player-award/",
+          "type": "网站"
+        },
+        {
+          "name": "Barca Blaugranes",
+          "url": "https://www.barcablaugranes.com/barcelona-team-news/142041/honor-lamine-yamal-best-player-la-liga",
+          "type": "网站"
+        },
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/yamal_after_award_win_playing_for_barcelona_is_a_joy_and_this_is_my_message_to_children/s1_17790_44769599",
+          "type": "网站"
+        },
+        {
+          "name": "微博体育榜",
+          "url": "https://weibo.com/hot/sports",
+          "type": "微博"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-13",
+      "section": "国际足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "A",
+      "heat": "LiveScore、Yardbarker、Managing Madrid 3家英文站12月28日报道",
+      "title": "库尔图瓦在迪拜世界体育峰会称没想退役，自己还有三四年职业足球",
+      "speaker": "库尔图瓦",
+      "about": [
+        "库尔图瓦",
+        "皇家马德里"
+      ],
+      "quotes": [
+        {
+          "text": "我没在想退役，我在职业足球里还有三四年的时间。",
+          "original": "I am not thinking about retirement; I have three or four more years left in active football.",
+          "note": "12月28日迪拜世界体育峰会圆桌，AS与世界体育报均有报道"
+        }
+      ],
+      "content": "库尔图瓦12月28日在迪拜世界体育峰会与米尔扎等体坛人士同台谈场外投资，顺带谈到生涯规划。他刚与皇马续约一年、合同到2028年，明年5月满35岁，却明确表示退役不在考虑范围，预计还能再踢三四年，超出目前合同期。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 19:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "data/img/2026-12-29-13.jpg",
+      "sources": [
+        {
+          "name": "LiveScore",
+          "url": "https://WWW.LIVESCORE.COM/en/news/football/laliga/real-madrid-star-thibaut-courtois-dismisses-retirement-talk-as-he-reveals-playing-timeline-and-maps-out-post-football-career-goal/",
+          "type": "网站"
+        },
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/courtois_surprises_real_madrid_fans_with_firm_decision_on_when_he_will_retire/s1_17790_44768767",
+          "type": "网站"
+        },
+        {
+          "name": "Managing Madrid",
+          "url": "https://www.managingmadrid.com/117092/courtois-real-madrid-quotes-retirement-2026",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-14",
+      "section": "国际足球",
+      "type": "争议冲突",
+      "storyline": "",
+      "is_followup": true,
+      "heat_level": "A",
+      "heat": "ESPN、LiveScore、Sports Mole 3家英文站12月28日报道，热刺官网同日刊出发布会原话",
+      "title": "德泽尔比再谈马尔穆什称有时必须坦白，他的表现到目前为止不够",
+      "speaker": "罗伯托·德泽尔比",
+      "about": [
+        "马尔穆什",
+        "托特纳姆热刺"
+      ],
+      "quotes": [
+        {
+          "text": "有时你必须坦白诚实。你不能说与事实不同的话，事实就是他到目前为止做得还不够。",
+          "original": "Sometimes you have to be clear and honest. You can't say different things than the truth and the truth is what he is doing so far is not enough.",
+          "note": "12月28日对布莱顿赛前发布会"
+        },
+        {
+          "text": "首先是因为他的能力，他的能力比他迄今为俱乐部展现出来的要大。",
+          "original": "First of all for his qualities, because his qualities are bigger than what he has shown so far for the club.",
+          "note": "同一场发布会"
+        },
+        {
+          "text": "但我爱奥马尔，我为这个局面难受。我只是想为他找到最好的解决办法，如果最好的办法是一次强硬些，同时保持尊重。",
+          "original": "But I love Omar and I suffer for this situation. I just try to find the best solution for him and if the best solution is to go stronger one time, keeping respect and everything.",
+          "note": "同一场发布会"
+        }
+      ],
+      "content": "新进展：马尔穆什节礼日对伯恩茅斯被排除出大名单、德泽尔比公开称其水平不够后，12月28日赛前发布会确认他对布莱顿回到大名单，但主帅再次当众重申批评。马尔穆什本季15场只进1球，租借带6000万镑强制买断条款的背景让这番话更受关注。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 23:11",
+      "cn_coverage": "未见中文报道",
+      "verify": "已核原始出处",
+      "image": "data/img/2026-12-29-14.jpg",
+      "sources": [
+        {
+          "name": "托特纳姆热刺官网",
+          "url": "https://www.tottenhamhotspur.com/news/1272279/team-n",
+          "type": "原始"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.ph/football/story/_/id/50901115/omar-marmoush-tottenham-squad-brighton-de-zerbi",
+          "type": "媒体"
+        },
+        {
+          "name": "LiveScore",
+          "url": "https://WWW.LIVESCORE.COM/en/news/football/premier-league/tottenham-boss-roberto-de-zerbi-demands-more-from-omar-marmoush-as-forward-earns-recall-for-brighton-clash-goal/",
+          "type": "网站"
+        },
+        {
+          "name": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/spurs/news/de-zerbi-reveals-marmoush-selection-decision-ahead-of-brighton-clash_611980.html",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-15",
+      "section": "中国足球",
+      "type": "争议冲突",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "A",
+      "heat": "虎扑中国足球版304回复、68749浏览（12月29日晨实测）",
+      "title": "足协处罚布尼亚明三大球替补席进场暴力行为停赛6场，虎扑球迷争论是否顺延中超",
+      "speaker": "",
+      "about": [
+        "布尼亚明",
+        "中国足协"
+      ],
+      "quotes": [
+        {
+          "text": "脾气这么大，王钰栋也就是指指点点，但从来不动手，这也太不成熟了",
+          "original": "",
+          "note": "虎扑热评"
+        },
+        {
+          "text": "陕西铲人裁判没管，然后就冲动了",
+          "original": "",
+          "note": "虎扑球迷解释起因"
+        }
+      ],
+      "content": "新进展：12月28日中国足协公告，广东队布尼亚明在三大球运动会从替补席进入场内实施暴力行为被红牌罚下，停赛6场；本届已执行3场，新赛季中超仍需执行3场。虎扑评论集中在年轻国脚情绪管理与处罚顺延联赛是否合理。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 17:47",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "虎扑社区",
+          "url": "https://bbs.hupu.com/644988555.html",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-16",
+      "section": "中国足球",
+      "type": "剧情线",
+      "storyline": "U17国足流量争议",
+      "is_followup": true,
+      "heat_level": "A",
+      "heat": "虎扑热帖111回复（12月29日晨热帖榜实测）；懂球帝、直播吧12月28日晚跟进",
+      "title": "邵佳一在海口带蒯纪闻赵松源等8名年轻球员短期集训，媒体人称是开小灶储备新生力量",
+      "speaker": "朱苍铄",
+      "about": [
+        "邵佳一",
+        "赵松源",
+        "蒯纪闻"
+      ],
+      "quotes": [
+        {
+          "text": "原定国足12月27号海口集训，之后通知迟迟没有下来。",
+          "original": "",
+          "note": "媒体人朱苍铄社媒"
+        },
+        {
+          "text": "实际上，这类似于是一个短期集训班，或者通俗的说就是开个小灶，由邵佳一指导亲自带训练课。",
+          "original": "",
+          "note": "媒体人朱苍铄社媒"
+        },
+        {
+          "text": "这个人员也能看出，这基本上是在储备未来国足的新生力量，特别是门将位置的新老交替。",
+          "original": "",
+          "note": "媒体人朱苍铄社媒"
+        }
+      ],
+      "content": "新进展：原定12月27日国足海口集训通知未下，12月28日球迷视频显示蒯纪闻、姚浩洋、黄晟豪、苗润东、依合散、依木兰、赵松源、江宇涵8人身穿国家队训练服出现在观澜湖训练场。正式集训名单仍未官宣，邵佳一是否亲自带队以媒体人说法为准。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 18:23",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "data/img/2026-12-29-16.jpg",
+      "sources": [
+        {
+          "name": "懂球帝",
+          "url": "https://www.dongqiu.org/article/6789986",
+          "type": "网站"
+        },
+        {
+          "name": "直播吧",
+          "url": "https://news.zhibo8.com/zuqiu/2026-12-28/6b32419dc32b3native.htm",
+          "type": "网站"
+        },
+        {
+          "name": "虎扑社区",
+          "url": "https://bbs.hupu.com/644989349.html",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-17",
+      "section": "梅罗",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "Flashscore.pt、UOL于2026-12-28报道，未见明显英文站传播数字",
+      "title": "C罗称最佳是很相对的事，自己是年轻人的灵感才最重要",
+      "speaker": "C罗",
+      "about": [
+        "C罗"
+      ],
+      "quotes": [
+        {
+          "text": "我非常开心。说最佳是很相对的，因为每个人都有自己的偏好，我理解这一点。但有一件事我确定：我是年轻人的灵感，对我来说这在足球里最重要。",
+          "original": "Estou muito feliz. Ser o melhor é muito relativo, porque todos têm a sua preferência. Eu percebo isso, mas de uma coisa tenho a certeza: sou uma inspiração para os mais novos e para mim isso é o mais importante no futebol.",
+          "note": "领The Greatest奖时葡语发言，Flashscore.pt转录"
+        },
+        {
+          "text": "对我来说踢足球是祝福。当然所有人都想看1000球，我也想，但会需要时间，事情会自然到来。",
+          "original": "Para mim jogar futebol é uma bênção. Claro que todos querem ver os 1000 golos e eu também quero, mas vai demorar. As coisas chegam de forma natural.",
+          "note": "同一发言"
+        },
+        {
+          "text": "我要珍惜陪在我身边、支持我的人，我的俱乐部、妻子、孩子和队友，因为没有他们就不可能继续踢。",
+          "original": "Tenho de apreciar as pessoas que estão comigo, as pessoas que me apoiam, o meu clube, a minha mulher, os meus filhos e os meus colegas, porque sem eles seria impossível continuar a jogar.",
+          "note": "同一发言"
+        }
+      ],
+      "content": "C罗12月28日从当年在葡萄牙体育提拔他进一线队的博洛尼手中接过The Greatest奖，奖杯镶992颗水晶对应生涯进球。他回应最佳称号时把落点放在激励年轻人，并感谢家人、俱乐部与队友。本条为12月28日晚至29日晨传播窗口内的新原话，未与基线已收句重复。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Flashscore.pt",
+          "url": "https://www.flashscore.pt/noticias/globe-soccer-awards-cristiano-ronaldo-eleito-o-maior-jogador-de-todos-os-tempos/MJ6lZhtH/?utm_source=instagram&utm_medium=post&utm_campaign=news_portugal_fs_general_pt_instagram",
+          "type": "网站"
+        },
+        {
+          "name": "UOL Esporte",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/28/globe-soccer-awards-melhor-do-mundo.ghtm",
+          "type": "媒体"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-18",
+      "section": "梅罗",
+      "type": "球星表态",
+      "storyline": "C罗合同年去留",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "LiveScore于2026-12-28报道，未见明显传播数字",
+      "title": "C罗称退役他已准备好，那会是新篇章，希望2027年不差于2026年",
+      "speaker": "C罗",
+      "about": [
+        "C罗"
+      ],
+      "quotes": [
+        {
+          "text": "我希望2027年和2026年一样好甚至更好，享受生活。退役？我准备好了。这是人生的一部分。发生时，那会是新篇章。",
+          "original": "I hope 2027 will be as good as or even better than 2026 and that I enjoy life. Retirement? I'm ready. It's part of life. When it happens, it'll be a new chapter.",
+          "note": "环球足球奖台上谈退役"
+        },
+        {
+          "text": "至于1000球，我需要耐心。我想那会是我生涯最重要的成就之一，比我第一座欧冠或第一座金球更重要。有压力，但那是好事。",
+          "original": "As for the 1,000 goals, I need to be patient. I think it would be one of the most important achievements of my career, more important than my first Champions League or my first Ballon d'Or. There's pressure, but that's a good thing.",
+          "note": "LiveScore所载同一发言，与千球条为同场不同段落"
+        }
+      ],
+      "content": "新进展：与同晚不给退役日期的说法并列，C罗另一段发言称心理上已准备好退役、视其为新篇章。两段同在12月28日迪拜颁奖礼，显示他一面保留续约可能，一面公开接受生涯终点临近。本条为12月28日晚至29日晨传播窗口内的新原话，未与基线已收句重复。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "LiveScore",
+          "url": "https://WWW.LIVESCORE.COM/en/news/football/more/cristiano-ronaldo-im-ready-to-retire-1000-goals-matter-most-mbapp-with-his-pace-id-have-scored-2000-goal/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-19",
+      "section": "梅罗",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "TNT Sports、24horas.pt于2026-12-28报道，未见明显传播数字",
+      "title": "C罗总结2026年称有起有落但已准备好，自己是蒙福之人",
+      "speaker": "C罗",
+      "about": [
+        "C罗"
+      ],
+      "quotes": [
+        {
+          "text": "有起有落，但我为此做好了准备，这只是人生的一部分。就足球而言，我非常开心。",
+          "original": "There are ups and downs, but I was prepared for that, it's just part of life. In terms of football, I'm very happy.",
+          "note": "环球足球奖谈2026年"
+        },
+        {
+          "text": "个人层面偶尔有挑战，但如果出问题，我只需重回正轨，没问题。这就是人生，你得为一切做好准备。我是蒙福之人。2026年是极好的一年，希望2027年一样好甚至更好。",
+          "original": "On a personal level, there are occasional challenges, but if something goes wrong, I just need to get back on track; it's not a problem. That's life. You have to be ready for it. I'm a blessed man. 2026 has been a fantastic year, and I hope 2027 is just as good, if not better.",
+          "note": "同一发言"
+        },
+        {
+          "text": "最重要的是保持健康，和朋友家人在一起，享受生活。",
+          "original": "The most important thing is to stay healthy, be with friends and family, and enjoy life.",
+          "note": "同一发言"
+        }
+      ],
+      "content": "C罗2026年经历退出葡萄牙国家队、利雅得胜利夺沙特超级杯与千球倒计时。12月28日在迪拜回顾全年时称起落都在预料中，足球层面开心，并把健康与家人放在2027年愿望首位。本条为12月28日晚至29日晨传播窗口内的新原话，未与基线已收句重复。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "TNT Sports",
+          "url": "https://www.tntsports.co.uk/football/cristiano-ronaldo-1000-goals-ballon-dor-world-cup-retirement_sto23368132/story.shtml",
+          "type": "网站"
+        },
+        {
+          "name": "24horas.pt",
+          "url": "https://24horas.pt/noticia/cristiano-ronaldo-eleito-o-maior-de-todos-os-tempos-video",
+          "type": "媒体"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-20",
+      "section": "梅罗",
+      "type": "球星表态",
+      "storyline": "C罗千球",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "TNT Sports、Yardbarker于2026-12-28报道，未见3家以上英文站同题",
+      "title": "C罗称快42岁踢超级杯仍紧张甚至害怕，没有压力人生空虚",
+      "speaker": "C罗",
+      "about": [
+        "C罗"
+      ],
+      "quotes": [
+        {
+          "text": "压力很重要。没有它，人生感觉空虚。我自己应对压力。我快42岁了，12月23日踢沙特超级杯时我很紧张，甚至有点害怕。",
+          "original": "Pressure is important. Without it, life feels empty. I deal with pressure myself. I'm turning 42 soon, and when I played in the [Saudi] Super Cup on the 23rd [of December], I was nervous, even a bit scared.",
+          "note": "环球足球奖谈压力"
+        },
+        {
+          "text": "当你达到高水平，压力其实是美好的事，你得管理它、学会与它共处。对我来说这不是问题。我努力保持水平、进球、赢奖杯。",
+          "original": "When you reach a high level, pressure is actually a beautiful thing; you have to manage it and learn to live with it. For me, it's not a problem. I work hard to maintain my level, score goals, and win trophies.",
+          "note": "同一发言"
+        }
+      ],
+      "content": "新进展：C罗12月23日超级杯决赛点球打入第992球并随利雅得胜利3比1胜吉达国民。五天后他在迪拜自曝那场决赛前仍紧张害怕，把压力形容为高水平球员必须学会共处的东西。本条为12月28日晚至29日晨传播窗口内的新原话，未与基线已收句重复。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "TNT Sports",
+          "url": "https://www.tntsports.co.uk/football/cristiano-ronaldo-1000-goals-ballon-dor-world-cup-retirement_sto23368132/story.shtml",
+          "type": "网站"
+        },
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/joint_interview_mbappe_tells_cristiano_you_are_my_legend_as_ronaldo_replies_my_son_loves_you_more_than_me/s1_17790_44769438",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-21",
+      "section": "梅罗",
+      "type": "名人评价",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "TNT Sports、Yardbarker于2026-12-28报道，未见明显传播数字",
+      "title": "姆巴佩称加盟皇马时C罗给他建议，没人比他更懂皇马意味着什么",
+      "speaker": "姆巴佩",
+      "about": [
+        "姆巴佩",
+        "C罗",
+        "皇家马德里"
+      ],
+      "quotes": [
+        {
+          "text": "克里斯蒂亚诺在我签约时向我解释了皇马是什么样、意味着什么。他告诉我这家俱乐部是世界最佳。没人能比他更懂皇马是怎么回事。",
+          "original": "Cristiano explained what Real Madrid was like and what it meant when I signed. He told me that this club was the best in the world. Nobody can know better than he what Madrid is all about.",
+          "note": "环球足球奖同台对话"
+        },
+        {
+          "text": "克里斯蒂亚诺是我儿时偶像。我一直梦想为皇马踢球、进球、赢奖杯。那是我想要的一切，我非常开心。",
+          "original": "Cristiano was my idol as a child. I always dreamed of playing for Real Madrid, scoring goals and winning trophies. That was everything I wanted, and I am very happy.",
+          "note": "同一场合"
+        }
+      ],
+      "content": "12月28日同台时大屏幕放出14岁姆巴佩与C罗合影及他卧室海报。姆巴佩透露加盟皇马时曾得到C罗亲自建议，C罗则为他颁最佳男球员奖；Yardbarker版本称此事此前不为人知。本条为12月28日晚至29日晨传播窗口内的新原话，未与基线已收句重复。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "TNT Sports",
+          "url": "https://www.tntsports.co.uk/football/cristiano-ronaldo-1000-goals-ballon-dor-world-cup-retirement_sto23368132/story.shtml",
+          "type": "网站"
+        },
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/joint_interview_mbappe_tells_cristiano_you_are_my_legend_as_ronaldo_replies_my_son_loves_you_more_than_me/s1_17790_44769438",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-22",
+      "section": "梅罗",
+      "type": "名人评价",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "Reuters于2026-12-28报道，未见明显传播数字",
+      "title": "姆巴佩称足球是传承，C罗一代把热情与职业态度传给下一代",
+      "speaker": "姆巴佩",
+      "about": [
+        "姆巴佩",
+        "C罗"
+      ],
+      "quotes": [
+        {
+          "text": "我太开心了。我只是个见到偶像之一的孩子。我已经有那个梦想……能为皇马踢球。",
+          "original": "I was so happy. I was just a kid meeting one of his idols. I already had this dream... to be able to play for Real Madrid.",
+          "note": "回忆14岁第一次见到C罗，Reuters转录有省略"
+        },
+        {
+          "text": "足球是传承。他那一代把某些东西传给了我这一代，而现在全部使命是把这项运动的热情、职业态度传给下一代。",
+          "original": "Football is a transmission. His generation transmitted something to mine, and now (the) whole mission... is to transmit something, the passion of the sport, the work ethic, to the next generation.",
+          "note": "同一同台对话"
+        },
+        {
+          "text": "整整一代人都被他的每一项成就激励。",
+          "original": "A whole generation has been inspired by every achievement that he's had.",
+          "note": "同一场合"
+        }
+      ],
+      "content": "Reuters12月28日报道环球足球奖同台环节，姆巴佩回忆少年时见到C罗，并把两代人关系概括为传承。报道同时提到姆巴佩今年世界杯总进球达22球超越梅西纪录，此背景与本条引语无关仅作场合说明。本条为12月28日晚至29日晨传播窗口内的新原话，未与基线已收句重复。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/sports/soccer/eight-shy-1000-goals-ronaldo-is-feeling-pressure-2026-12-28/",
+          "type": "媒体"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-23",
+      "section": "梅罗",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "SportBible、Yardbarker于2026-12-28报道，未见明显传播数字",
+      "title": "C罗称儿子马特奥最喜欢的球员是姆巴佩，已经不是他了",
+      "speaker": "C罗",
+      "about": [
+        "C罗",
+        "姆巴佩"
+      ],
+      "quotes": [
+        {
+          "text": "我儿子马特奥很爱姆巴佩……他最喜欢的球员是他，已经不是我了！",
+          "original": "My son Mateo loves Mbappe…his favourite player is him, not me anymore!",
+          "note": "环球足球奖同台对话，引全场发笑"
+        },
+        {
+          "text": "如果基利安赢金球，马特奥会非常开心。",
+          "original": "If Kylian wins the Ballon d'Or, Mateo will be very happy.",
+          "note": "谈姆巴佩金球前景时补充"
+        }
+      ],
+      "content": "12月28日C罗与姆巴佩同台15分钟，C罗自曝儿子马特奥的偶像已换成姆巴佩。SportBible称这是当晚笑点之一；马特奥为C罗次子，此前迷你罗进一线队话题与本条为不同孩子，勿混淆。本条为12月28日晚至29日晨传播窗口内的新原话，未与基线已收句重复。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "SportBible",
+          "url": "https://www.sportbible.com/football/football-news/cristiano-ronaldo-kylian-mbappe-jealous-trait-decade-longevity-901773-20261228",
+          "type": "网站"
+        },
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/joint_interview_mbappe_tells_cristiano_you_are_my_legend_as_ronaldo_replies_my_son_loves_you_more_than_me/s1_17790_44769438",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-24",
+      "section": "梅罗",
+      "type": "对比反差",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "UOL Esporte、SportBible、LiveScore于2026-12-28报道，英文站2家未达A级门槛",
+      "title": "C罗称想偷姆巴佩的速度像瞪羚，有了能再踢10年进2000球",
+      "speaker": "C罗",
+      "about": [
+        "C罗",
+        "姆巴佩"
+      ],
+      "quotes": [
+        {
+          "text": "如果现在问我会从他身上偷什么，肯定是速度。他非常快，像瞪羚。如果我现在有这速度，我能轻松再踢10年。肯定能进2000球。",
+          "original": "Se me perguntassem agora o que eu roubaria dele, com certeza seria a velocidade. Ele é muito rápido, é como uma gazela. Se eu tivesse essa velocidade agora, eu jogaria mais dez anos facilmente. Marcaria 2 mil gols, com certeza.",
+          "note": "UOL所载葡语原话"
+        },
+        {
+          "text": "人们不记得了。我曾经非常快、很有技巧，但人们只想到进球。我踢了很多年，新一代看不到……",
+          "original": "As pessoas não se lembram disso. Eu era muito rápido e habilidoso, mas as pessoas só pensam nos gols. Joguei por muitos anos, e as novas gerações não veem...",
+          "note": "同一对话，UOL转录未完句"
+        }
+      ],
+      "content": "12月28日互选想拿走对方什么能力时，姆巴佩选C罗饥饿感，C罗选姆巴佩速度并开2000球玩笑。他还感慨新一代只记得他的进球，不记得他年轻时的速度与盘带。本条为12月28日晚至29日晨传播窗口内的新原话，未与基线已收句重复。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "UOL Esporte",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/28/cristiano-brinca-faria-dois-mil-gols-caracteristica-mbappe.ghtm",
+          "type": "媒体"
+        },
+        {
+          "name": "SportBible",
+          "url": "https://www.sportbible.com/football/football-news/cristiano-ronaldo-kylian-mbappe-jealous-trait-decade-longevity-901773-20261228",
+          "type": "网站"
+        },
+        {
+          "name": "LiveScore",
+          "url": "https://WWW.LIVESCORE.COM/en/news/football/more/cristiano-ronaldo-im-ready-to-retire-1000-goals-matter-most-mbapp-with-his-pace-id-have-scored-2000-goal/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-25",
+      "section": "梅罗",
+      "type": "名人评价",
+      "storyline": "C罗合同年去留",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "LiveScore、Arqam于2026-12-28报道，未见明显传播数字",
+      "title": "菲利克斯夺中东最佳称每天看C罗学习，他跟我谈过退役但我不会透露",
+      "speaker": "若昂·菲利克斯",
+      "about": [
+        "若昂·菲利克斯",
+        "C罗"
+      ],
+      "quotes": [
+        {
+          "text": "和克里斯蒂亚诺一起踢球总是很棒。我已在国家队和他踢过，现在俱乐部也是队友。这更好，因为我每天见到他，看他做什么并向他学习。我为能和他在一起自豪。",
+          "original": "Playing alongside Cristiano is always wonderful. I had already played with him for the national team, and now we are team-mates at club level. That is even better, because I see him every day, I watch what he does and I learn from him. I am proud to be with him.",
+          "note": "夺环球足球奖中东最佳后"
+        },
+        {
+          "text": "克里斯蒂亚诺跟我谈过一些他退役的事，但我不会透露。我们希望他继续踢，但这由他决定，我祝他一切都好。",
+          "original": "Cristiano told me a few things about his retirement from football, but I won't reveal them. We hope he keeps playing, but it is up to him, and I wish him all the best.",
+          "note": "被问C罗退役计划"
+        }
+      ],
+      "content": "新进展：菲利克斯12月28日击败队友C罗等候选人夺环球足球奖中东最佳，C罗此前2023至2025年连夺该奖。菲利克斯称C罗已私下谈过退役但拒绝透露细节，与C罗同晚不给日期表态互相印证。本条为12月28日晚至29日晨传播窗口内的新原话，未与基线已收句重复。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "LiveScore",
+          "url": "https://WWW.LIVESCORE.COM/en/news/football/more/i-learn-from-him-joao-felix-raises-questions-over-ronaldos-future-goal/",
+          "type": "网站"
+        },
+        {
+          "name": "Arqam",
+          "url": "https://en.arqam.news/602525/",
+          "type": "媒体"
+        },
+        {
+          "name": "Sporting News",
+          "url": "https://www.sportingnews.com/au/football/news/joao-felix-teammate-cristiano-ronaldo-share-cr7-retirement-plan/b4cc701a822315fec42c4e40",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-26",
+      "section": "梅罗",
+      "type": "对比反差",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "Sporting News于2026-12-28报道，未见明显传播数字",
+      "title": "菲利克斯红毯快问称见过最佳传球手是梅西，最聪明队友是佩德里",
+      "speaker": "若昂·菲利克斯",
+      "about": [
+        "若昂·菲利克斯",
+        "梅西",
+        "C罗"
+      ],
+      "quotes": [
+        {
+          "text": "梅西。",
+          "original": "Messi.",
+          "note": "被问见过最佳传球手时只答一词"
+        },
+        {
+          "text": "我的英雄一直是我父亲。佩德里是我合作过最聪明的球员，布鲁诺·费尔南德斯很难对付。最吵的球场是安菲尔德，我见过最佳传球手是梅西。",
+          "original": "My hero has always been my father. Pedri has been the smartest player I have played with, and it is very difficult to play against Bruno Fernandes. The ground where the most noise is heard for me is Anfield, and the best passer I have ever seen is Messi.",
+          "note": "红毯快问快答汇总转述"
+        }
+      ],
+      "content": "菲利克斯12月28日环球足球奖红毯快问中把最佳传球手选为梅西，尽管他现与C罗同为利雅得胜利及葡萄牙队友。Sporting News以此与他拒谈C罗退役计划并列报道；本条只收快问原话。本条为12月28日晚至29日晨传播窗口内的新原话，未与基线已收句重复。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Sporting News",
+          "url": "https://www.sportingnews.com/au/football/news/joao-felix-teammate-cristiano-ronaldo-share-cr7-retirement-plan/b4cc701a822315fec42c4e40",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-27",
+      "section": "梅罗",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "Yardbarker、Oxford Reporters于2026-12-28报道，未见明显传播数字",
+      "title": "C罗被问演詹姆斯·邦德称未来会在电影里看到我",
+      "speaker": "C罗",
+      "about": [
+        "C罗"
+      ],
+      "quotes": [
+        {
+          "text": "未来你们会在电影里看到我。",
+          "original": "You'll see me in films in the future.",
+          "note": "被问是否可能演詹姆斯·邦德"
+        },
+        {
+          "text": "你会在镜头里、电影的某些部分看到我。你会在那里看到我。",
+          "original": "You will see me in the cameras in the actual, some parts of movies. You will see me there.",
+          "note": "Oxford Reporters所载同一回答，英文略拙"
+        }
+      ],
+      "content": "12月28日环球足球奖期间C罗谈退役后安排，被问演詹姆斯·邦德时暗示未来会出现在电影里。两家转述措辞不一且无原始视频逐字稿，本条标仅二手转述，不写成已签约拍片。本条为12月28日晚至29日晨传播窗口内的新原话，未与基线已收句重复。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/joint_interview_mbappe_tells_cristiano_you_are_my_legend_as_ronaldo_replies_my_son_loves_you_more_than_me/s1_17790_44769438",
+          "type": "网站"
+        },
+        {
+          "name": "Oxford Reporters",
+          "url": "https://oxfordreporters.com/cristiano-ronaldo-hints-at-movie-career-speaks-on-patience-at-globe-soccer-awards-in-dubai/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-28",
+      "section": "梅罗",
+      "type": "争议冲突",
+      "storyline": "",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "Soy Futbol、Lente Desportiva于2026-12-28报道，未见明显传播数字",
+      "title": "利雅得德比前两队均排除列队致敬，胜利称不要求也不接受",
+      "speaker": "",
+      "about": [
+        "C罗",
+        "利雅得胜利",
+        "利雅得新月"
+      ],
+      "quotes": [],
+      "content": "新进展：利雅得胜利12月23日夺沙特超级杯后，球迷呼吁新月在1月1日德比列队致敬。12月28日报道称新月无此计划，沙特记者穆赖塞尔称胜利领导层既不要求也不接受任何对手列队；两队联赛分差3分，新月43分居首。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Soy Futbol",
+          "url": "https://www.soyfutbol.com/en/news/al-hilal-clarify-guard-of-honor-stance-ahead-of-riyadh-derby-after-ronaldos-trophy-win-20261228-0004.html",
+          "type": "网站"
+        },
+        {
+          "name": "Lente Desportiva",
+          "url": "https://lentedesportiva.com/ronaldos-super-cup-winners-dont-want-a-guard-of-honor-from-al-hilal/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-29",
+      "section": "梅罗",
+      "type": "剧情线",
+      "storyline": "C罗合同年去留",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "World Soccer Talk、Fanzword于2026-12-28报道，未见明显传播数字",
+      "title": "报道称O Jogo指C罗续约谈判进入深入阶段，延至2028年未官宣",
+      "speaker": "",
+      "about": [
+        "C罗",
+        "利雅得胜利"
+      ],
+      "quotes": [],
+      "content": "新进展：此前九成续约意向与双方愿再续一年已分别收录，本条只记12月28日新增口径：World Soccer Talk引葡萄牙O Jogo称双方愿延长合作，另一报道称谈判深入、延至2028年6月。俱乐部与C罗均未官宣，现合同至2027年6月30日。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "World Soccer Talk",
+          "url": "https://worldsoccertalk.com/news/cristiano-ronaldo-set-to-extend-al-nassr-stay-until-2028-as-ambitious-new-career-goal-emerges/",
+          "type": "网站"
+        },
+        {
+          "name": "Fanzword",
+          "url": "https://www.fanzword.com/ronaldo-set-to-play-on-as-al-nassr-consider-one-year-extension/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-30",
+      "section": "梅罗",
+      "type": "球迷舆论",
+      "storyline": "",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "未见明显传播",
+      "title": "环球足球奖球迷最爱球员由亚马尔获得，梅西同在14人名单未获奖",
+      "speaker": "",
+      "about": [
+        "梅西",
+        "亚马尔"
+      ],
+      "quotes": [],
+      "content": "新进展：12月28日环球足球奖完全由球迷投票的最爱球员奖归亚马尔，该奖与最佳男球员共用14人名单，梅西在列未获奖。此前已收梅西入围最佳前锋与球迷最爱，本条补球迷票结果，与评委参与的正奖结果分开记录。亚马尔当晚同时获赛季最佳球员。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-29 02:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "LiveScore",
+          "url": "https://www.livescore.com/en/news/football/ligue-1/globe-soccer-awards-mbapp-beats-kane-this-time-as-yamal-and-psg-win-while-chivu-and-fabregas-miss-out-goal/",
+          "type": "网站"
+        },
+        {
+          "name": "DAZN",
+          "url": "https://www.dazn.com/en-US/news/soccer/2026-globe-soccer-awards-kylian-mbappe-full-list-of-winners/l8y52fddkqpb1n92cquj46evv",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-31",
+      "section": "梅罗",
+      "type": "球迷舆论",
+      "storyline": "",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "LiveScore、Yardbarker 12月28日报道梅西无配文泳池躺椅照",
+      "title": "C罗获环球奖最伟大奖数小时后，梅西发无配文躺椅喝马黛茶照片",
+      "speaker": "梅西",
+      "about": [
+        "梅西",
+        "C罗"
+      ],
+      "quotes": [],
+      "content": "新进展：12月28日C罗在迪拜获环球足球奖最伟大特别奖后数小时，梅西在Instagram限时动态发了一张躺在泳池边躺椅、手拿饮品的照片，没有配文。阿根廷媒体称照片摄于福内斯家中、他在喝马黛茶；梅西未评论C罗获奖，粉丝据此争论。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-29 05:07",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "LiveScore",
+          "url": "https://www.livescore.com/en/news/football/more/picture-messi-responds-in-his-own-way-after-ronaldo-wins-greatest-award-goal/",
+          "type": "网站"
+        },
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/picture_messi_responds_in_his_own_way_after_ronaldo_wins_greatest_award/s1_17790_44770450",
+          "type": "网站"
+        },
+        {
+          "name": "El Once",
+          "url": "https://www.elonce.tv/deportes/mate-y-reposera-la-foto-que-compartio-messi-durante-sus-vacaciones-20261228-0030.html",
+          "type": "媒体"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-32",
+      "section": "梅罗",
+      "type": "对比反差",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "TyC Sports、TNT Sports阿根廷、MLS官网12月28日同题展望",
+      "title": "梅西76个直接任意球距马塞利尼奥78球世界纪录差2球，2027年有望追平",
+      "speaker": "",
+      "about": [
+        "梅西",
+        "马塞利尼奥·卡里奥卡"
+      ],
+      "quotes": [],
+      "content": "TyC Sports 12月28日盘点梅西2027年可及纪录：他已有76个直接任意球，2026年内已超过小儒尼尼奥、罗伯托·迪纳米特和雅伊尔·罗萨·平托，只剩马塞利尼奥·卡里奥卡的78球在前，再进2球追平、3球独占历史第一。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 19:43",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "TyC Sports",
+          "url": "https://www.tycsports.com/estados-unidos/mls/los-records-que-lionel-messi-puede-alcanzar-en-2027-id776473.html",
+          "type": "媒体"
+        },
+        {
+          "name": "MLS官网",
+          "url": "https://es.mlssoccer.com/sprintseason2027/noticias/por-que-2027-sera-un-ano-distinto-para-seguir-a-messi-en-inter-miami",
+          "type": "媒体"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-33",
+      "section": "梅罗",
+      "type": "名人评价",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "未见明显传播",
+      "title": "布安加护梅西：他在MLS踢消防员，世界杯上显然也是；两件梅西球衣都没洗",
+      "speaker": "德尼·布安加",
+      "about": [
+        "梅西",
+        "德尼·布安加"
+      ],
+      "quotes": [
+        {
+          "text": "这事很自然。我连他的球衣都没洗，我不在乎，因为我不会卖它，我要留着。后来我又向他要了一件，那件我也没洗。",
+          "original": "It happened naturally. I didn't even wash his shirt, and I don't care because I'm not going to sell it. I'm going to keep it. Then I asked him for another one, and I didn't wash that one either.",
+          "note": "谈与梅西交换球衣"
+        },
+        {
+          "text": "梅西强得离谱。他做的一切都不可思议。",
+          "original": "Messi is ridiculously good. Everything he does is incredible.",
+          "note": "评价梅西"
+        },
+        {
+          "text": "他在MLS是和消防员踢，显然在世界杯上也是。",
+          "original": "He plays against firefighters in MLS, and at the World Cup too, apparently.",
+          "note": "反讽质疑梅西在MLS所受对抗水平的人"
+        }
+      ],
+      "content": "洛杉矶FC前锋布安加12月25日被Pasión Fútbol报道为梅西辩护：他保留两件与梅西交换的球衣且都不洗、明确不卖，并用消防员的反讽回击贬低MLS水平、连带质疑梅西数据的说法。原采访场合报道未注明。",
+      "said_at": "2026-12-25",
+      "surfaced_at": "2026-12-25 22:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Pasión Fútbol",
+          "url": "https://www.pasionfutbol.com/en/news/denis-bouanga-defends-lionel-messi-against-mls-critics-and-reveals-he-still-has-two-unwashed-shirts-20261225-0004.html",
+          "type": "媒体"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-34",
+      "section": "梅罗",
+      "type": "名人评价",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "ThisDay、DailySports 12月23日报道AB Talks访谈",
+      "title": "维尼修斯选贝利为史上最佳，越过梅西与C罗",
+      "speaker": "维尼修斯",
+      "about": [
+        "维尼修斯",
+        "贝利",
+        "梅西"
+      ],
+      "quotes": [
+        {
+          "text": "史上最伟大的足球运动员是国王贝利，他也是黑人。",
+          "original": "The greatest footballer of all time is the king, Pele, who is also black.",
+          "note": "AB Talks谈黑人运动员成就"
+        },
+        {
+          "text": "我敬佩勒布朗·詹姆斯、刘易斯·汉密尔顿这样的人。他们为黑人能站上巅峰而奋斗，而且还在奋斗。",
+          "original": "I look up to people like LeBron James or Lewis Hamilton. They have fought, and continue to fight, so that Black people can reach the top.",
+          "note": "AB Talks访谈"
+        }
+      ],
+      "content": "维尼修斯在AB Talks访谈中谈黑人运动员的影响时，把史上最佳足球运动员给了贝利，而非梅西或C罗，报道12月23日刊出。此前已收他快问快答称最难对付对手是梅西、梅罗二选一答两个都选，本条为同一访谈期未摘的不同原话。",
+      "said_at": "2026-12-22",
+      "surfaced_at": "2026-12-23 14:20",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "ThisDay",
+          "url": "https://thisday.com.ng/vinicius-jr-snubs-messi-cristiano-ronaldo-names-greatest-footballer-of-all-time/",
+          "type": "媒体"
+        },
+        {
+          "name": "DailySports",
+          "url": "https://dailysports.net/news/vinicius-junior-names-his-sporting-idols-and-speaks-out-about-the-fight-for-equality/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-35",
+      "section": "梅罗",
+      "type": "名人评价",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "未见明显传播",
+      "title": "曼赞比称小时候偶像是C罗，长大后变成梅西",
+      "speaker": "约翰·曼赞比",
+      "about": [
+        "梅西",
+        "C罗"
+      ],
+      "quotes": [
+        {
+          "text": "我小时候的偶像是克里斯蒂亚诺·罗纳尔多。长大后是莱昂内尔·梅西。我变了很多，对我来说，就是梅西。",
+          "original": "When I was a kid my idol was Cristiano Ronaldo. After i grew up it was Lionel Messi. I changed a lot, for me, it's Messi.",
+          "note": "Sky Sports球迷问答"
+        }
+      ],
+      "content": "阿斯顿维拉中场、瑞士国脚曼赞比在Sky Sports球迷问答中说偶像由C罗转为梅西，并选梅西为最想并肩的队友；他世界杯四分之一决赛因膝伤缺席对阿根廷一役，赛后据报收藏了梅西的10号球衣。报道12月15日刊出、近日仍被抓取传播。",
+      "said_at": "2026-12-15",
+      "surfaced_at": "2026-12-15 18:37",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Sportskeeda",
+          "url": "https://www.sportskeeda.com/football/news-i-changed-lot-me-lionel-messi-premier-league-star-says-stopped-idolising-cristiano-ronaldo-grew",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-36",
+      "section": "梅罗",
+      "type": "争议冲突",
+      "storyline": "",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "未见明显传播",
+      "title": "Olimpia金奖争议：主办方称梅西曾是第二座金奖候选，帕雷德斯不在投票中",
+      "speaker": "罗伯托·杰尔巴西",
+      "about": [
+        "梅西",
+        "莱安德罗·帕雷德斯"
+      ],
+      "quotes": [
+        {
+          "text": "基本上今年Olimpia金奖有四个候选人。可以再加一两个，但强有力的候选是四个：莱安德罗·帕雷德斯，也可以把梅西加进来。",
+          "original": "Básicamente había cuatro candidatos para el Olimpia de Oro este año. Podían sumarse un par más, pero candidatos fuertes había cuatro, que eran Leandro Paredes, podía sumarse a Messi también.",
+          "note": "Olé 12月25日引述其解释"
+        }
+      ],
+      "content": "新进展：阿根廷Olimpia金奖争议中，体育记者协会主席杰尔巴西12月25日向Olé解释，帕雷德斯事先已定为金奖得主、未参与后续投票，梅西曾被列为可能增发的第二座金奖候选，最终第二座给了棋手福斯蒂诺·奥罗。",
+      "said_at": "2026-12-25",
+      "surfaced_at": "2026-12-26 02:22",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Olé",
+          "url": "https://www.ole.com.ar/poli/olimpiadeoro-leandroparedes-robertogerbasi-circulodeperiodistasdeportivos-faustinooro-torneos-lionelmessi-boca-sofiacairo-agostinahein_0_qIXiCJGjDS.amp.html",
+          "type": "媒体"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-37",
+      "section": "梅罗",
+      "type": "对比反差",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "Planet Football 12月22日刊出赛季数据对比",
+      "title": "2026-27赛季至今梅西22场17球8助攻，C罗20场15球2助攻",
+      "speaker": "",
+      "about": [
+        "梅西",
+        "C罗"
+      ],
+      "quotes": [],
+      "content": "Planet Football 12月22日按2026-27赛季口径对比梅罗：梅西22场17球8助攻、每107分钟一球，C罗20场15球2助攻。此口径与此前已收的2026自然年51场对比、加盟沙特与迈阿密后场均对比均不同，属赛季切片数据。",
+      "said_at": "2026-12-22",
+      "surfaced_at": "2026-12-22 19:30",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Planet Football",
+          "url": "https://www.planetfootball.com/stats-tables/messi-ronaldo-stats-compared-2026-27-season",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-38",
+      "section": "梅罗",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "Dexerto、LiveScore 12月28日报道洪水求助信后续",
+      "title": "梅西团队问洪水女孩母亲谁负责捐赠，女孩要床垫水和尿布不要球衣",
+      "speaker": "",
+      "about": [
+        "梅西",
+        "安东内拉·加西亚"
+      ],
+      "quotes": [
+        {
+          "text": "除了敬佩你作为球员，我还敬佩你的谦逊、你的人性、你巨大的心，以及你无私帮助别人的特别方式。",
+          "original": "Aside from admiring you as a player, I admire your humility, your humanity, your huge heart and that special way you have of helping others selflessly.",
+          "note": "公开信结尾，未摘句"
+        }
+      ],
+      "content": "新进展：12月28日英文站跟进洪水求助信，补充女孩母亲对Radio Sudamericana说梅西家人圈还问了谁在负责捐赠分发；女孩索要的是床垫、不易腐食物、瓶装水和婴幼儿及成人尿布。父亲称梅西来电要地址此前已收，本条只记新细节与未摘信句。与12月28日版已收的父亲信原话不同，本条只收母亲转述的团队询问与女孩所需物品。",
+      "said_at": "2026-12-27",
+      "surfaced_at": "2026-12-29 03:13",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/entertainment/messi-offers-to-help-flooded-town-after-11-year-old-girls-letter-to-him-goes-viral-3439773/",
+          "type": "网站"
+        },
+        {
+          "name": "LiveScore",
+          "url": "https://www.LiveScore.com/en/news/football/copa-america/lionel-messi-delivers-touching-response-to-fan-plea-amid-natural-disaster-in-argentina-si/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-39",
+      "section": "梅罗",
+      "type": "球星表态",
+      "storyline": "梅西去向和退役",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "OneFootball、LiveScore 12月15日报道，12月24至25日迪福条再引",
+      "title": "梅西夺MLS MVP三连庄称更想赢MLS杯，团队奖比个人奖重要得多",
+      "speaker": "梅西",
+      "about": [
+        "梅西"
+      ],
+      "quotes": [
+        {
+          "text": "我本来想像去年一样赢下MLS杯。我一直说团队奖比个人奖重要得多，但我不想错过感谢所有投票给我、决定我该赢MVP的人的机会。",
+          "original": "I would have liked to win MLS Cup like last year. I always say team awards are more important than individual awards, but I didn't want to miss the chance to thank everyone who voted for me and decided I should win the MVP.",
+          "note": "MLS发布的录制感言"
+        },
+        {
+          "text": "我们知道今年我们是一支不稳定的球队，但希望明年能更好、达成目标。",
+          "original": "We know we were an inconsistent team this year, but we hope next year can be better and we can achieve our goals.",
+          "note": "同一段感言"
+        }
+      ],
+      "content": "梅西12月15日成MLS史上首位MVP三连庄得主，得票率79.11%，录制感言强调更想卫冕MLS杯、团队奖重于个人奖。迪福12月24至25日谈没人能阻止梅西拿MVP时该感言被再引传播，基线未收此原话。",
+      "said_at": "2026-12-15",
+      "surfaced_at": "2026-12-25 03:40",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "OneFootball",
+          "url": "https://onefootball.com/en/news/lionel-messi-creates-more-history-with-third-straight-major-league-soccer-mvp-award-43966860",
+          "type": "网站"
+        },
+        {
+          "name": "LiveScore",
+          "url": "https://www.livescore.com/en/news/football/mls/bittersweet-joy-and-a-defiant-message-what-did-messi-say-after-winning-the-mls-mvp-award-goal/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-40",
+      "section": "梅罗",
+      "type": "对比反差",
+      "storyline": "姆巴佩追赶梅罗纪录",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "MyKhel 12月24日年度盘点，Reuters 12月28日再提",
+      "title": "姆巴佩世界杯22球已超梅西21球，成世界杯历史射手王",
+      "speaker": "",
+      "about": [
+        "姆巴佩",
+        "梅西"
+      ],
+      "quotes": [],
+      "content": "新进展：MyKhel 12月24日年度盘点与Reuters 12月28日环球奖报道均提到，姆巴佩2026世界杯以10球夺金靴、三届累计22球，已超过梅西的21球成为世界杯历史射手王；梅西同届8球并第三次踢世界杯决赛。",
+      "said_at": "2026-12-24",
+      "surfaced_at": "2026-12-24 19:39",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "MyKhel",
+          "url": "https://www.mykhel.com/football/six-moments-that-shaped-world-football-in-2026-spain-world-cup-win-to-arsenal-premier-league-titl-462967.html",
+          "type": "网站"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/sports/soccer/eight-shy-1000-goals-ronaldo-is-feeling-pressure-2026-12-28/",
+          "type": "媒体"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-41",
+      "section": "梅罗",
+      "type": "争议冲突",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "微博梅西超话12月29日07:41辟谣帖评论3、转发0；同题🚨帖评论5，未见明显传播",
+      "title": "西班牙五人制俱乐部官宣梅西成新老板，梅西身边人士否认称是圣婴日玩笑",
+      "speaker": "",
+      "about": [
+        "梅西"
+      ],
+      "quotes": [],
+      "content": "12月28日西班牙新埃尔达五人制俱乐部发文称梅西正式加入成为新任老板，梅西超话今早先有博主以重磅消息搬运，随后辟谣帖指出阿根廷媒体TN联系梅西身边人士后对方明确否认这项商业协议，并提醒12月28日是西班牙圣婴日、相当于愚人节。此条为辟谣口径素材，勿当真新闻取用，梅西本人未就此发声。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-29 07:03",
+      "cn_coverage": "仅粉丝搬运",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "微博博主家里有八个金球",
+          "url": "https://weibo.com/5250260756/Ry8II98lb",
+          "type": "微博"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-42",
+      "section": "国际足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "未见明显传播",
+      "title": "马雷斯卡称曼城球员不能每三天踢一场，哈兰德也需要轮休",
+      "speaker": "恩佐·马雷斯卡",
+      "about": [
+        "哈兰德",
+        "曼彻斯特城"
+      ],
+      "quotes": [
+        {
+          "text": "我们肯定得考虑让球员休息，因为他们不可能踢每一场比赛。一个人每三天踢一场比赛，这不正常。",
+          "original": "We need to think about resting players for sure because they cannot play every game. It's not normal for a human being to play every three days.",
+          "note": "12月28日对埃弗顿赛前发布会"
+        },
+        {
+          "text": "从来没有一个好时机去面对埃弗顿，总是很复杂。他们会很恼火，因为他们正处在一段糟糕的战绩中。",
+          "original": "There is never a good time to face Everton, it is always complicated. They will be upset because they are going through a bad run of results.",
+          "note": "谈12月29日客场对埃弗顿"
+        }
+      ],
+      "content": "新进展：曼城12月26日客场2比1胜纽卡斯尔后距榜首阿森纳4分，12月29日客场对埃弗顿是2026年最后一场，1月还有9场比赛。哈兰德本季英超17场全首发、12月联赛场场进球且缺席了周日训练影像，马雷斯卡在12月28日发布会上明确把轮休提上日程。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 21:30",
+      "cn_coverage": "未见中文报道",
+      "verify": "已核原始出处",
+      "image": "",
+      "sources": [
+        {
+          "name": "曼彻斯特城官网",
+          "url": "https://www.mancity.com/news/mens/enzo-maresca-everton-man-city-press-conference-28-december-63933984",
+          "type": "原始"
+        },
+        {
+          "name": "LiveScore",
+          "url": "https://www.LiveScore.com/en/news/football/premier-league/haaland-raises-questions-as-maresca-issues-warning-ahead-of-everton-clash-goal/",
+          "type": "网站"
+        },
+        {
+          "name": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/man-city/title-race/news/marescas-hints-at-gamble-before-january-storm_611987.html",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-43",
+      "section": "国际足球",
+      "type": "名人评价",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "未见明显传播",
+      "title": "迪尼在talkSPORT播客骂马雷斯卡称多纳鲁马需要休息是胡扯",
+      "speaker": "特洛伊·迪尼",
+      "about": [
+        "多纳鲁马",
+        "恩佐·马雷斯卡"
+      ],
+      "quotes": [
+        {
+          "text": "啊，马雷斯卡先生，你真是个工具。",
+          "original": "Ah, Mr Maresca, what a tool.",
+          "note": "talkSPORT英超全接触播客谈马雷斯卡称多纳鲁马可能需要休息"
+        },
+        {
+          "text": "他就是上周说别担心他、他是世界级、他会回到那个水平的人。然后他又犯了一个错误，猜怎么着？他可能累了，他需要休息。所以他一周训练就累了，那你显然……",
+          "original": "He is the same guy that last week said, don't worry about him, he's world class, he'll get to the level. Then he makes another mistake, guess what? He may be tired, he needs a rest. So he's got tired in a week of your training then clearly.",
+          "note": "同一期播客，原句在报道中未完整呈现"
+        }
+      ],
+      "content": "多纳鲁马节礼日对纽卡斯尔出球失误导致丢球，马雷斯卡赛后称可能让他休息、给鲁利英超首秀机会，与一周前力挺他世界级的说法形成反差。迪尼在talkSPORT播客公开开骂，12月28日晚至29日凌晨被多家英文站转载，门将位置之争成为曼城年末话题。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-29 04:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "talkSPORT",
+          "url": "https://talksport.com/football/4791692/enzo-maresca-gianluigi-donnarumma-man-city-troy-deeney/",
+          "type": "媒体"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-44",
+      "section": "国际足球",
+      "type": "争议冲突",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "未见明显传播",
+      "title": "土耳其记者称范戴克已同意赛季末加盟特拉布宗体育与萨拉赫重聚",
+      "speaker": "泽基·乌尊杜鲁坎",
+      "about": [
+        "范戴克",
+        "萨拉赫"
+      ],
+      "quotes": [],
+      "content": "土耳其记者乌尊杜鲁坎在A Spor节目称，范戴克方面与特拉布宗体育沟通良好，球员已同意加盟但要等赛季结束，1月不会走。萨拉赫今夏自由身加盟特拉布宗后23场14球8助攻，报道称他也在劝说老队友。消息未经两家俱乐部或球员本人证实，属单方爆料。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 16:48",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "LiveScore",
+          "url": "https://www.livescore.com/en/news/football/turkish-super-lig/salah-effect-van-dijk-agrees-to-trabzonspor-move-goal/",
+          "type": "网站"
+        },
+        {
+          "name": "Liverpool.com",
+          "url": "https://www.liverpool.com/liverpool-fc-news/transfer-news/virgil-vandijk-salah-trabzonspor-transfer-35110194",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-45",
+      "section": "国际足球",
+      "type": "名人评价",
+      "storyline": "曼联保级危机",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "未见明显传播",
+      "title": "鲁尼称贝林厄姆可以成为带领曼联重返巅峰的那个人",
+      "speaker": "韦恩·鲁尼",
+      "about": [
+        "贝林厄姆",
+        "曼彻斯特联"
+      ],
+      "quotes": [
+        {
+          "text": "我有信心、也相信曼联会回来。而且我认为他可以成为带领曼联回来的人。",
+          "original": "I have got confidence and belief Utd will get back. And I think he could be the one to spearhead Utd getting back.",
+          "note": "The United Stand节目，12月28日预告切片流出"
+        }
+      ],
+      "content": "曼联刚2比0胜森林逃离降级区，鲁尼在The United Stand节目中把贝林厄姆点名为曼联复兴的领军人选。现实层面贝林厄姆与皇马合同到2029年，多家报道称续约到2033年只差细节，鲁尼这番话更像球迷式愿景，12月28日晚被英文站广泛转载。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 20:14",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "TEAMtalk",
+          "url": "https://www.teamtalk.com/manchester-united/jude-bellingham-real-madrid-man-utd-wayne-rooney-verdict",
+          "type": "网站"
+        },
+        {
+          "name": "LiveScore",
+          "url": "https://www.livescore.com/en/news/football/premier-league/he-could-be-the-one-rooney-identifies-dream-signing-to-spearhead-man-utd-revival-caughtoffside/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-46",
+      "section": "国际足球",
+      "type": "球迷舆论",
+      "storyline": "维尼修斯与穆里尼奥替补风波",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "未见明显传播",
+      "title": "世界体育报愚人节式报道称维尼修斯自荐巴萨，ESPN同日澄清是玩笑",
+      "speaker": "",
+      "about": [
+        "维尼修斯",
+        "巴塞罗那"
+      ],
+      "quotes": [],
+      "content": "12月28日是西班牙愚人节，世界体育报刊出维尼修斯想离开皇马投奔巴萨的戏谑报道，理由包括受够主场嘘声、想住海边、伯纳乌演唱会噪音睡不着等。ESPN同日说明这是该报每年固定玩笑。玩笑能传开的背景是维尼修斯本季在穆里尼奥手下位置不稳、与迪奥曼德竞争。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 18:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "AllSportsZone",
+          "url": "https://allsportszone.com/blog/vinicius-junior-barcelona-joke-day-of-innocents",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-47",
+      "section": "国际足球",
+      "type": "剧情线",
+      "storyline": "维尼修斯与穆里尼奥替补风波",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "未见明显传播",
+      "title": "报道称穆里尼奥给姆巴佩定50球目标、要求贝林厄姆回到首季进球数",
+      "speaker": "",
+      "about": [
+        "穆里尼奥",
+        "姆巴佩",
+        "贝林厄姆"
+      ],
+      "quotes": [],
+      "content": "马德里环球报经多家转载称，穆里尼奥利用年末休整给核心球员定个人指标：姆巴佩本季已进25球，内部目标是5月前各项赛事50球；贝林厄姆9球7助攻，被要求回到皇马首季23球水平并承担更多中场领导责任；维尼修斯无数字指标，只要求欧冠淘汰赛时状态最佳。均为媒体转述，无穆里尼奥本人原话。",
+      "said_at": "2026-12-27",
+      "surfaced_at": "2026-12-27 20:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Lente Desportiva",
+          "url": "https://lentedesportiva.com/jose-mourinhos-demands-for-kylian-mbappe-jude-bellingham-and-vinicius-junior-revealed/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-48",
+      "section": "国际足球",
+      "type": "争议冲突",
+      "storyline": "维尼修斯与穆里尼奥替补风波",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "未见明显传播",
+      "title": "记者称穆里尼奥一月不放维尼修斯去阿森纳，下半季还要用他",
+      "speaker": "迪恩·琼斯",
+      "about": [
+        "维尼修斯",
+        "穆里尼奥"
+      ],
+      "quotes": [
+        {
+          "text": "问题是，尽管穆里尼奥没有把维尼修斯放进他最强十一人的常规名单，他希望下半赛季争夺奖杯时他还在队里。",
+          "original": "The problem is that even though Mourinho has not made Vinicius a regular in his strongest 11, he wants him around for the second half of the season when trophies are up for grabs.",
+          "note": "FlashScore记者迪恩·琼斯12月28日报道中转述"
+        },
+        {
+          "text": "目前的迹象是，阿森纳不会收到任何鼓励他们报价这位巴西球星的信号。",
+          "original": "The indications right now are that Arsenal will not receive any encouragement to make an offer for the Brazilian superstar.",
+          "note": "同一报道"
+        }
+      ],
+      "content": "阿森纳今夏曾想签维尼修斯，球员随后与皇马续约到2032年，但本季20场6球3助攻、首发不稳，冬窗传闻再起。TEAMtalk12月28日引记者琼斯称穆里尼奥已决定一月不放人，皇马内部仍相信他能在大场面改变比赛，阿森纳不会得到鼓励。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-29 01:43",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "TEAMtalk",
+          "url": "https://www.teamtalk.com/arsenal/vinicius-junior-arsenal-real-madrid-jose-mourinho-january-transfer-call",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-49",
+      "section": "国际足球",
+      "type": "争议冲突",
+      "storyline": "曼城裁决后续",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "未见明显传播",
+      "title": "AS称巴萨认为签哈兰德几乎不可能，拉波尔塔忆当年财力输给曼城",
+      "speaker": "胡安·拉波尔塔",
+      "about": [
+        "哈兰德",
+        "巴塞罗那"
+      ],
+      "quotes": [
+        {
+          "text": "我们都想让埃尔林加盟巴萨，但我们的财务状况极其困难。米诺·拉伊奥拉努力到最后一刻想找个对双方都合适的办法，但曼城的财力决定了这件事。",
+          "original": "We all wanted Erling to join Barcelona, but our financial situation was extremely difficult. Mino Raiola tried until the very end to find a solution that suited both sides, but Manchester City's financial power settled the matter.",
+          "note": "拉波尔塔12月13日都灵体育报专访，12月28日AS报道中再引"
+        },
+        {
+          "text": "我很清楚他怎么想，我可以说他当然崇拜皇家马德里，想在未来为那家俱乐部踢球。",
+          "original": "I know very well what he thinks, and I can say that he of course admires Real Madrid and wants to play for that club in the future.",
+          "note": "前多特蒙德主席瓦茨克2026年6月6日对AS，12月28日报道再引"
+        }
+      ],
+      "content": "AS主任迪亚斯12月28日撰文称巴萨不掩饰对哈兰德的兴趣，但因财务与竞技层面的复杂性，内部已认为操作几乎不可能。哈兰德与曼城合同到2034年，曼城财务案上诉裁决预计1月出炉，被视为可能改变其想法的变量；罗马诺12月14日称目前与巴萨皇马均无谈判。",
+      "said_at": "2026-12-13",
+      "surfaced_at": "2026-12-28 20:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "LiveScore",
+          "url": "https://www.livescore.com/en/news/football/club-world-cup/barcelona-see-haaland-deal-as-almost-impossible-as-old-desire-links-him-to-real-madrid-goal/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-50",
+      "section": "国际足球",
+      "type": "名人评价",
+      "storyline": "",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "未见明显传播",
+      "title": "克洛普回应瓜迪奥拉语音称自己没失眠，与他交手是最大挑战也是最大乐趣",
+      "speaker": "尤尔根·克洛普",
+      "about": [
+        "瓜迪奥拉",
+        "克洛普"
+      ],
+      "quotes": [
+        {
+          "text": "我没有因为曼城失眠。",
+          "original": "I didn't have any sleepless nights because of City.",
+          "note": "Bild播客Phrasenmäher听完瓜迪奥拉语音后回应"
+        },
+        {
+          "text": "那是最大的挑战，也是最大的乐趣，想办法破解他的球队。",
+          "original": "It was the biggest challenge—and the greatest fun—to figure out how to crack his team.",
+          "note": "同一期节目"
+        },
+        {
+          "text": "佩普对足球思考了这么多，他影响了这项运动，以他的理念彻底改变了它，激励了这么多其他教练。",
+          "original": "Pep has put so much thought into football; he has influenced the game, transformed it profoundly through his philosophy, and inspired so many other coaches.",
+          "note": "同一期节目"
+        },
+        {
+          "text": "对我来说，他是现代足球最有影响力的教练，以他自己的方式。自从我当教练以来，没人像他那样改变了足球。",
+          "original": "For me, he is the most influential coach of the modern era, in his own way. Since I became a coach, nobody has changed the game as much.",
+          "note": "同一期节目"
+        }
+      ],
+      "content": "同一期节目，前几天已收瓜迪奥拉给克洛普的语音留言。克洛普在Bild播客现场听完后笑着回应：自己从没因曼城失眠，与瓜迪奥拉的对决是执教生涯最大挑战也是最大乐趣，并称瓜迪奥拉是现代足球最有影响力的教练，两人约饭一直是计划中的事。",
+      "said_at": "2026-12-22",
+      "surfaced_at": "2026-12-28 19:55",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "All Football",
+          "url": "https://m.allfootballapp.com/news/EPL/Guardiolas-voice-note-to-Klopp-about-how-hes-still-so-angry--plans-to-meet-up-for-beer--wine/6335150",
+          "type": "网站"
+        },
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/i_thought_long_and_hard_because_im_so_angry_with_you_pep_guardiolas_remarkable_message_to_jrgen_klopp/s1_17790_44751816",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-51",
+      "section": "国际足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "未见明显传播",
+      "title": "加纳乔谈离开曼联称最后六个月自己做了些坏事，但没有遗憾",
+      "speaker": "亚历杭德罗·加纳乔",
+      "about": [
+        "加纳乔",
+        "曼彻斯特联"
+      ],
+      "quotes": [
+        {
+          "text": "我记得最后六个月我在曼联就是踢得不像以前了。我开始坐替补席，这不是坏事。我当时只有20岁，但在我脑子里，我必须每场都踢。在我脑子里，也许我也有责任，我开始做一些坏事。",
+          "original": "I remember in the last six months I was just not playing like before at Manchester United. I started to be on the bench, it's not a bad thing. I was only 20 years old, but in my mind it was like I had to play every game. In my mind, maybe it is also on me, I started to do some bad things.",
+          "note": "ESPN采访，Sky Sports12月28日转载"
+        },
+        {
+          "text": "有时你必须做决定，我真的很自豪能在这里，还在英超，在这样一家俱乐部。",
+          "original": "sometimes you have to make decisions and I am really proud to be here [at Chelsea] and still in the Premier League at a club like this.",
+          "note": "同一采访"
+        },
+        {
+          "text": "对曼联，我对俱乐部没有任何不好的话要说，对俱乐部里任何人或队友都没有。这只是人生中改变的时刻，生活继续。我没有遗憾。",
+          "original": "with United, I have nothing wrong to say about the club, no one in the club or the team-mates. It's just a moment in life that changes and life continues. I have no regrets.",
+          "note": "同一采访"
+        }
+      ],
+      "content": "加纳乔租借维拉半季只踢34分钟联赛、埃梅里已确认他想一月离开，Sky Sports12月28日转载他此前对ESPN谈离开曼联的采访。他承认最后六个月因替补心态做了坏事，但强调对曼联无怨言、无遗憾。采访确切日期报道未注明，按转载时间记录。",
+      "said_at": "2026-12",
+      "surfaced_at": "2026-12-28 18:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/live-blog/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts?postid=11499605",
+          "type": "媒体"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-52",
+      "section": "国际足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "未见明显传播",
+      "title": "阿利松称利物浦去任何地方都不害怕踢球，维拉客场虽难但目标是赢",
+      "speaker": "阿利松·贝克尔",
+      "about": [
+        "阿利松",
+        "利物浦"
+      ],
+      "quotes": [
+        {
+          "text": "我们正在形成很好的团队精神，主客场都为结果而战。我们去任何地方都不害怕踢球。",
+          "original": "We are getting a good team spirit, fighting for results both home and away. We don't go to any place afraid to play.",
+          "note": "12月28日利物浦官网对维拉赛前采访"
+        },
+        {
+          "text": "我们努力踢出比赛要求的东西，同时不丢掉我们的主要优势和安多尼想要的比赛风格。",
+          "original": "We try to play what the game demands without losing our main strengths and our style of playing that Andoni [Iraola] wants.",
+          "note": "同一采访"
+        },
+        {
+          "text": "维拉是另一个难缠的对手。我们会以赢球为目标做准备，因为这就是利物浦一直做的事。",
+          "original": "Villa is another tough one. We will be preparing with the aim to win, as that's what Liverpool always do.",
+          "note": "同一采访"
+        }
+      ],
+      "content": "利物浦12月30日客场对十三场不败的维拉收官2026年，阿利松12月28日在俱乐部官网表态。利物浦节礼日客场1比1平赫尔城，范戴克膝伤已缺席五场、出战维拉存疑，凯尔凯兹累积黄牌停赛，阿利松的表态被官网用作赛前主打。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 21:38",
+      "cn_coverage": "未见中文报道",
+      "verify": "已核原始出处",
+      "image": "",
+      "sources": [
+        {
+          "name": "利物浦官网",
+          "url": "https://www.liverpoolfc.com/news/alisson-becker-aston-villa-liverpool-preview",
+          "type": "原始"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-53",
+      "section": "国际足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "未见明显传播",
+      "title": "莫耶斯称埃弗顿必须找到另一种赢球方式，格拉利什对曼城不能上",
+      "speaker": "大卫·莫耶斯",
+      "about": [
+        "埃弗顿",
+        "曼彻斯特城"
+      ],
+      "quotes": [
+        {
+          "text": "我们会踢曼城并期待这场比赛。我们去年在这里对他们踢得真的很好，本该赢下他们，这就是我要传达给球员的信息。",
+          "original": "We will play Manchester City and look forward to it. We played really well against them here last year and probably should have beaten them and that will be the message I'll be giving to the players.",
+          "note": "节礼日0比2负桑德兰后谈12月29日对曼城"
+        },
+        {
+          "text": "我们必须找到另一种取得这些结果和表现的方式。希望我们正在接近。我们几周前对利物浦踢得真的很好，他们是联赛里更好的球队之一，所以我们会努力对曼城做到同样的事。",
+          "original": "We have to find another way of getting these results and performances. Hopefully we are getting closer. We had a really good performance against Liverpool, who are one of the better teams in the league, the other week so we'll try to do the same against Manchester City.",
+          "note": "同一场合"
+        },
+        {
+          "text": "显然杰克不能上，但这是常态。我们会想念杰克，我们能选的球员确实很少，但有时这对主教练来说也能起作用。",
+          "original": "Obviously Jack is not available but it's part and parcel. We miss Jack and we do have a small squad of players to choose from but in some ways that can work well for managers at times.",
+          "note": "谈租借球员格拉利什回避母队曼城"
+        }
+      ],
+      "content": "埃弗顿节礼日主场0比2负桑德兰后七场联赛不胜、近七场只拿2分，球迷已对莫耶斯唱下课歌。12月29日主场对曼城，格拉利什因租借回避不能出场，埃弗顿只有18名成年外场球员为英超最少。莫耶斯用上季主场对曼城的出色表现给球队打气。",
+      "said_at": "2026-12-26",
+      "surfaced_at": "2026-12-28 20:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "theScore",
+          "url": "https://www.thescore.com/news/3694562",
+          "type": "网站"
+        },
+        {
+          "name": "Grand Old Team",
+          "url": "https://www.grandoldteam.com/2026/12/28/moyes-everton-man-city-team-news-grealish-armstrong/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-54",
+      "section": "国际足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "未见明显传播",
+      "title": "阿什拉夫获环球足球奖最佳后卫，称巴黎要尝试赢下第三座欧冠",
+      "speaker": "阿什拉夫·哈基米",
+      "about": [
+        "哈基米",
+        "巴黎圣日耳曼"
+      ],
+      "quotes": [
+        {
+          "text": "能来到这里是很大的荣誉。我对这个奖非常开心。我想感谢我的队友、俱乐部和我的国家队。",
+          "original": "It is a great honour to be here. I am very happy with this award. I want to thank my teammates, the club and my national team.",
+          "note": "12月28日迪拜环球足球奖领最佳后卫奖"
+        },
+        {
+          "text": "赢下我们的第一座欧冠比赢第二座更难。我们会尝试赢第三座。我们工作得很好，知道自己的优势。我们走着瞧。",
+          "original": "Winning our first Champions League title was more difficult than winning the second. We will try to win the third. We are working well and know our strengths. We will see.",
+          "note": "同一场合谈巴黎欧冠三连冠"
+        }
+      ],
+      "content": "巴黎在12月28日环球足球奖包揽最佳男足俱乐部、最佳教练路易斯·恩里克、最佳主席、最佳中场维蒂尼亚与最佳后卫哈基米五奖。哈基米击败库巴西、库库雷利亚、加布里埃尔、努诺·门德斯与帕乔，领奖时把目标指向欧冠三连冠。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 23:30",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "巴黎圣日耳曼官网",
+          "url": "https://www.psg.fr/en/content/paris-saint-germain-honoured-at-globe-soccer-awards-2026",
+          "type": "媒体"
+        },
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/globe_soccer_awards_2026_mbappe_steals_the_show_as_hakimi_yamal_and_al_nassr_star_also_shine/s1_17790_44769976",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-55",
+      "section": "国际足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "未见明显传播",
+      "title": "维蒂尼亚蝉联环球足球奖最佳中场，致谢巴黎与葡萄牙队友",
+      "speaker": "维蒂尼亚",
+      "about": [
+        "维蒂尼亚",
+        "巴黎圣日耳曼"
+      ],
+      "quotes": [
+        {
+          "text": "感谢我在巴黎和葡萄牙的队友，感谢我的家人和朋友。希望你们过得愉快。谢谢。",
+          "original": "Thank you to my teammates at PSG and in Portugal, to my family and my friends. I hope you have a good time. Thank you.",
+          "note": "12月28日迪拜领最佳中场奖"
+        }
+      ],
+      "content": "维蒂尼亚12月28日在迪拜蝉联环球足球奖最佳中场，他是巴黎今年5月欧冠决赛全场最佳，巴黎完成欧冠两连冠。他与哈基米代表巴黎到场领奖，路易斯·恩里克与主席纳赛尔未到场，纳赛尔以视频致谢。巴黎当晚共拿五奖。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 23:30",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "巴黎圣日耳曼官网",
+          "url": "https://www.psg.fr/en/content/paris-saint-germain-honoured-at-globe-soccer-awards-2026",
+          "type": "媒体"
+        },
+        {
+          "name": "The Athletic NG",
+          "url": "https://theathleticng.com/psg-dominate-globe-soccer-awards-as-luis-enrique-vitinha-and-hakimi-win-major-honours/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-56",
+      "section": "国际足球",
+      "type": "往事旧闻",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "未见明显传播",
+      "title": "德罗巴获环球足球奖生涯奖动情忆科特迪瓦内战与世界杯停火",
+      "speaker": "迪迪埃·德罗巴",
+      "about": [
+        "德罗巴",
+        "科特迪瓦"
+      ],
+      "quotes": [
+        {
+          "text": "足球对我来说一直是一个梦想。",
+          "original": "Football was always a dream for me.",
+          "note": "12月28日迪拜领环球足球奖生涯奖"
+        }
+      ],
+      "content": "德罗巴12月28日在迪拜获环球足球奖生涯奖，领奖时情绪激动，回忆科特迪瓦内战期间国家队的岁月，以及球队打进世界杯如何帮助促成停火，那是他国际生涯最具标志性的时刻之一。报道只摘录了一句原话，其余为转述，未把转述当引语收录。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 23:30",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/globe_soccer_awards_2026_mbappe_steals_the_show_with_special_recognition_for_hakimi_yamal_and_an_al_nassr_star/s1_17790_44769833",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-57",
+      "section": "国际足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "未见明显传播",
+      "title": "库巴西获环球足球奖最佳新星，感谢家人俱乐部与西班牙队共度美好夏天",
+      "speaker": "保·库巴西",
+      "about": [
+        "库巴西",
+        "巴塞罗那"
+      ],
+      "quotes": [
+        {
+          "text": "我非常开心也非常自豪，我想感谢我的家人、我的俱乐部和西班牙国家队，感谢我们共度的美好夏天。",
+          "original": "I am extremely happy and very proud, and I would like to thank my family, my club and the Spain national team for the wonderful summer we had.",
+          "note": "12月28日迪拜领最佳新星奖，博格巴颁奖"
+        }
+      ],
+      "content": "库巴西12月28日在迪拜获环球足球奖最佳新星，击败居莱尔、埃斯皮、曼赞比、卡尔、奥赖利、弗罗霍尔特与迪奥曼德，奖杯由博格巴颁发。他今夏随西班牙赢下世界杯，感言把功劳归于家人、巴萨与国家队。这也是巴萨当晚多项荣誉之一。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 23:30",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/globe_soccer_awards_2026_mbappe_steals_the_show_as_hakimi_yamal_and_al_nassr_star_also_shine/s1_17790_44769976",
+          "type": "网站"
+        },
+        {
+          "name": "Africa Soccer",
+          "url": "https://africasoccer.com/kylian-mbappe-lamine-yamal-and-didier-drogba-headline-2026-globe-soccer-awards-winners/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-58",
+      "section": "国际足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "未见明显传播",
+      "title": "居莱尔获马拉多纳奖与西甲年度最佳进球，称中场吊射不是偶然",
+      "speaker": "阿尔达·居莱尔",
+      "about": [
+        "居莱尔",
+        "皇家马德里"
+      ],
+      "quotes": [
+        {
+          "text": "我以前试过那脚射门。我知道我会进这样一个球。我只是觉得我必须一直尝试。",
+          "original": "I had tried that shot before. I knew I would score a goal like that. I just thought I had to keep trying.",
+          "note": "12月28日迪拜颁奖后谈对埃尔切的中圈吊射"
+        }
+      ],
+      "content": "居莱尔12月28日在迪拜同时拿下环球足球奖马拉多纳奖与西甲年度最佳进球，获奖进球是西甲第28轮皇马4比1胜埃尔切第89分钟约70米中圈吊射。他本季各项赛事22场6球13助攻，赛后称这脚吊射练过多次、不是偶然。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 23:30",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "LigHub",
+          "url": "https://lighub.com/en/news/arda-guler-e-dubai-de-cifte-odul-laliga-da-yilin-golu-ve-maradona-odulu",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-59",
+      "section": "国际足球",
+      "type": "名人评价",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "未见明显传播",
+      "title": "贝尔塔获环球足球奖最佳体育总监，称阿尔特塔是他合作过的最佳主帅",
+      "speaker": "安德烈亚·贝尔塔",
+      "about": [
+        "阿尔特塔",
+        "阿森纳"
+      ],
+      "quotes": [
+        {
+          "text": "能得到这个奖是真正的荣誉。感谢米克尔·阿尔特塔，我合作过的最佳主帅，还有这群了不起的球员。",
+          "original": "It's a true honour to receive this award. Thank you to Mikel Arteta, the best manager I have ever worked with, and an amazing group of players.",
+          "note": "12月28日迪拜领最佳体育总监奖"
+        }
+      ],
+      "content": "阿森纳12月28日在迪拜双喜：体育总监贝尔塔获最佳体育总监，拉亚获2026最佳门将，击败库尔图瓦、霍安·加西亚、马丁内斯、萨福诺夫与乌奈·西蒙。拉亚由贝尔塔代领奖，贝尔塔感言把阿尔特塔称作自己合作过的最佳主帅。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 23:30",
+      "cn_coverage": "未见中文报道",
+      "verify": "已核原始出处",
+      "image": "",
+      "sources": [
+        {
+          "name": "阿森纳官网",
+          "url": "https://www.arsenal.com/news/berta-and-raya-win-globe-soccer-awards-aiGGm8X25Qct",
+          "type": "原始"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-60",
+      "section": "国际足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "未见明显传播",
+      "title": "ge解释内马尔只续约一年是保留2027年底决定未来的自由",
+      "speaker": "",
+      "about": [
+        "内马尔",
+        "桑托斯"
+      ],
+      "quotes": [],
+      "content": "ge12月28日解释内马尔与桑托斯续约合同长短之差：内马尔只续12个月到2027年底，延续近年短约模式，与父亲即俱乐部首席执行官都希望保留决定自由，2027赛季结束时他35岁再重新考虑去留甚至生涯；中场阿图尔则签到2028年底。报道无内马尔本人新原话。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-29 02:30",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "O Futbolero",
+          "url": "https://www.ofutebolero.com.br/jogadores/por-que-neymar-renovou-por-um-ano-no-santos-arthur-assinou-contrato-mais-longo-ate-2028-20261228.html",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-61",
+      "section": "国际足球",
+      "type": "名人评价",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "未见明显传播",
+      "title": "马洛塔称国米正处小幅下滑，不能这么轻易丢球",
+      "speaker": "朱塞佩·马洛塔",
+      "about": [
+        "国际米兰"
+      ],
+      "quotes": [
+        {
+          "text": "很明显我们目前正经历小幅下滑，因为如果看数字，积分榜显示我们的平均水平和去年一样。",
+          "original": "It's clear that we're currently going through a slight dip in form, because if we look at the figures, the league table shows that our average is the same as last year's.",
+          "note": "Sky Sport专访，12月25日报道、12月26日完整播出"
+        },
+        {
+          "text": "我们拥有迄今为止最能进球的进攻，但很明显国际米兰不能这么轻易地丢这么多球，我们必须解决这个问题。",
+          "original": "We have the most prolific attack so far this season, but it's clear that Inter cannot concede so many goals so easily, and we must address this.",
+          "note": "同一专访"
+        }
+      ],
+      "content": "国米主席马洛塔在Sky Sport专访中承认球队状态小幅下滑，指出阿切尔比、德弗赖与达米安三名后卫离队后防线重组、16轮丢25球，1月是否补中卫取决于市场机会。他同时力挺主帅齐沃，称其缺乏经验只是生涯阶段问题、仍是最佳教练之一。",
+      "said_at": "2026-12-25",
+      "surfaced_at": "2026-12-27 22:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "LaPresse",
+          "url": "https://lapresse.us/sports/2026/12/25/inter-marotta-were-going-through-a-slight-dip-in-form-we-need-to-address-the-number-of-goals-weve-conceded/",
+          "type": "媒体"
+        },
+        {
+          "name": "LiveScore",
+          "url": "https://www.livescore.com/en/news/football/serie-a/varela-are-inter-telling-the-truth-juventus-and-napoli-step-up-their-pursuit-goal/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-62",
+      "section": "中国足球",
+      "type": "名人评价",
+      "storyline": "U17国足流量争议",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "未见明显传播（英文转述站12月28日刊出，未见实测评论数）",
+      "title": "董路直播称中国青训不从防守抓起永远突破不了，18岁国脚不懂防守原则",
+      "speaker": "董路",
+      "about": [
+        "董路",
+        "徐亮",
+        "中国青训"
+      ],
+      "quotes": [
+        {
+          "text": "中国青训不从防守开始，永远突破不了。相信我，我昨晚和徐亮聊了，我们18岁的国脚连防守原则都不懂。",
+          "original": "If China's youth training does not start with defense, it will never break through! Trust me. I chatted with Xu Liang last night, and our 18-year-old internationals do not even understand defensive principles.",
+          "note": "直播转述，英文站翻译"
+        },
+        {
+          "text": "100个孩子里98个做不到，因为只要有一点侥幸心理、觉得不是自己的责任，停顿一秒，机会就没了。",
+          "original": "Ninety-eight out of 100 kids cannot do this, because if they have wishful thinking or feel it is not their responsibility, and pause for even a second, the moment is gone.",
+          "note": "谈回追防守视频，英文站翻译"
+        }
+      ],
+      "content": "新进展：董路解禁复播、与徐亮聚餐破除切割传闻后，在直播中把青训问题归到防守教学缺失，称家长爱看过人、教练爱教进攻。原话仅见英文转述站，未找到直播逐字稿，引用时须注明仅二手转述；后续以俱乐部、足协或当事人正式发布为准，编辑取用时请保留这一限定。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 11:33",
+      "cn_coverage": "仅粉丝搬运",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "GoSport",
+          "url": "https://gosport.cc/en/news/football/football-china-football-kiirvng.html",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-63",
+      "section": "中国足球",
+      "type": "球迷舆论",
+      "storyline": "U17国足流量争议",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "虎扑帖21回复、1163浏览（12月28日实测）",
+      "title": "虎扑球迷争论矢野克志谈地方政绩压榨球员，董路支持者与反对者互怼",
+      "speaker": "",
+      "about": [
+        "矢野克志",
+        "董路",
+        "中国青训"
+      ],
+      "quotes": [
+        {
+          "text": "你敢支持日本教练，你就不是中国人！",
+          "original": "",
+          "note": "虎扑热评，讽刺董路此前言论"
+        },
+        {
+          "text": "青训的问题一大堆，不代表你路子是正义的。",
+          "original": "",
+          "note": "虎扑热评"
+        }
+      ],
+      "content": "新进展：12月28日虎扑帖以矢野克志谈地方领导要求政绩、教练打压式训练为题，称反对者张冠李戴；评论区随即回到董路与日本教练之争。帖子未附矢野克志原话出处，相关说法只能作球迷舆论收录，不能当本人表态；后续以俱乐部、足协或当事人正式发布为准，编辑取用时请保留这一限定。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 16:51",
+      "cn_coverage": "仅粉丝搬运",
+      "verify": "存疑",
+      "image": "",
+      "sources": [
+        {
+          "name": "虎扑社区",
+          "url": "https://bbs.hupu.com/644987821.html",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-64",
+      "section": "中国足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "虎扑帖39回复、14168浏览（12月28日实测）",
+      "title": "迈达纳接受巴西Band专访称中超薪资仅逊巴甲两豪门，中国八成球场能办世界杯",
+      "speaker": "迈达纳",
+      "about": [
+        "迈达纳",
+        "河南队",
+        "中超"
+      ],
+      "quotes": [
+        {
+          "text": "如今他们实行了工资帽制度，而且说实话，这个工资帽的上限还相当不错。",
+          "original": "",
+          "note": "Band电视台专访，虎扑转述"
+        },
+        {
+          "text": "如果和其他球队相比，我认为中国球队给出的薪水甚至还要更高。这里的一切都井井有条，如今已经看不到过去那种疯狂的景象了。",
+          "original": "",
+          "note": "与巴甲薪资对比"
+        },
+        {
+          "text": "兄弟，放心去吧，闭着眼睛去都行。你的家人在那里不会受苦，你自己也不会，因为现在的中国和以前已经完全不一样了。",
+          "original": "",
+          "note": "对想来中国的巴西球员说"
+        },
+        {
+          "text": "如今，中国有80%的球场都具备承办世界杯比赛的条件。",
+          "original": "",
+          "note": "Band电视台专访"
+        },
+        {
+          "text": "现阶段，我的首选是留在中国，留在亚洲踢球。",
+          "original": "",
+          "note": "谈未来规划"
+        }
+      ],
+      "content": "河南队巴西外援迈达纳合同本赛季结束后到期，近日接受巴西Band电视台专访谈金元时代后中超变化。虎扑12月28日转述其薪资、球场与留在中国等说法，未附葡语原文，original留空并标仅二手转述；后续以俱乐部、足协或当事人正式发布为准，编辑取用时请保留这一限定。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 17:23",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "虎扑社区",
+          "url": "https://bbs.hupu.com/644988247.html",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-65",
+      "section": "中国足球",
+      "type": "赛场热点",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "懂球帝12月28日20:30刊出，未见实测评论数",
+      "title": "女超颁奖王霜包揽金球金靴，马琳获金帅，辽宁沈北禾丰首夺女超冠军",
+      "speaker": "",
+      "about": [
+        "王霜",
+        "马琳",
+        "辽宁沈北禾丰女足"
+      ],
+      "quotes": [],
+      "content": "2026赛季中国女子职业联赛颁奖典礼12月28日晚在沈阳举行，辽宁沈北禾丰以39分夺队史首座女超冠军，北京城建、武汉车谷江大分列二三；王霜获女超金球与金靴，马琳获金帅，叶彤助攻王，侯舒楣金手套。无当事人原话，作女足热点收录。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 20:30",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "懂球帝",
+          "url": "https://www.dongqiudi.com/articles/6790279.html",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-66",
+      "section": "中国足球",
+      "type": "赛场热点",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "虎扑帖37回复（12月28日实测）；懂球帝12月28日12:20刊出",
+      "title": "足协官宣2027超级杯落户无锡奥体，英博对海港2月21日进行",
+      "speaker": "中国足协",
+      "about": [
+        "大连英博",
+        "上海海港",
+        "中国足协"
+      ],
+      "quotes": [
+        {
+          "text": "经公开征集，在对会员协会提交的材料进行综合评估后，中国足球协会现选定江苏无锡赛区作为2027中国足球协会超级杯承办赛区，比赛场地为无锡奥体中心体育场。",
+          "original": "",
+          "note": "足协公告"
+        }
+      ],
+      "content": "12月28日足协公告选定无锡奥体中心承办2027超级杯，对阵为中超冠军大连英博与足协杯冠军上海海港，比赛2月21日进行。虎扑球迷讨论超级杯为何连年在江苏办，官方公告为原始出处；后续以俱乐部、足协或当事人正式发布为准，编辑取用时请保留这一限定。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 12:20",
+      "cn_coverage": "中文媒体已报",
+      "verify": "已核原始出处",
+      "image": "",
+      "sources": [
+        {
+          "name": "中国足协（原始）",
+          "url": "https://www.dongqiudi.com/articles/6789519.html",
+          "type": "原始"
+        },
+        {
+          "name": "虎扑社区",
+          "url": "https://bbs.hupu.com/644983417.html",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-67",
+      "section": "中国足球",
+      "type": "争议冲突",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "直播吧12月28日刊出，未见实测评论数",
+      "title": "足协处罚浙江U16官员熊伟禁入场6场罚款5万",
+      "speaker": "中国足协",
+      "about": [
+        "熊伟",
+        "浙江U16",
+        "中国足协"
+      ],
+      "quotes": [],
+      "content": "12月28日中国足协公布处罚：第三届三大球运动会U16男足组浙江队官员熊伟被禁止进入比赛体育场6场、罚款5万元，事涉12月17日四川对浙江一战。无当事人回应原话，作足协纪律热点收录，后续看俱乐部是否申诉。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 12:00",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "直播吧",
+          "url": "https://news.zhibo8.com/zuqiu/2026-12-28/6b3267fba8db3native.htm",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-68",
+      "section": "中国足球",
+      "type": "球迷舆论",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "虎扑帖29回复、21727浏览（12月28日实测）",
+      "title": "东体称国安老总与张玉宁深度沟通帮他解决困难，虎扑球迷猜户口学区房",
+      "speaker": "",
+      "about": [
+        "张玉宁",
+        "北京国安"
+      ],
+      "quotes": [
+        {
+          "text": "一年几百万的工资有什么困难？",
+          "original": "",
+          "note": "虎扑热评"
+        },
+        {
+          "text": "无非是钱，钱够了，就是户口、学区房、孩子上学、老婆工作，估计全给解决了。",
+          "original": "",
+          "note": "虎扑热评"
+        }
+      ],
+      "content": "新进展：张玉宁自宣留队、国安官宣续约后，东体12月28日称国安老总与他深度沟通、实实在在帮他解决困难。虎扑球迷猜测困难涉及户口与子女上学，均无官方证实，只能作舆论收录；后续以俱乐部、足协或当事人正式发布为准，编辑取用时请保留这一限定。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 17:08",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "虎扑社区",
+          "url": "https://bbs.hupu.com/644988056.html",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-69",
+      "section": "中国足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "直播吧12月28日14:17刊出，未见实测评论数",
+      "title": "体坛称张玉宁留队后国安目标全力冲击联赛冠军，林良铭去留未定",
+      "speaker": "",
+      "about": [
+        "张玉宁",
+        "北京国安",
+        "林良铭"
+      ],
+      "quotes": [],
+      "content": "新进展：体坛周报12月28日报道，张玉宁留队后国安新赛季目标明确要全力冲击联赛冠军，阵容老化与多名主力去留未定是背景；他本季各项赛事17球7助攻、中超15球为本土金靴。无新增本人原话，作续约后续收录。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 14:17",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "直播吧",
+          "url": "https://news.zhibo8.com/zuqiu/2026-12-28/6b31fe521661dnative.htm",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-70",
+      "section": "中国足球",
+      "type": "争议冲突",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "直播吧12月28日刊出，评论区22楼可见，未达千评门槛",
+      "title": "东体称国安除谢晋外锁定黄金年龄中前场球员，球迷猜徐彬",
+      "speaker": "",
+      "about": [
+        "北京国安",
+        "谢晋",
+        "林良铭"
+      ],
+      "quotes": [
+        {
+          "text": "不会是徐彬吧。",
+          "original": "",
+          "note": "直播吧评论"
+        }
+      ],
+      "content": "12月28日东体称国安引援除小将谢晋外，还锁定一名正处职业生涯黄金年龄的中前场球员，并关注U系列国字号年轻人；林良铭、柏杨离队已不是秘密。目标人选未点名，球迷猜测不作事实；后续以俱乐部、足协或当事人正式发布为准，编辑取用时请保留这一限定。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 20:00",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "直播吧",
+          "url": "https://news.zhibo8.com/zuqiu/2026-12-28/6b31faa7ede3anative.htm",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-71",
+      "section": "中国足球",
+      "type": "球迷舆论",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "虎扑帖26回复、12495浏览（12月28日实测）",
+      "title": "博主称申花门将马镇租借加盟辽宁铁人，虎扑球迷称给李昊腾位子",
+      "speaker": "",
+      "about": [
+        "马镇",
+        "上海申花",
+        "辽宁铁人"
+      ],
+      "quotes": [
+        {
+          "text": "搞了半天申花大太子是薛庆皓。",
+          "original": "",
+          "note": "虎扑热评"
+        },
+        {
+          "text": "给李昊腾位子了。",
+          "original": "",
+          "note": "虎扑热评"
+        }
+      ],
+      "content": "12月27日博主从小就是大连球迷称马镇将租借加盟辽宁铁人，多家球队曾感兴趣；马镇28岁身高1.96米，上赛季代表申花出场5次。俱乐部未官宣，虎扑讨论申花门将顺位与李昊去向；后续以俱乐部、足协或当事人正式发布为准，编辑取用时请保留这一限定。",
+      "said_at": "2026-12-27",
+      "surfaced_at": "2026-12-28 13:00",
+      "cn_coverage": "仅粉丝搬运",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "虎扑社区",
+          "url": "https://bbs.hupu.com/644984286.html",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-72",
+      "section": "中国足球",
+      "type": "球迷舆论",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "虎扑帖21回复、12166浏览（12月28日实测）",
+      "title": "罗媒称辽宁铁人为布尔克开96万欧年薪，球迷争论铁人资金与徐正源引援",
+      "speaker": "",
+      "about": [
+        "布尔克",
+        "辽宁铁人",
+        "徐正源"
+      ],
+      "quotes": [
+        {
+          "text": "徐正源要人，这铁人俱乐部真上啊，确实有钱。",
+          "original": "",
+          "note": "虎扑热评"
+        },
+        {
+          "text": "都拿铁人当流量密码了，真官宣你看没那么多。",
+          "original": "",
+          "note": "虎扑热评"
+        }
+      ],
+      "content": "12月28日虎扑转罗媒消息称辽宁铁人为布尔克开基本月薪6万欧、含奖金月入有望8万欧，年薪约96万欧，为罗甲球队4倍。评论区质疑数字与玉昆时期薪资对比，俱乐部未官宣；后续以俱乐部、足协或当事人正式发布为准，编辑取用时请保留这一限定。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 14:36",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "虎扑社区",
+          "url": "https://bbs.hupu.com/644985847.html",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-73",
+      "section": "中国足球",
+      "type": "争议冲突",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "虎扑帖20回复（12月28日实测）",
+      "title": "巴丁马拉巴雄鹰官宣主帅塔纳茹拉收到武汉三镇邀请后离任",
+      "speaker": "",
+      "about": [
+        "塔纳茹拉",
+        "武汉三镇"
+      ],
+      "quotes": [
+        {
+          "text": "真的吗？三镇上个赛季另辟蹊径，非要找个墨西哥教练，现在又搞了一个巴丁联赛来的？",
+          "original": "",
+          "note": "虎扑热评"
+        },
+        {
+          "text": "这个来当助理教练，主教练是邓指导。",
+          "original": "",
+          "note": "虎扑球迷猜测"
+        }
+      ],
+      "content": "巴西第四级别球队马拉巴雄鹰12月28日官宣，主帅弗拉维奥-塔纳茹拉收到武汉三镇无法拒绝的报价后离任将赴中国工作；他8月起已参与球队2027赛季备战。三镇未官宣其职务，球迷猜测助教或主帅；后续以俱乐部、足协或当事人正式发布为准，编辑取用时请保留这一限定。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 12:32",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "虎扑社区",
+          "url": "https://bbs.hupu.com/644983692.html",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-74",
+      "section": "中国足球",
+      "type": "球迷舆论",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "虎扑帖29回复、10253浏览（12月28日实测）",
+      "title": "东体称亚泰选宫磊因临场能力和熟悉中国足球，虎扑球迷调侃熟悉二字",
+      "speaker": "",
+      "about": [
+        "宫磊",
+        "长春亚泰"
+      ],
+      "quotes": [
+        {
+          "text": "熟悉中国足球这话说的宫指导像一个外国人。",
+          "original": "",
+          "note": "虎扑热评"
+        },
+        {
+          "text": "预算不足就预算不足嘛，说这话。",
+          "original": "",
+          "note": "虎扑热评"
+        },
+        {
+          "text": "说人话：有人情世故，关键时候用得上。",
+          "original": "",
+          "note": "虎扑热评"
+        }
+      ],
+      "content": "新进展：宫磊出任亚泰主帅后，东体12月28日称选择他主要因临场能力和熟悉中国足球。虎扑评论两极，有人翻贵州人和足协杯往事肯定其水平，也有人认为熟悉是预算有限的委婉说法；后续以俱乐部、足协或当事人正式发布为准，编辑取用时请保留这一限定。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 18:25",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "虎扑社区",
+          "url": "https://bbs.hupu.com/644988986.html",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-75",
+      "section": "中国足球",
+      "type": "球星表态",
+      "storyline": "王钰栋加盟中日德兰传闻",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "直播吧12月28日刊出，未见实测评论数",
+      "title": "浙江队赴肇庆冬训斯科契奇打磨技战术，王钰栋未随队成关注点",
+      "speaker": "",
+      "about": [
+        "浙江队",
+        "斯科契奇",
+        "王钰栋"
+      ],
+      "quotes": [],
+      "content": "新进展：浙媒12月28日称浙江队前一天赴肇庆开启第一阶段冬训，1月中旬赴泰国；12月20日收队后以身体机能训练为主，外援与教练班队员陆续回归。王钰栋此前未现身集结视频，留洋仍未官宣；后续以俱乐部、足协或当事人正式发布为准，编辑取用时请保留这一限定。",
+      "said_at": "2026-12-27",
+      "surfaced_at": "2026-12-28 12:00",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "直播吧",
+          "url": "https://m.zhibo8.com/news/web/zuqiu/2026-12-28/6b31becc0646bnative.htm",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-76",
+      "section": "中国足球",
+      "type": "对比反差",
+      "storyline": "王钰栋加盟中日德兰传闻",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "新浪12月27日12:56刊出，未见实测评论数",
+      "title": "博主预测中国金球奖张玉宁五成王钰栋两成，上届吴曦领先张玉宁241分",
+      "speaker": "",
+      "about": [
+        "张玉宁",
+        "王钰栋",
+        "吴曦"
+      ],
+      "quotes": [
+        {
+          "text": "上届中国金球奖，吴曦416分，张玉宁175分，领先241分。今年再选，我更看好张玉宁。",
+          "original": "",
+          "note": "体育博主预测"
+        },
+        {
+          "text": "他拿了中超本土金靴，成年国足10场比赛的11个进球里，也有4个来自他。",
+          "original": "",
+          "note": "体育博主预测"
+        }
+      ],
+      "content": "第十届中国金球奖候选12月24日揭晓后，博主12月27日预测张玉宁获奖概率50%、王钰栋20%、申花三人合计20%。属个人预测非评委投票结果，颁奖预计2027年2月，收录作金球舆论；后续以俱乐部、足协或当事人正式发布为准，编辑取用时请保留这一限定。",
+      "said_at": "2026-12-27",
+      "surfaced_at": "2026-12-27 12:56",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "新浪新闻",
+          "url": "https://www.sina.cn/news/detail/5380721313319249.html",
+          "type": "媒体"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-77",
+      "section": "中国足球",
+      "type": "球迷舆论",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "虎扑帖0回复、161浏览（12月29日晨实测）；热帖榜同版布尼亚明帖304回复",
+      "title": "虎扑球迷问国足冬训为何还不公布名单，海口8人小灶成对照",
+      "speaker": "",
+      "about": [
+        "中国男足",
+        "邵佳一"
+      ],
+      "quotes": [
+        {
+          "text": "不是说好要冬训了吗？怎么还不公布名单呢？",
+          "original": "",
+          "note": "虎扑楼主"
+        }
+      ],
+      "content": "12月28日虎扑球迷发帖追问国足冬训名单为何迟迟不公布，同日海口出现8名年轻球员短期集训消息。正式名单未官宣前，球迷疑问反映非赛时集训与俱乐部冬训冲突的持续讨论；后续以俱乐部、足协或当事人正式发布为准，编辑取用时请保留这一限定。",
+      "said_at": "2026-12-28",
+      "surfaced_at": "2026-12-28 16:48",
+      "cn_coverage": "仅粉丝搬运",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "虎扑社区",
+          "url": "https://bbs.hupu.com/644987775.html",
+          "type": "网站"
+        }
+      ]
+    }
+  ]
+}
