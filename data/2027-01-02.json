@@ -1,0 +1,3011 @@
+{
+  "date": "2027-01-02",
+  "notes": "来源构成与扫描说明：本版共75条（梅罗32、国际足球23、中国足球20；S1、A7、B67）。利雅得德比北京时间1月2日00:30已踢完：利雅得胜利主场0比1负新月，C罗中横梁未进球仍992球差8球（第982球触球口径争议，Opta记991），赛后波斯特科格鲁、因扎吉原话已收，C罗本人赛后未见发文。英文足球网站（World Soccer Talk/Sportskeeda/Yardbarker/GiveMeSport/SportBible/Football365/101 Great Goals/Planet Football/OneFootball/AllFootball/LiveScore/FotMob/GOAL）与当地媒体扫最近48小时至一周：梅西侧Olé/TyC Sports有产出，Clarín/MLS官网/Miami Herald无新梅西原话；C罗侧A Bola/Record/O Jogo、Arab News/Saudi Gazette、利雅得胜利官网未检出可独立成条的一手新原话，以沙特联赛官网与英文站补位；国际侧Sky Sports/talkSPORT/UOL有产出，BBC Sport/The Athletic/Marca/Mundo Deportivo/Sport/El Chiringuito/ge.globo/Band本窗未检出不重复的新原话全文；播客Romario TV/Rio Ferdinand Presents/The Wayne Rooney Show/Podpah/Abre Aspas/Viva el Futbol近一周未检出新梅罗切片，Stick to Football内维尔句为转引、录制日期未核已在条目注明。微博2027年1月2日08:01至08:09已登录实扫：热搜榜1至50名无足球话题；体育榜全榜21条，足球相关为第16名中日德兰将先租后买签下王钰栋、第17名英超冬窗标王估价8000万镑（后者未检出可核当事人原话，未独立成条）；梅西超话、C罗超话热门与最新、梅西/C罗/梅罗/利雅得德比/国足/董路/王钰栋搜索热门与实时均已看，评论数按页面实测，未见带突发标记的新帖，未见懂球帝/直播吧都没搬类原话（评论区未逐条打开）。头条必扫：国际与中国足球均已检索，未检出可核阅读量的头条原文爆文（无阅读5万以上可验证条目），同题多为转载聚合未采用；Reddit r/soccer未取得当天前50可靠榜单与赞数，未据此定级；虎扑、懂球帝、直播吧、搜狗微信已扫中国足球，抖音/B站热榜本环境无法直接打开，未据搜索痕迹收条；黄健翔/李毅/徐亮/范志毅/詹俊/王涛近48小时未检出可核新原话，女足1月1日无可核新原话。S/A级共8条配图5张（王钰栋先租后买条、梅西球迷新年帖、申花盯着国安薅条未取到可用配图，image留空）。",
+  "items": [
+    {
+      "id": "2027-01-02-01",
+      "section": "中国足球",
+      "type": "剧情线",
+      "storyline": "王钰栋加盟中日德兰传闻",
+      "is_followup": true,
+      "heat_level": "S",
+      "heat": "微博体育榜第16名话题中日德兰将先租后买签下王钰栋（2027-01-02 08:01实扫，热度24063）；直播吧2027-01-01 20:43报道，未见可核评论数",
+      "title": "丹麦媒体Campo称王钰栋加盟中日德兰为先租借一年加买断选项，总价约300万欧元",
+      "speaker": "",
+      "about": [
+        "王钰栋",
+        "中日德兰",
+        "浙江队"
+      ],
+      "quotes": [],
+      "content": "新进展：1月1日晚丹麦媒体Campo独家报道，中日德兰非常接近签下王钰栋，只剩体检和签约，交易结构为先租借一年、附带买断选项，租借加买断总价约300万欧元。报道称两家俱乐部细节已谈妥，但截至当晚双方均未官宣，金额与结构未经俱乐部证实。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 20:43",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "直播吧",
+          "url": "https://news.zhibo8.com/zuqiu/2027-01-01/6b379f12500a6native.htm",
+          "type": "网站"
+        },
+        {
+          "name": "浙江队情报小组（微博）",
+          "url": "https://weibo.com/7174890424/RyGbsr5Nk",
+          "type": "微博"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-02",
+      "section": "梅罗",
+      "type": "剧情线",
+      "storyline": "C罗千球",
+      "is_followup": true,
+      "heat_level": "A",
+      "heat": "3家英文足球网站2027-01-01刊出：World Soccer Talk、Yardbarker、Sportskeeda；沙特联赛官网同日赛报；微博直播吧赛后帖评论91（2027-01-02 02:27）",
+      "title": "利雅得胜利主场0比1负新月，C罗中横梁仍992球差8球",
+      "speaker": "",
+      "about": [
+        "C罗",
+        "利雅得胜利",
+        "利雅得新月"
+      ],
+      "quotes": [],
+      "content": "新进展：北京时间1月2日00:30利雅得德比，胜利主场0比1负新月，曼达什29分钟替补登场6分钟后接萨默维尔传中制胜。C罗44分钟接菲利克斯传球左脚凌空击中横梁，61分钟左右近距离被布努扑出，82分钟被换下。沙特口径仍992球差8球，Opta因第982球触球争议记991。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-02 02:30",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "data/img/2027-01-02-02.jpg",
+      "sources": [
+        {
+          "name": "Saudi Pro League",
+          "url": "https://www.spl.com.sa/news/mandash-the-match-winner-ronaldo-hits-bar-as-al-hilal-take-capital-derby-to-go-six-clear",
+          "type": "媒体"
+        },
+        {
+          "name": "World Soccer Talk",
+          "url": "https://worldsoccertalk.com/news/cristiano-ronaldo-begins-2027-scoreless-but-1000-goal-chase-remains-far-ahead-of-lionel-messis/",
+          "type": "网站"
+        },
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/cristiano_ronaldo_centimetres_from_wonder_goal_on_painful_night_for_al_nassr/s1_17790_44786935",
+          "type": "网站"
+        },
+        {
+          "name": "Sportskeeda",
+          "url": "https://www.sportskeeda.com/football/news-he-football-player-fans-slam-cristiano-ronaldo-s-al-nassr-teammate-1-0-loss-al-hilal",
+          "type": "网站"
+        },
+        {
+          "name": "直播吧（微博）",
+          "url": "https://weibo.com/2018499075/RyInjoWH9",
+          "type": "微博"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-03",
+      "section": "梅罗",
+      "type": "球星表态",
+      "storyline": "C罗千球",
+      "is_followup": true,
+      "heat_level": "A",
+      "heat": "3家英文足球网站2027-01-01至02刊出：Yardbarker、Football360、LiveScore",
+      "title": "波斯特科格鲁赛后称我承担全部责任，我们配得上进球",
+      "speaker": "安格·波斯特科格鲁",
+      "about": [
+        "C罗",
+        "利雅得胜利"
+      ],
+      "quotes": [
+        {
+          "text": "我为今天的失利承担全部责任。",
+          "original": "I take full responsibility for today's defeat.",
+          "note": ""
+        },
+        {
+          "text": "输给新月令人沮丧。他们是好对手。我们的球员付出了一切，我为他们骄傲，尤其是在这些困难情况下。",
+          "original": "It is frustrating to lose the game against Al Hilal. They are a good opponent. Our players gave everything they had and I am proud of them, especially in these difficult circumstances.",
+          "note": ""
+        },
+        {
+          "text": "今天我们看到艾曼踢右后卫、阿瓦德踢中卫，尽管那不是他们平常的位置。我们面对的是好对手，我认为我们今天配得上进球。",
+          "original": "Today we saw Ayman (Yahya) play at right-back and Awad (Aman) at centre-back, even though those are not their usual positions. We were facing a good opponent, and I think we deserved to score in today's game.",
+          "note": ""
+        }
+      ],
+      "content": "新进展：胜利0比1负新月后，波斯特科格鲁在发布会揽责，指出科曼、安杰洛、伊尼戈·马丁内斯等多人缺席，被迫用三名左后卫拼防线。原话经沙特《中东报》刊载后被英文站转引，未找到发布会逐字稿原始链接，故标仅二手转述。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-02 03:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "data/img/2027-01-02-03.jpg",
+      "sources": [
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/postecoglou_we_deserved_to_score_i_take_full_responsibility_and_we_have_not_lost_the_league/s1_17790_44787171",
+          "type": "网站"
+        },
+        {
+          "name": "Football360",
+          "url": "https://football360.com.au/ange-postecoglou-al-nassr-treble-vow-al-hilal-transfer-plea/",
+          "type": "网站"
+        },
+        {
+          "name": "LiveScore",
+          "url": "https://content.lsmedia4.com/en/news/football/more/postecoglou-we-deserved-to-score-i-take-full-responsibility-and-we-have-not-lost-the-league-goal/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-04",
+      "section": "梅罗",
+      "type": "球迷舆论",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "A",
+      "heat": "微博梅西侧账号家里有八个金球2027-01-01 10:00帖转发26、评论153",
+      "title": "梅西球迷账号发2027年第一条微博，祝所有梅西球迷平安健康",
+      "speaker": "",
+      "about": [
+        "梅西"
+      ],
+      "quotes": [
+        {
+          "text": "2027年的第一条微博，祝所有梅西球迷平安健康。",
+          "original": "",
+          "note": "微博账号家里有八个金球元旦发帖要点，页面显示转发26、评论153"
+        }
+      ],
+      "content": "2027年1月1日上午，梅西侧搬运账号家里有八个金球发出新年第一条微博，祝梅西球迷平安健康，评论153条，是梅西搜索热门里1月1日以来评论最高的帖子。梅西本人元旦未见新帖，超话新帖评论普遍个位数，球迷圈以年终总结和新年祝福帖为主。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 10:00",
+      "cn_coverage": "仅粉丝搬运",
+      "verify": "已核原始出处",
+      "image": "",
+      "sources": [
+        {
+          "name": "家里有八个金球（微博）",
+          "url": "https://weibo.com/5250260756/RyBUJCo1s",
+          "type": "原始"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-05",
+      "section": "国际足球",
+      "type": "赛场热点",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "A",
+      "heat": "Sky Sports转述、The Times（2027-01-01）、The Sun（2027-01-01）、theScore（2027-01-01）共3家英文站报道",
+      "title": "卡尔弗特-勒温进球助利兹联3比1胜埃弗顿，赛后称家人曾收到死亡威胁",
+      "speaker": "多米尼克·卡尔弗特-勒温",
+      "about": [
+        "利兹联",
+        "埃弗顿"
+      ],
+      "quotes": [
+        {
+          "text": "我在埃弗顿的生涯结尾很难。我在那里待了很久，对我来说这就是足球。",
+          "original": "It was a difficult ending to my Everton career. I was there a long time and I think for me this is football.",
+          "note": "赛后接受Sky Sports采访"
+        },
+        {
+          "text": "我离开时很难，因为我妻子在Instagram发帖支持我，她因此受到很多攻击，我的家人收到了死亡威胁。",
+          "original": "When I left it was difficult because my wife put out a post on Instagram supporting me and she received a lot of backlash for that and my family received death threats.",
+          "note": "谈2025年离开埃弗顿"
+        },
+        {
+          "text": "所以对我来说今天不只是足球。我为胸前的队徽踢，也为背后的名字踢，今天我代表的是卡尔弗特-勒温一家。",
+          "original": "So for me today, it was more than football. I play for the badge on the front but also the one on the back and today I was representing the Calvert-Lewin household.",
+          "note": "谈进球后庆祝"
+        }
+      ],
+      "content": "2027年1月1日英超，利兹联主场3比1胜埃弗顿，奥卡福、朗斯塔夫与卡尔弗特-勒温上半场进球，阿尔卡拉斯80分钟扳回一球。卡尔弗特-勒温本季联赛第12球，赛后首次把离队时家人遭死亡威胁与这场旧主战联系起来，埃弗顿九场联赛不胜。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-02 06:49",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "data/img/2027-01-02-05.jpg",
+      "sources": [
+        {
+          "name": "theScore",
+          "url": "https://www.thescore.com/news/3698384",
+          "type": "网站"
+        },
+        {
+          "name": "The Times",
+          "url": "https://www.thetimes.com/sport/football/article/dominic-calvert-lewin-death-threats-family-everton-cqx8x96vq",
+          "type": "媒体"
+        },
+        {
+          "name": "The Sun",
+          "url": "https://www.thesun.co.uk/sport/41591851/dominic-calvert-lewin-wife-sandra-death-threats-everton-exit/",
+          "type": "媒体"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-06",
+      "section": "国际足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "A",
+      "heat": "Sky Sports、Yardbarker、theScore均于2026-12-31报道续约，共3家英文站",
+      "title": "法尔克与利兹联续约至2029年，称很感激能为这家大俱乐部工作",
+      "speaker": "丹尼尔·法尔克",
+      "about": [
+        "利兹联"
+      ],
+      "quotes": [
+        {
+          "text": "我很高兴，非常开心，也非常感激我能帮助并为利兹联这样大而了不起的俱乐部工作。",
+          "original": "I'm delighted, very happy and very grateful that I'm allowed to help and work for such a big and amazing club like Leeds United",
+          "note": "续约官宣时表态"
+        }
+      ],
+      "content": "利兹联2026年12月31日官宣法尔克续约至2029年夏天，三名助教同步续约，原合同本季末到期。消息在1月1日利兹联3比1胜埃弗顿、升至第四后继续传播，法尔克赛后也提到自己刚签合同。俱乐部官网为原始出处。",
+      "said_at": "2026-12-31",
+      "surfaced_at": "2026-12-31 22:39",
+      "cn_coverage": "未见中文报道",
+      "verify": "已核原始出处",
+      "image": "data/img/2027-01-02-06.jpg",
+      "sources": [
+        {
+          "name": "利兹联官网（原始）",
+          "url": "http://www.leedsunited.com/en/news/daniel-farke-signs-new-contract-with-leeds-united",
+          "type": "原始"
+        },
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029?utm_source=bleacherreport&utm_medium=referral",
+          "type": "媒体"
+        },
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/farke_very_grateful_after_signing_new_deal_as_leeds_united_boss/s1_17903_44782934",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-07",
+      "section": "中国足球",
+      "type": "剧情线",
+      "storyline": "王钰栋加盟中日德兰传闻",
+      "is_followup": true,
+      "heat_level": "A",
+      "heat": "虎扑中国足球版帖152回复、83369浏览（2027-01-01 08:50发帖）；微博大嘴韩乔生转引帖评论18",
+      "title": "浙江跟队记者徐毅称王钰栋1月2日启程赴丹麦办加盟中日德兰最后手续",
+      "speaker": "徐毅",
+      "about": [
+        "王钰栋",
+        "中日德兰",
+        "浙江队"
+      ],
+      "quotes": [
+        {
+          "text": "明天，王钰栋将启程前往丹麦，完成加盟丹超球队中日德兰的最后手续。",
+          "original": "",
+          "note": "徐毅1月1日披露行程"
+        },
+        {
+          "text": "王钰栋在抵达丹麦后，将完成体检等流程，如果一切顺利，王钰栋将在近日正式加盟中日德兰足球俱乐部，开始自己的留洋之旅。",
+          "original": "",
+          "note": "徐毅"
+        },
+        {
+          "text": "因为王钰栋的加盟，中日德兰从此将成为很多中国球迷的主队。",
+          "original": "",
+          "note": "徐毅"
+        }
+      ],
+      "content": "新进展：1月1日上午浙江跟队记者徐毅披露，王钰栋将于1月2日启程赴丹麦，抵达后体检并办最后手续，顺利则近日正式加盟中日德兰。此前他缺席国足与U22名单被解读为为留洋让路，但浙江与中日德兰截至1月1日仍未官宣，转会尚未正式完成。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 08:50",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "data/img/2027-01-02-07.jpg",
+      "sources": [
+        {
+          "name": "虎扑",
+          "url": "https://bbs.hupu.com/645071143.html",
+          "type": "网站"
+        },
+        {
+          "name": "懂球帝",
+          "url": "https://www.dongqiudi.com/articles/6799721.html",
+          "type": "网站"
+        },
+        {
+          "name": "直播吧",
+          "url": "https://news.zhibo8.com/zuqiu/2027-01-01/6b36ef3d429e0native.htm",
+          "type": "网站"
+        },
+        {
+          "name": "大嘴韩乔生（微博）",
+          "url": "https://weibo.com/1761047370/RyDqAbJ60",
+          "type": "微博"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-08",
+      "section": "中国足球",
+      "type": "球迷舆论",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "A",
+      "heat": "虎扑帖126回复、40841浏览（2027-01-01 11:04发帖）",
+      "title": "申花四年间从国安引进三名自由身球员，球迷调侃盯着国安薅",
+      "speaker": "",
+      "about": [
+        "上海申花",
+        "北京国安",
+        "林良铭"
+      ],
+      "quotes": [
+        {
+          "text": "申花还是不舍得花钱，第一茬抢不到，只能等第二茬免签",
+          "original": "",
+          "note": "虎扑高亮回复"
+        },
+        {
+          "text": "血脉压制，从国安挖这么多人这么多年还是踢不过。",
+          "original": "",
+          "note": "虎扑回复"
+        },
+        {
+          "text": "李可在申花基本没啥用，高天意在国安就是半主力。林良铭能力不错，就是脆皮，但凡不受伤还是挺有用的。",
+          "original": "",
+          "note": "虎扑回复"
+        }
+      ],
+      "content": "林良铭官宣后虎扑发帖盘点，申花近年已有三名国安球员以自由身转投，球迷调侃申花盯着国安薅、只等免签，也有人指出此前引进的球员作用有限、林良铭伤病是隐患。帖子1月1日11时发布，126条回复，京沪两队球迷在评论区互呛。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 11:04",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "虎扑",
+          "url": "https://bbs.hupu.com/645073382.html",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-09",
+      "section": "梅罗",
+      "type": "球星表态",
+      "storyline": "C罗千球",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "Football360、Yardbarker 2027-01-01刊出，未见明显传播数字",
+      "title": "波斯特科格鲁称我们输了一场没输掉赛季，要争三冠",
+      "speaker": "安格·波斯特科格鲁",
+      "about": [
+        "利雅得胜利",
+        "C罗"
+      ],
+      "quotes": [
+        {
+          "text": "我们输了一场比赛，但没有输掉这个赛季。我们还在赛季中段。",
+          "original": "We lost a match, but we haven't lost the season. We're still in the middle of it.",
+          "note": ""
+        },
+        {
+          "text": "我们会竭尽全力去赢得联赛、亚冠精英联赛和国王杯。",
+          "original": "We will fight with all our might to achieve the League, the AFC Champions League Elite, and the King's Cup (treble).",
+          "note": "Football360引Al Nassr Tribune"
+        },
+        {
+          "text": "我可以找借口说阿瓦德没踢自己的位置，艾曼也是。但我为球队的表现骄傲。",
+          "original": "I could make excuses and say Awad Aman didn't play in his position. And Ayman Yahya too. But I'm proud of the team's performance.",
+          "note": ""
+        }
+      ],
+      "content": "新进展：德比落败后胜利46分对40分落后新月6分，半程结束。波斯特科格鲁拒绝认输联赛，称仍要争剩余三项锦标；他此前已公开要求冬窗补强阵容。两句出处分别为Football360与Yardbarker转引，未见原始发布会链接。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-02 03:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Football360",
+          "url": "https://football360.com.au/ange-postecoglou-al-nassr-treble-vow-al-hilal-transfer-plea/",
+          "type": "网站"
+        },
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/postecoglou_we_deserved_to_score_i_take_full_responsibility_and_we_have_not_lost_the_league/s1_17790_44787171",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-10",
+      "section": "梅罗",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "Yardbarker、LiveScore 2027-01-01刊出",
+      "title": "因扎吉阑尾手术后指挥德比称我很幸运有9名工作人员",
+      "speaker": "西蒙尼·因扎吉",
+      "about": [
+        "利雅得新月",
+        "利雅得胜利"
+      ],
+      "quotes": [
+        {
+          "text": "我很幸运身边有9名工作人员，也感谢球员们过去几天付出的一切。我离开了几天，但最后能到场。",
+          "original": "I am lucky to have nine members of staff with me, and I also thank the players for everything they gave and put in over the past few days. I was away for several days, but in the end I was able to be at the match.",
+          "note": ""
+        },
+        {
+          "text": "这是一场重要的比赛。我们准备得很好，球员们做了需要做的事，带走了一场重要胜利。",
+          "original": "It was an important game. We prepared well for it and the players did what they needed to do to come away with an important win.",
+          "note": ""
+        },
+        {
+          "text": "我们打了很多进攻，进了一个球，还有一个被吹掉，我们完全配得上胜利，对手值得尊重。",
+          "original": "We launched a lot of attacks, we scored one goal and had another disallowed, and we fully deserved the win against an opponent who deserve respect.",
+          "note": ""
+        }
+      ],
+      "content": "因扎吉12月26日左右做阑尾手术，德比前缺席训练，由助手法里斯带队，周四晚才回利雅得。1月1日他指挥新月客场1比0胜胜利，赛后把功劳归于教练组与球员。原话经《中东报》刊载转引。新月本场还有马丁内利进球越位被吹。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-02 03:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/inzaghi_explains_how_he_led_al_hilal_to_derby_win_over_al_nassr_despite_missing_training/s1_17790_44787001",
+          "type": "网站"
+        },
+        {
+          "name": "LiveScore",
+          "url": "https://content.lsmedia9.com/en/news/football/more/inzaghi-explains-how-he-led-al-hilal-to-derby-win-over-al-nassr-despite-missing-training-goal/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-11",
+      "section": "梅罗",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "Yardbarker 2027-01-01刊出",
+      "title": "因扎吉夸曼达什自加盟一直努力，称马丁内利只是小问题",
+      "speaker": "西蒙尼·因扎吉",
+      "about": [
+        "苏丹·曼达什",
+        "加布里埃尔·马丁内利"
+      ],
+      "quotes": [
+        {
+          "text": "苏丹·曼达什自从加盟我们以来一直努力勤奋，总是完成要求他做的事。",
+          "original": "Sultan Mandash has worked hard and diligently since he joined us, and he always delivers what is asked of him.",
+          "note": ""
+        },
+        {
+          "text": "到目前为止我们情况很好。马丁内利感到一点小问题，我们会看他怎么样。",
+          "original": "So far, we are in an excellent situation. Martinelli felt a minor problem and we will see what happens with him.",
+          "note": ""
+        },
+        {
+          "text": "我们已经拿到46分，本可以更多。面对我们的球队不会轻易放弃，联赛还有很长的路。",
+          "original": "We have reached 46 points and it could have been more. The teams playing against us don't give up easily, and the league still has a long way to go.",
+          "note": ""
+        }
+      ],
+      "content": "马丁内利开场进球越位被吹，23分钟伤退，替补曼达什29分钟打进制胜球。因扎吉赛后点名夸曼达什，并淡化马丁内利伤情。曼达什本季联赛4球，各项赛事参与10球。胜利则因多名外援缺席被迫拼凑防线。引用时须注明报道口径。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-02 03:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/inzaghi_explains_how_he_led_al_hilal_to_derby_win_over_al_nassr_despite_missing_training/s1_17790_44787001",
+          "type": "网站"
+        },
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/golden_substitute_sultan_mandash_makes_riyadh_derby_history_with_number_10/s1_17790_44786581",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-12",
+      "section": "梅罗",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "Yardbarker 2027-01-01刊出",
+      "title": "因扎吉发布会先向妻子去世的基尼奥内斯致哀",
+      "speaker": "西蒙尼·因扎吉",
+      "about": [
+        "胡利安·基尼奥内斯"
+      ],
+      "quotes": [
+        {
+          "text": "首先，我想提一下卡迪西亚球员基尼奥内斯发生的事，向他致以衷心的慰问。",
+          "original": "First of all, I would like to mention what happened to Quiñones, the Al-Qadsiah player, and offer him my heartfelt condolences.",
+          "note": ""
+        }
+      ],
+      "content": "德比赛后发布会开场，因扎吉先谈卡迪西亚墨西哥前锋基尼奥内斯妻子安娜·加布里埃拉去世一事。卡迪西亚周一已发声明致哀并请外界尊重家人隐私，墨西哥足协也发文悼念，未公布死因细节。发布会其余内容为德比赛后复盘。引用时须注明报道口径。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-02 03:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/inzaghi_explains_how_he_led_al_hilal_to_derby_win_over_al_nassr_despite_missing_training/s1_17790_44787001",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-13",
+      "section": "梅罗",
+      "type": "球迷舆论",
+      "storyline": "C罗千球",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "微博竹笛漫港枝2027-01-02 07:05帖评论1，称罗哥和梅西一样的待遇就是走哪儿都被喊梅西；Yardbarker、SoyFutbol、TyC Sports、Olé 2027-01-01刊出；英文足球站仅Yardbarker计1家",
+      "title": "C罗被换下时新月球迷齐喊梅西，C罗这次没有回应",
+      "speaker": "",
+      "about": [
+        "C罗",
+        "梅西",
+        "利雅得新月"
+      ],
+      "quotes": [
+        {
+          "text": "梅西，梅西，梅西。",
+          "original": "Messi, Messi, Messi.",
+          "note": "新月球迷看台齐喊"
+        }
+      ],
+      "content": "新进展：82分钟C罗被加里卜换下时，沙特记者艾哈迈德·阿杰兰在X记录新月球迷齐喊梅西名字。报道称C罗这次保持冷静，只向替补登场的加里卜与哈卡维交代战术，没有像以往那样用手势回击。Olé与TyC同日跟进。引用时须注明报道口径。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-02 02:30",
+      "cn_coverage": "仅粉丝搬运",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/four_years_of_torment_al_hilal_are_ronaldos_historic_nemesis_in_saudi_arabia/s1_17790_44786903",
+          "type": "网站"
+        },
+        {
+          "name": "SoyFutbol",
+          "url": "https://www.soyfutbol.com/en/news/cristiano-ronaldo-gets-trolled-with-messi-chants-after-al-nassrs-loss-to-al-hilal-what-happened-20270101-0025.html",
+          "type": "网站"
+        },
+        {
+          "name": "TyC Sports",
+          "url": "https://www.tycsports.com/futbol-internacional/el-peor-inicio-de-ano-para-cristiano-ronaldo-perdio-el-clasico-y-le-cantaron-por-messi-id776914.html",
+          "type": "媒体"
+        },
+        {
+          "name": "Olé",
+          "url": "https://www.ole.com.ar/futbol-internacional/cristiano-ronaldo-empezo-ano-piez-izquierdo-perdio-clasico-alhilal-alnasssr-arabia-saudita_0_UuO3CXoCi3.html",
+          "type": "媒体"
+        },
+        {
+          "name": "竹笛漫港枝（微博）",
+          "url": "https://weibo.com/7506746741/RyKcgcz6F",
+          "type": "微博"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-14",
+      "section": "梅罗",
+      "type": "赛场热点",
+      "storyline": "C罗千球",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "World Soccer Talk 2027-01-01刊出",
+      "title": "胜利103场联赛连续进球纪录被新月终结，C罗期间进81球",
+      "speaker": "",
+      "about": [
+        "C罗",
+        "利雅得胜利"
+      ],
+      "quotes": [],
+      "content": "新进展：胜利自2023年12月8日4比1胜利雅得以来103场沙特联赛连续进球，德比0比1后纪录告终。11月28日萨穆·科斯塔进球使胜利成沙特联赛首支连续100场进球球队，C罗在这段期间进81球。胜利上次主场联赛胜新月还是2021年2月23日。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-02 03:30",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "World Soccer Talk",
+          "url": "https://worldsoccertalk.com/news/cristiano-ronaldos-al-nassr-see-historic-103-game-scoring-streak-end-in-riyadh-derby-loss-to-al-hilal/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-15",
+      "section": "梅罗",
+      "type": "赛场热点",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "Yardbarker 2027-01-01刊出并引OptaArabi同日帖",
+      "title": "曼达什成德比联赛史上首位上半场替补进球球员",
+      "speaker": "",
+      "about": [
+        "苏丹·曼达什",
+        "利雅得新月"
+      ],
+      "quotes": [],
+      "content": "Opta统计：曼达什是两队沙特职业联赛交锋史上首位在上半场替补登场进球的球员，也是新月队史首位在联赛上半场替补进球的球员。他23分钟换下伤退的马丁内利，29分钟接萨默维尔传中右脚破门。该纪录由Opta同日帖确认。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-02 02:30",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/golden_substitute_sultan_mandash_makes_riyadh_derby_history_with_number_10/s1_17790_44786581",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-16",
+      "section": "梅罗",
+      "type": "球迷舆论",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "Sportskeeda 2027-01-01 18:35 UTC刊出，汇总X球迷帖",
+      "title": "胜利球迷赛后痛批萨穆·科斯塔称他不是足球运动员",
+      "speaker": "",
+      "about": [
+        "萨穆·科斯塔",
+        "C罗"
+      ],
+      "quotes": [
+        {
+          "text": "他不是足球运动员。",
+          "original": "He (Samú Costa) is not a football player.",
+          "note": "球迷帖"
+        },
+        {
+          "text": "萨穆·科斯塔……他是我们最大的问题之一。",
+          "original": "Samú Costa.. He is one of the biggest problems we have.",
+          "note": "球迷帖"
+        }
+      ],
+      "content": "德比0比1落败后，Sportskeeda汇总X上胜利球迷对中场萨穆·科斯塔的批评。马内进球因哈姆丹越位被吹，C罗80分钟后被换下，胜利本季联赛主场首败，与榜首差距拉大到6分。胜利下轮1月7日客战法特赫。引用时须注明报道口径。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-02 02:35",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Sportskeeda",
+          "url": "https://www.sportskeeda.com/football/news-he-football-player-fans-slam-cristiano-ronaldo-s-al-nassr-teammate-1-0-loss-al-hilal",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-17",
+      "section": "梅罗",
+      "type": "球迷舆论",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "Sportskeeda 2027-01-01 15:35 UTC刊出",
+      "title": "胜利首发公布后球迷称这场我们赢不了",
+      "speaker": "",
+      "about": [
+        "C罗",
+        "利雅得胜利"
+      ],
+      "quotes": [
+        {
+          "text": "这场我们赢不了。",
+          "original": "We're not winning this one",
+          "note": "球迷对首发的反应，标题引语"
+        },
+        {
+          "text": "我们为每场比赛准备所有球员，今天决定不带其中一些人，但不会给他们压力。我必须保护球员，我们会准备好面对新月。",
+          "original": "We prepare all the players for each game, and we decided not to include some of them today, but we will not put any pressure on them. I have to protect the players, and we will be prepared to face Al Hilal.",
+          "note": "波斯特科格鲁战瓦斯尔后解释轮休，经MaisFutebol转引"
+        }
+      ],
+      "content": "德比首发公布时科曼因战瓦斯尔受伤缺席，胜利后防拼凑，球迷在X提前悲观。波斯特科格鲁此前解释轮休C罗等人是为保护球员备战新月。最终胜利主场0比1落败，球迷预感成真。该反应发生在比赛开球之前。引用时须注明报道口径。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 23:35",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Sportskeeda",
+          "url": "https://www.sportskeeda.com/football/news-we-re-winning-one-al-nassr-fans-react-cristiano-ronaldo-led-side-names-xi-al-hilal-clash",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-18",
+      "section": "梅罗",
+      "type": "对比反差",
+      "storyline": "C罗千球",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "Yardbarker 2027-01-01刊出",
+      "title": "沙媒评德比称假C罗现身，C罗一分钟内连失两机",
+      "speaker": "",
+      "about": [
+        "C罗",
+        "利雅得胜利"
+      ],
+      "quotes": [],
+      "content": "新进展：Yardbarker转载的沙媒复盘以假C罗形容德比表现：44分钟接菲利克斯传中凌空击中横梁，随后一分钟内又接哈姆丹低传打偏，下半场近距离被布努扑出。文章同时指出胜利缺科曼、安杰洛、伊尼戈等多人，右路被特奥与萨默维尔反复打穿。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-02 04:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/a_fake_ronaldo_and_a_depleted_al_nassr_how_did_al_hilal_become_winter_champions_in_the_roshn_saudi_league/s1_17790_44787655",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-19",
+      "section": "梅罗",
+      "type": "对比反差",
+      "storyline": "C罗千球",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "Yardbarker（GOAL syndication）2027-01-01刊出，引OptaArabi",
+      "title": "C罗对新月12场只赢2场进6球，6负并列对单一对手最多",
+      "speaker": "",
+      "about": [
+        "C罗",
+        "利雅得新月"
+      ],
+      "quotes": [],
+      "content": "新进展：Opta数据称这是C罗加盟胜利以来对新月第6负，与对吉达联合6负并列最多，但对新月踢了12场、对联合只踢10场。12次交锋C罗只赢2场、进6球，两场胜仗他都梅开二度。德比失利后他本季联赛仍13球。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-02 03:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/four_years_of_torment_al_hilal_are_ronaldos_historic_nemesis_in_saudi_arabia/s1_17790_44786903",
+          "type": "网站"
+        },
+        {
+          "name": "Olé",
+          "url": "https://www.ole.com.ar/futbol-internacional/cristiano-ronaldo-empezo-ano-piez-izquierdo-perdio-clasico-alhilal-alnasssr-arabia-saudita_0_UuO3CXoCi3.html",
+          "type": "媒体"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-20",
+      "section": "梅罗",
+      "type": "争议冲突",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "LiveScore、AllFootball 2027-01-01刊出",
+      "title": "加里卜补时直红被VAR撤销，马内进球因哈姆丹越位被吹",
+      "speaker": "",
+      "about": [
+        "阿卜杜勒拉赫曼·加里卜",
+        "萨迪奥·马内"
+      ],
+      "quotes": [],
+      "content": "补时第1分钟，替补换下C罗的加里卜阻挡单刀的马赫扎里被直红，VAR发现进攻发起时马内先被犯规，裁判撤销红牌改判胜利任意球。此前马内曾把球打进，但哈姆丹在 build-up 中越位，进球无效；马丁内利开场进球也越位被吹。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-02 03:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "LiveScore",
+          "url": "https://content.lsmedia4.com/en/news/football/more/video-al-hilal-win-riyadh-derby-against-al-nassr-and-pull-clear-at-the-top-of-the-roshn-league-goal/",
+          "type": "网站"
+        },
+        {
+          "name": "AllFootball",
+          "url": "https://www.allfootballapp.com/articles/6406505-al-nassr-0-1-al-hilal",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-21",
+      "section": "梅罗",
+      "type": "球迷舆论",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "AllFootball 2027-01-01刊出并引新月英文官推同日帖",
+      "title": "新月官推赛后发文称有些噩梦永不结束",
+      "speaker": "利雅得新月俱乐部",
+      "about": [
+        "利雅得新月",
+        "C罗"
+      ],
+      "quotes": [
+        {
+          "text": "有些噩梦永不结束。",
+          "original": "Some nightmares never end",
+          "note": "新月英文官推赛后配文"
+        }
+      ],
+      "content": "新月客场1比0胜胜利后，俱乐部英文账号发文有些噩梦永不结束，指向胜利主场联赛对新月自2021年2月后未胜、C罗在阿瓦尔公园球场四次对新月未进球的纪录。原帖链接未在报道中给出，故标仅二手转述。引用时须注明报道口径。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-02 03:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "AllFootball",
+          "url": "https://www.allfootballapp.com/articles/6406505-al-nassr-0-1-al-hilal",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-22",
+      "section": "梅罗",
+      "type": "球迷舆论",
+      "storyline": "C罗千球",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "YallaSport、SoyFutbol 2027-01-01刊出；未检索到C罗本人赛后社媒发文",
+      "title": "C罗替补席神情落寞被拍，赛后未见本人发文",
+      "speaker": "",
+      "about": [
+        "C罗"
+      ],
+      "quotes": [],
+      "content": "新进展：C罗82分钟被换下后坐在替补席神情落寞的画面在社媒传播，报道称他下场前仍向队友交代战术。本次检索未找到C罗本人赛后Instagram或微博发文，也未见他接受混采的报道；个别小站称他因伤主动要求被换下，无主帅或俱乐部确认，标存疑。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-02 04:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "存疑",
+      "image": "",
+      "sources": [
+        {
+          "name": "YallaSport",
+          "url": "https://yallasport.com/en/news/%D8%B5%D9%88%D8%B1-%D8%AD%D8%B2%D9%86-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B3%D8%AA%D8%A8%D8%AF%D8%A7%D9%84%D9%87-%D8%B6%D8%AF-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-1798838364594",
+          "type": "网站"
+        },
+        {
+          "name": "SoyFutbol",
+          "url": "https://www.soyfutbol.com/en/news/cristiano-ronaldo-gets-trolled-with-messi-chants-after-al-nassrs-loss-to-al-hilal-what-happened-20270101-0025.html",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-23",
+      "section": "梅罗",
+      "type": "剧情线",
+      "storyline": "C罗合同年去留",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "World Soccer Talk 2027-01-01刊出",
+      "title": "C罗合同进最后半年，罗马诺称目前没有去其他俱乐部的谈话",
+      "speaker": "法布里齐奥·罗马诺",
+      "about": [
+        "C罗",
+        "利雅得胜利"
+      ],
+      "quotes": [
+        {
+          "text": "目前完全没有关于克里斯蒂亚诺去其他俱乐部踢球的谈话。",
+          "original": "At the moment there is no conversation at all about Cristiano going to play in another club.",
+          "note": "罗马诺在DAZN节目中说"
+        },
+        {
+          "text": "这件事由技术委员会决定。他们来决定。这些是为时过早的事，属于我们的技术职权。",
+          "original": "This matter rests with the technical committee. They are the ones who will decide. These are premature matters and fall under our technical purview.",
+          "note": "胜利主席艾哈迈德·苏丹谈续约"
+        }
+      ],
+      "content": "新进展：1月1日起C罗可与沙特外俱乐部谈预合同，合同2027年6月30日到期。WST汇总三条路径：续约一年至2028、退役转管理层或大使、加盟他队；沙特记者穆赖塞尔称续约概率90%，俱乐部与球员均未官宣。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 20:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "World Soccer Talk",
+          "url": "https://worldsoccertalk.com/news/cristiano-ronaldo-faces-major-career-decision-in-2027-as-al-nassr-contract-approaches-expiration/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-24",
+      "section": "梅罗",
+      "type": "剧情线",
+      "storyline": "迷你罗进利雅得胜利一线队",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "YallaSport 2027-01-01刊出汇总罗马诺说法",
+      "title": "迷你罗三年职业合同至2029谈判中，罗马诺否认百万欧年薪",
+      "speaker": "法布里齐奥·罗马诺",
+      "about": [
+        "迷你罗",
+        "C罗"
+      ],
+      "quotes": [],
+      "content": "新进展：报道称胜利正为16岁迷你罗准备至2029年的三年职业合同，罗马诺确认谈判在进行，但称100万欧元年薪说法不准确，薪水与其他年轻人看齐。合同仍未官宣、未注册一线队，父子同场仍停留在训练层面。合同与一线队注册均未官宣。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 08:45",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "YallaSport",
+          "url": "https://yallasport.com/en/news/%D9%85%D9%88%D9%82%D9%81-%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D9%8A%D8%A7%D9%86%D9%88-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%84-%D8%B9%D9%86-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-1798765624304",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-25",
+      "section": "梅罗",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "AllFootball 2027-01-01 07:37 UTC刊出",
+      "title": "西尔维斯特加盟胜利电视台与C罗重聚称 Nassr TV 今天上线",
+      "speaker": "米卡埃尔·西尔维斯特",
+      "about": [
+        "C罗",
+        "利雅得胜利"
+      ],
+      "quotes": [
+        {
+          "text": "嘿，胜利球迷们，激动人心的消息，Nassr TV今天上线。加入我们看独家内容、集锦和一切关于胜利的。别错过。",
+          "original": "Hey Nasswaris, exciting news, Nassr TV is launching today. Join us for exclusive content, highlights and all Al-Nassr. Don't miss out.",
+          "note": ""
+        }
+      ],
+      "content": "曼联旧将西尔维斯特在社媒宣布加入利雅得胜利自有电视台，与16年前离开曼联后分道扬镳的C罗重聚。AllFootball同篇混入旧赛季内容，C罗进球数等数字已过时，只收西尔维斯特本人宣布句。该宣布发生在德比赛日当天。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 15:37",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "AllFootball",
+          "url": "https://m.allfootballapp.com/news/EPL/Man-Utd-icon-reunites-with-Ronaldo-in-new-job---16-years-after-leaving-club/3576533",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-26",
+      "section": "梅罗",
+      "type": "球星表态",
+      "storyline": "梅西去向和退役",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "Pasión Fútbol、SoyFutbol、Heavy 2027-01-01刊出英文版",
+      "title": "梅西穿莱昂内斯训练服照片1月1日在英文站传播，迈阿密1月5日集训",
+      "speaker": "",
+      "about": [
+        "梅西",
+        "迈阿密国际"
+      ],
+      "quotes": [],
+      "content": "新进展：梅西12月31日在富内斯埃斯坦西亚·丹菲尔德穿家族俱乐部莱昂内斯FC训练服训练的照片，1月1日被多家英文站跟进，并澄清这不是转会。梅西在莱昂内斯无正式职务，哥哥马蒂亚斯任主席；他1月3日前留在罗萨里奥，1月5日回迈阿密集训。",
+      "said_at": "2026-12-31",
+      "surfaced_at": "2027-01-01 20:37",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Pasión Fútbol",
+          "url": "https://www.pasionfutbol.com/en/news/lionel-messi-trains-at-family-owned-leones-fc-during-rosario-vacation-before-returning-to-inter-miami-20270101-0006.html",
+          "type": "网站"
+        },
+        {
+          "name": "Heavy",
+          "url": "https://heavy.com/sports/soccer/is-lionel-messi-leaving-inter-miami-new-photo-explained/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-27",
+      "section": "梅罗",
+      "type": "剧情线",
+      "storyline": "梅西去向和退役",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "Olé 2027-01-01刊出2027赛历",
+      "title": "梅西2027首战定1月19日纪念碑对河床，2月16日中北美冠首回合",
+      "speaker": "",
+      "about": [
+        "梅西",
+        "迈阿密国际",
+        "河床"
+      ],
+      "quotes": [],
+      "content": "新进展：Olé1月1日公布梅西2027赛程：1月5日迈阿密季前集训，1月19日在纪念碑球场友谊赛对河床，2月中旬中北美冠军杯对卡塔希内斯，2月19日MLS主场对辛辛那提。个别报道对中北美冠军杯首回合日期说法不一，引用时须再核官方赛程。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-02 04:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Olé",
+          "url": "https://www.ole.com.ar/messi/vuelve-jugar-lionel-messi-calendario-2027-partidos-inter-miami-mls_0_tgBkKca4SF.html",
+          "type": "媒体"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-28",
+      "section": "梅罗",
+      "type": "球星表态",
+      "storyline": "梅西去向和退役",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "TNT Sports Argentina 2027-01-01刊出",
+      "title": "帕雷德斯发20张照片告别2026称我还有梦想没实现",
+      "speaker": "莱安德罗·帕雷德斯",
+      "about": [
+        "梅西",
+        "博卡青年"
+      ],
+      "quotes": [
+        {
+          "text": "祝你们2027年健康、平安、充满爱。希望你们实现每一个梦想。就我而言，还有梦想没实现。",
+          "original": "Les deseo un 2027 lleno de salud, paz y amor. Ojalá puedan cumplir cada uno de sus sueños. Por mi parte, todavía quedan por cumplir",
+          "note": ""
+        }
+      ],
+      "content": "新进展：刚当选美洲之王的帕雷德斯在Instagram发20张2026照片，其中含与梅西合影及世界杯对埃及的救险画面。他被指目标是随博卡赢解放者杯，并须服完FIFA在世界杯决赛后追加的停赛剩余场次。相关数字以报道口径为准，引用时须注明来源与日期。",
+      "said_at": "2026-12-31",
+      "surfaced_at": "2027-01-01 20:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "TNT Sports Argentina",
+          "url": "https://tntsports.com.ar/amp/ligaprofesional/mensaje-leandro-paredes-ilusiona-boca-20270101-0004.html",
+          "type": "媒体"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-29",
+      "section": "梅罗",
+      "type": "剧情线",
+      "storyline": "梅西去向和退役",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "多家西语站2027-01-01刊出三人加盟细节",
+      "title": "埃尔登塞冬窗三人细节确认：皮诺超200万欧，加西亚20万欧解约金",
+      "speaker": "",
+      "about": [
+        "梅西",
+        "马丁·皮诺"
+      ],
+      "quotes": [],
+      "content": "新进展：埃尔登塞1月1日确认三名进攻引援：皮诺自戈多伊克鲁斯加盟，转会费超200万欧、合同至2030年6月；阿莱克西斯·加西亚以20万欧解约金自圣安德鲁加盟；佐藤龙之介自瓦伦西亚租借至季末无买断。皮诺转会费与此前约100万美元说法不一，引用须注明口径。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 20:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "存疑",
+      "image": "",
+      "sources": [
+        {
+          "name": "Nuncia",
+          "url": "https://www.nuncia.news/nota/los-tres-refuerzos-con-los-que-uno-de-los-equipos-de-messi-busca-revolucionar-su-ataque-tira-de-la-chequera",
+          "type": "媒体"
+        },
+        {
+          "name": "EstoEsChat",
+          "url": "https://www.estoeschat.com/noticias/eldense-refuerza-su-ataque-con-tres-fichajes-pino-garcia-y-sato-2027-01-01/",
+          "type": "媒体"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-30",
+      "section": "梅罗",
+      "type": "对比反差",
+      "storyline": "姆巴佩追赶梅罗纪录",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "messivsronaldo.football 2027-01-01更新数据",
+      "title": "姆巴佩28岁461球领先同龄C罗403球，但落后同龄梅西508球",
+      "speaker": "",
+      "about": [
+        "基利安·姆巴佩",
+        "C罗",
+        "梅西"
+      ],
+      "quotes": [],
+      "content": "截至2027年1月1日数据站统计：姆巴佩生涯461球，28岁时领先同龄C罗的403球达58球，但落后同龄梅西508球。C罗28岁后进589球，总数992球，姆巴佩距追平现总数还差531球。口径为正式比赛，引用须注明数据站来源。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-02 04:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Messi vs Ronaldo",
+          "url": "https://messivsronaldo.football/ronaldo-vs-mbappe",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-31",
+      "section": "梅罗",
+      "type": "对比反差",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "Bolavip 2027-01-01刊出",
+      "title": "梅西2027可追任意球纪录：76球距马塞利尼奥78球差2球",
+      "speaker": "",
+      "about": [
+        "梅西",
+        "C罗"
+      ],
+      "quotes": [],
+      "content": "Bolavip盘点2027可破纪录：梅西任意球76球，距马塞利尼奥·卡里奥卡78球差2球追平；迈阿密出场126次，距队史纪录保持者诺亚·艾伦133次差7场。C罗头球162个与麦格罗里并列，再进1个独占纪录，千球差8球。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-02 04:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Bolavip",
+          "url": "https://bolavip.com/en/soccer/the-biggest-records-cristiano-ronaldo-and-lionel-messi-can-break-in-2027",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-32",
+      "section": "梅罗",
+      "type": "对比反差",
+      "storyline": "C罗千球",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "Bolavip 2027-01-01 08:00 ET刊出",
+      "title": "梅罗2027冲千球距离：C罗差8球，梅西差63球",
+      "speaker": "",
+      "about": [
+        "C罗",
+        "梅西"
+      ],
+      "quotes": [],
+      "content": "新进展：2027开年两人距千球分别为C罗8球、梅西63球，相差55球。梅西2026年50场41球，冲千需近两倍于去年产量；C罗2026年49场34球，Sporting News推算千球可能在2至3月。德比未进球后C罗仍992球。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 21:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Bolavip",
+          "url": "https://bolavip.com/en/soccer/how-many-goals-do-cristiano-ronaldo-and-lionel-messi-need-in-2027-to-reach-1000",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-33",
+      "section": "梅罗",
+      "type": "对比反差",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "Nogomania 2026-12-30刊出，近72小时传播",
+      "title": "拉菲尼亚西甲17场24球，场均效率高于梅西50球赛季",
+      "speaker": "",
+      "about": [
+        "拉菲尼亚",
+        "梅西",
+        "基利安·姆巴佩"
+      ],
+      "quotes": [],
+      "content": "拉菲尼亚本季西甲17场24球领跑射手榜，领先姆巴佩17球达7球，场均1.41球，高于梅西2011-12赛季50球的场均1.35球与C罗2014-15赛季48球的1.37球。剩余20轮若全勤按此效率约52球，距追平梅西纪录还差26球。",
+      "said_at": "2026-12-30",
+      "surfaced_at": "2027-01-01 12:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Nogomania",
+          "url": "https://en.nogomania.com/read/Raphinha-is-Mbappe-s-nightmare-and-Messi-s-historic-record-is-next-in-his-sights",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-34",
+      "section": "梅罗",
+      "type": "名人评价",
+      "storyline": "C罗退出国家队",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "Al Jazeera长文2027-01-01被转载传播",
+      "title": "卡拉格称C罗想让主帅说他把贝利马拉多纳级别球员放替补席",
+      "speaker": "杰米·卡拉格",
+      "about": [
+        "C罗",
+        "豪尔赫·热苏斯"
+      ],
+      "quotes": [
+        {
+          "text": "他想让主教练出来说，我把一个贝利和马拉多纳级别的球员放在了替补席上。",
+          "original": "He wanted the manager to go out and say ‘I've put a player on the bench at the calibre of Pele and [Diego] Maradona,'",
+          "note": "卡拉格在The Overlap播客中说，经Al Jazeera转引"
+        }
+      ],
+      "content": "新进展：Al Jazeera1月1日长文复盘C罗葡萄牙生涯苦涩终章，称其234场146球退役、告别赛日期截至1月1日仍未宣布，并引卡拉格在The Overlap对他与热苏斯矛盾的解读。卡拉格原话录制日期未注明。",
+      "said_at": "2026-11",
+      "surfaced_at": "2027-01-02 01:20",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Tempix（转载）",
+          "url": "https://tempix.pages.dev/sports/2026/11/6/cristiano-ronaldo-portugal-retirement-jorge-jesus-manchester-united",
+          "type": "媒体"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-35",
+      "section": "梅罗",
+      "type": "往事旧闻",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "AllFootball 2027-01-01再刊2022年旧闻",
+      "title": "费迪南德2022年谈C罗拒替补称能理解他觉得被不尊重",
+      "speaker": "里奥·费迪南德",
+      "about": [
+        "C罗",
+        "曼联"
+      ],
+      "quotes": [
+        {
+          "text": "他会说，我本会处理得不同。我在准备自己，让我上五分钟、两分钟，那是不尊重的，就像对曼城那样，为什么现在又这样。",
+          "original": "He would say 'I'd handle it differently. I'm preparing myself to get right, throwing me five minutes and two minutes there', it was disrespectful against Manchester City to bring me on for a few minutes' so why's it not",
+          "note": "费迪南德转述C罗可能的想法"
+        }
+      ],
+      "content": "旧素材回收：2022年C罗对热刺拒绝替补登场事件后，费迪南德曾谈自己对C罗反应的理解，相关旧闻1月1日被AllFootball再刊。said_at按2022年记，引用时须标明为旧话再刊，不得写成近日表态。",
+      "said_at": "2022-10",
+      "surfaced_at": "2027-01-01 17:49",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "AllFootball",
+          "url": "https://m.allfootballapp.com/news/EPL/Manchester-United-legend-Rio-Ferdinand-has-theory-on-Cristiano-Ronaldo-reaction-after-Tottenham-incident/2936796",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-36",
+      "section": "梅罗",
+      "type": "赛场热点",
+      "storyline": "C罗千球",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "World Soccer Talk 2027-01-01刊出",
+      "title": "托尼停赛缺席同轮，C罗德比未进球错失缩小射手榜差距",
+      "speaker": "",
+      "about": [
+        "C罗",
+        "伊万·托尼",
+        "优素福·恩内斯里"
+      ],
+      "quotes": [],
+      "content": "新进展：第17轮托尼停赛缺席，未能扩大射手榜领先优势，仍以20球领跑。C罗德比未进球停在13球，恩内斯里打进第14球升至第二。C罗下一次进球机会是1月7日客战法特赫，千球距离仍差8球。相关数字以报道口径为准，引用时须注明来源与日期。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-02 03:30",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "World Soccer Talk",
+          "url": "https://worldsoccertalk.com/news/cristiano-ronaldos-al-nassr-see-historic-103-game-scoring-streak-end-in-riyadh-derby-loss-to-al-hilal/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-37",
+      "section": "梅罗",
+      "type": "赛场热点",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "House of Saud 2027-01-01刊出",
+      "title": "新月客场32场联赛不败追平纪录，德比交锋18胜10负9平",
+      "speaker": "",
+      "about": [
+        "利雅得新月",
+        "利雅得胜利",
+        "C罗"
+      ],
+      "quotes": [],
+      "content": "新月德比获胜后客场联赛32场不败，追平吉达国民纪录，期间24胜8平。两队职业联赛37次交锋新月18胜、胜利10胜、9平，从未0比0；本场是新月第三次1比0赢下德比。胜利主场九连胜纪录同时告终。相关数字以报道口径为准，引用时须注明来源与日期。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-02 04:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "House of Saud",
+          "url": "https://houseofsaud.com/al-hilal-beat-al-nassr-sultan-mandash-riyadh-derby-2027/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-38",
+      "section": "国际足球",
+      "type": "争议冲突",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "Soccerway（2027-01-01）、Sky Sports赛报（2027-01-01）2家英文站报道",
+      "title": "莫耶斯称埃弗顿1比3负利兹联后仍能扭转局面，冬窗引援本应在夏天完成",
+      "speaker": "大卫·莫耶斯",
+      "about": [
+        "埃弗顿",
+        "利兹联"
+      ],
+      "quotes": [
+        {
+          "text": "我们送了三个非常糟糕的球。其中一个是我们十人时丢的第三球，我觉得那不公平，但我们本该做得好得多。",
+          "original": "We gave away three really bad goals. One when we were down to 10-men - the third one - which I think is unfair, but I still think we should have done a lot better",
+          "note": "赛后谈丢球"
+        },
+        {
+          "text": "我们需要尽一切努力，也需要球迷帮助我们。我们正处在一个不愿身处的时期，但我们会走出来，我毫不怀疑。",
+          "original": "We need to do everything we can, we need the crowd to help us all. We are certainly in a period we wish we weren't but we will come through it, I have no doubt about that.",
+          "note": "谈球队低迷"
+        },
+        {
+          "text": "如果可能我们想现在就把人引进，但说实话我们真的想在夏天引进，那才是该完成的时候。我们在这个时期很挣扎。",
+          "original": "We'd like them in now if possible but to be fair we really wanted them in the summer, that is when we needed it to be done. We have struggled in this period.",
+          "note": "谈一月引援"
+        }
+      ],
+      "content": "2027年1月1日埃弗顿客场1比3负利兹联，联赛九场不胜、距降级区六分。莫耶斯赛后既批评三个丢球，又公开承认冬窗补强本应在夏天完成；埃弗顿此前被报道获准与西班牙人前锋罗伯托·费尔南德斯谈判，冬窗压力集中到主帅身上。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-02 06:56",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Soccerway",
+          "url": "https://uk.soccerway.com/news/football-premier-league-moyes-backs-everton-to-turn-it-around-as-poor-form-continues-with-leeds-defeat/On1OdPeo/",
+          "type": "网站"
+        },
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13626788/leeds-3-1-everton-dominic-calvert-lewin-shines-and-jordan-pickford-has-difficult-night-as-daniel-farkes-move-fourth",
+          "type": "媒体"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-39",
+      "section": "国际足球",
+      "type": "赛场热点",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "利兹联官网（2027-01-01）刊出赛后原话，未见3家以上英文站同题",
+      "title": "法尔克称利兹联3比1胜埃弗顿没有清醒警告，卡尔弗特-勒温心里有火",
+      "speaker": "丹尼尔·法尔克",
+      "about": [
+        "利兹联",
+        "卡尔弗特-勒温"
+      ],
+      "quotes": [
+        {
+          "text": "祝贺小伙子们又赢下重要一场，表现非常有统治力。",
+          "original": "Compliments to the boys for another important win and a very dominant performance",
+          "note": "赛后谈全队"
+        },
+        {
+          "text": "完美结束2026年，我签了合同，一切都为2027年好开局做好准备，这种时候常常会有清醒警告。今天没有，小伙子们全神贯注。",
+          "original": "Flawless home record, perfect ending of 2026, I signed the contract, everything prepared for a great start to 2027 and quite often there's a wake-up call. Not today, the boys were on it.",
+          "note": "谈续约后首战"
+        },
+        {
+          "text": "他心里有火，对一支你效力过几年的俱乐部这很正常，但我觉得他找到了很好的平衡。这里人人都爱他。",
+          "original": "He had fire in the heart, which is normal against a club you played for for a few years but I think he found a good balance. Everyone loves him here.",
+          "note": "谈卡尔弗特-勒温"
+        }
+      ],
+      "content": "2027年1月1日利兹联主场3比1胜埃弗顿，升至英超第四。法尔克12月31日刚续约至2029年，赛后把胜利与续约、主场不败和新年开局连在一起，并单独解释卡尔弗特-勒温面对旧主的情绪平衡。利兹联官网为原始出处。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-02 05:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "已核原始出处",
+      "image": "",
+      "sources": [
+        {
+          "name": "利兹联官网（原始）",
+          "url": "https://www.leedsunited.com/en/news/farke-on-leeds-united-performance-and-calvert-lewins-fire-against-former-club-everton",
+          "type": "原始"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-40",
+      "section": "国际足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "巴萨官网、Cadena SER、Claro Sports均于2027-01-01报道；英文足球站家数未达3家",
+      "title": "弗利克称亚马尔可出战1月2日西班牙人德比且可能首发，巴尔德百分百投入",
+      "speaker": "汉斯·弗利克",
+      "about": [
+        "亚马尔",
+        "巴塞罗那",
+        "巴尔德"
+      ],
+      "quotes": [
+        {
+          "text": "他对德比很有动力，和所有人一样。明天他能踢，我不知道多少分钟，也不知道是否从一开始，但他可能首发。",
+          "original": "Está motivado para el derbi, como todos. Podrá jugar mañana, no sé cuántos minutos y no sé si desde el inicio, pero podría ser titular",
+          "note": "1月1日赛前发布会谈亚马尔"
+        },
+        {
+          "text": "亚历杭德罗百分百投入俱乐部，这正是我对他的要求。他不会有问题。",
+          "original": "Alejandro está comprometido al 100% con el club y es lo que quiero de él. No habrá problemas con él",
+          "note": "谈巴尔德未来传闻"
+        },
+        {
+          "text": "德比永远是德比，踢西班牙人从来不容易。重要的是知道现场会是什么气氛，我们必须证明已做好准备。",
+          "original": "Un derbi siempre es un derbi, y jugar contra el Espanyol nunca es fácil. Es importante saber qué ambiente habrá. Tenemos que demostrar que estamos preparados",
+          "note": "谈德比"
+        }
+      ],
+      "content": "新进展：亚马尔12月30日、31日随巴萨合练后，弗利克1月1日赛前发布会确认他、霍安·加西亚与埃里克·加西亚可出战1月2日客场对西班牙人的德比。亚马尔自12月2日对马竞受伤后缺席近一个月，弗利克未定首发与分钟数。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 21:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "已核原始出处",
+      "image": "",
+      "sources": [
+        {
+          "name": "巴塞罗那官网（原始）",
+          "url": "https://www.fcbarcelona.es/es/noticias/4630063/hansi-flick-eric-joan-y-lamine-yamal-estan-disponibles-para-el-derbi",
+          "type": "原始"
+        },
+        {
+          "name": "Cadena SER",
+          "url": "https://cadenaser.com/nacional/2027/01/01/flick-abre-la-puerta-a-lamine-yamal-para-el-derbi-podria-ser-titular-cadena-ser/",
+          "type": "媒体"
+        },
+        {
+          "name": "Claro Sports",
+          "url": "https://www.clarosports.com/futbol/laliga/hansi-flick-abre-la-puerta-a-la-titularidad-de-lamine-yamal-en-el-derbi-ante-el-espanyol/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-41",
+      "section": "国际足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "AS、El1900、FútbolFantasy均于2027-01-01报道；英文足球站家数未达3家",
+      "title": "萨拉比亚称西班牙人能伤害巴萨并赢下德比，罗伯托想留队且不着急",
+      "speaker": "埃德尔·萨拉比亚",
+      "about": [
+        "西班牙人",
+        "巴塞罗那",
+        "罗伯托·费尔南德斯"
+      ],
+      "quotes": [
+        {
+          "text": "我们相信能伤害他们，相信能赢他们。",
+          "original": "Creemos que podemos hacerles daño, creemos que podemos ganarles",
+          "note": "1月1日德比赛前发布会"
+        },
+        {
+          "text": "他想留在这里，他知道自己在这里表现非常出色。他很开心，不着急。",
+          "original": "Él quiere quedarse, él sabe que aquí está dando un grandísimo rendimiento. Es feliz y no tiene prisa",
+          "note": "谈罗伯托·费尔南德斯未来"
+        },
+        {
+          "text": "我是个绝对幸运的人，前几天我们还和球员谈到，有数百万人愿意付钱站在我们将要站的位置。",
+          "original": "Soy un absoluto privilegiado y el otro dia hablamos con los futbolistas de los millones de personas que pagarían por estar donde vamos a estar nosotros",
+          "note": "谈德比体验"
+        }
+      ],
+      "content": "西班牙人主帅萨拉比亚1月1日在德比赛前发布会表态球队能赢巴萨，并回应前锋罗伯托·费尔南德斯的冬窗传闻，称球员想留队。埃弗顿此前被报道愿触发其解约条款，曼联也曾与他联系，萨拉比亚的表态成为德比前冬窗焦点。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-02 00:42",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "AS",
+          "url": "https://as.com/futbol/eder-sarabia-roberto-quiere-quedarse-es-feliz-y-no-tiene-prisa-f202701-n/",
+          "type": "媒体"
+        },
+        {
+          "name": "El1900",
+          "url": "https://el1900.com/eder-sarabia-podemos-dano-barca-y-ganarle-espanyol/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-42",
+      "section": "国际足球",
+      "type": "名人评价",
+      "storyline": "曼联保级危机",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "Yardbarker于2027-01-01刊出，未见3家以上英文站同题",
+      "title": "许尔策勒称曼联按数据不该排在现在位置，波切蒂诺做得很出色",
+      "speaker": "法比安·许尔策勒",
+      "about": [
+        "曼联",
+        "波切蒂诺",
+        "布莱顿"
+      ],
+      "quotes": [
+        {
+          "text": "当你看他们的数据，他们不该在那里。按他们的踢法、质量和数据，他们肯定应在积分榜更好位置。",
+          "original": "When you see their stats, they don't deserve to be there. They definitely should be in a better position in the table regarding how they play, their quality, and the stats",
+          "note": "1月1日布莱顿对曼联赛前"
+        },
+        {
+          "text": "你需要在英超恰当时刻有一点运气，而他们没有。",
+          "original": "You need a little luck at the right moment in the Premier League, and they haven't had that.",
+          "note": "谈曼联处境"
+        },
+        {
+          "text": "总体我很佩服波切蒂诺。如果你有那样的教练生涯，说明你很多事做对了。",
+          "original": "Overall I'm impressed by Pochettino. If you have that career as a coach then you've done a lot of things right",
+          "note": "谈波切蒂诺"
+        }
+      ],
+      "content": "新进展：曼联两连胜升至第15后，布莱顿主帅许尔策勒1月1日在1月2日主场对曼联赛前公开为对手排名辩护，称数据不支持曼联圣诞垫底，并点出跑动、冲刺与对阿森纳下半场等改善迹象。布莱顿当时第3、34分，曼联15名、17分。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-02 04:01",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/brighton_boss_surprises_manchester_united_with_comments_ahead_of_saturday_clash/s1_17790_44786999",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-43",
+      "section": "国际足球",
+      "type": "球星表态",
+      "storyline": "曼联保级危机",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "BBC Sport原话经英文站于2027-01-01转引，未见3家以上英文站同题",
+      "title": "梅努称曼联已理解波切蒂诺要求，周中苦练让比赛更容易",
+      "speaker": "科比·梅努",
+      "about": [
+        "曼联",
+        "波切蒂诺"
+      ],
+      "quotes": [
+        {
+          "text": "我觉得已经通了，教练一直想传达给我们的所有东西都通了。",
+          "original": "I think it's clicked, everything the manager's been getting across to us",
+          "note": "接受BBC Sport采访"
+        },
+        {
+          "text": "我们有更多时间在训练场，两周没有周中比赛，现在我觉得一切都合在一起了。",
+          "original": "We've had more time on the training pitch with two weeks of no midweek games, and now I feel like it's all coming together",
+          "note": "谈两连胜原因"
+        },
+        {
+          "text": "我们还没完成，不能看太远。我们必须像这样继续下去。",
+          "original": "We're not done yet, though, and we can't look too far ahead. We have to carry on like this",
+          "note": "谈保级形势"
+        }
+      ],
+      "content": "新进展：曼联2比0胜森林、2比0胜桑德兰取得赛季首次联赛连胜后，梅努1月1日被BBC Sport引述称全队已理解波切蒂诺的高位逼抢与强度要求。波切蒂诺12月30日称梅努是世界最佳中场之一的原话已收，本条只收梅努本人新句。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 18:19",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Hecta Media",
+          "url": "https://www.hectamedia.com/mainoo-man-utd-have-clicked-under-pochettino/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-44",
+      "section": "国际足球",
+      "type": "球星表态",
+      "storyline": "曼联保级危机",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "英文站于2027-01-01转引发布会，未见3家以上英文站同题",
+      "title": "波切蒂诺称曼联能开始客场赢球，库尼亚伤情信息不能分享",
+      "speaker": "毛里西奥·波切蒂诺",
+      "about": [
+        "曼联",
+        "库尼亚",
+        "布莱顿"
+      ],
+      "quotes": [
+        {
+          "text": "是的，一步一步，慢慢来。",
+          "original": "Yes, step by step, little by little",
+          "note": "被问客场信心"
+        },
+        {
+          "text": "伤员太多。",
+          "original": "too many injured players",
+          "note": "解释客场战绩"
+        },
+        {
+          "text": "我有全部信息。我不能分享，那是私人的。",
+          "original": "I have the whole information. I cannot share, that is private",
+          "note": "被问库尼亚伤情"
+        }
+      ],
+      "content": "新进展：曼联1月2日客战布莱顿前，波切蒂诺1月1日发布会被问赛季四场联赛胜利全在主场、库尼亚自对阿森纳后缺席等问题。他称伤员回归后球队会好很多、能开始客场赢球，但拒绝公开库尼亚具体伤情，只说仍未合练。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 20:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Mav Jones",
+          "url": "https://mavjones.com/brighton-manchester-united-pochettino-press-conference-cunha-private-hurzeler-dont-deserve-to-be-there/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-45",
+      "section": "国际足球",
+      "type": "名人评价",
+      "storyline": "曼城裁决后续",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "曼城官网于2027-01-01刊出，未见3家以上英文站同题",
+      "title": "马雷斯卡称接替成功主帅后重建很难，外界看不见但自己很开心",
+      "speaker": "恩佐·马雷斯卡",
+      "about": [
+        "曼城",
+        "莫耶斯",
+        "德泽尔比"
+      ],
+      "quotes": [
+        {
+          "text": "只换主帅而阵容相同时，完全是另一回事。当你换主帅又换球员，你必须重建一切。",
+          "original": "it's a completely different thing when you change manager but the squad is the same. When you change the manager and you change players, you have to rebuild everything",
+          "note": "谈与莫耶斯交流"
+        },
+        {
+          "text": "我非常开心，即使外界的人看不见。",
+          "original": "I'm very happy, even if people from the outside they don't see",
+          "note": "谈执教曼城首季"
+        },
+        {
+          "text": "我认识罗比30多年了。我们曾在米兰同一青训学院，之后一直保持联系。",
+          "original": "I've known Robi for more than 30 years. We used to play in the same academy — at Milan — and we've stayed in touch ever since",
+          "note": "谈1月3日对热刺主帅德泽尔比"
+        }
+      ],
+      "content": "新进展：曼城0比0平埃弗顿后，马雷斯卡1月1日在对热刺赛前谈到与莫耶斯交流接替传奇主帅的难度，称换帅又换阵容等于重建一切。曼城当时落后榜首阿森纳六分，裁决仍未公布；本条不重复此前哈兰德休息与多纳鲁马原话。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 19:10",
+      "cn_coverage": "未见中文报道",
+      "verify": "已核原始出处",
+      "image": "",
+      "sources": [
+        {
+          "name": "曼城官网（原始）",
+          "url": "https://www.mancity.com/news/mens/enzo-maresca-202627-manchester-city-tottenham-written-preview-63934394",
+          "type": "原始"
+        },
+        {
+          "name": "AllFootball",
+          "url": "https://www.allfootballapp.com/stories/ar_JIZhcKqBkag9-maresca-de-zerbi-i-have-stayed",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-46",
+      "section": "国际足球",
+      "type": "球星表态",
+      "storyline": "曼城裁决后续",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "AllFootball于2027-01-01刊出发布会转录，未见3家以上英文站同题",
+      "title": "马雷斯卡称冬窗是否引援取决于球员是否要求离队，目前无人提出",
+      "speaker": "恩佐·马雷斯卡",
+      "about": [
+        "曼城"
+      ],
+      "quotes": [
+        {
+          "text": "至于一月做不做事还是等到夏天，我们会看，但目前我们对需要补强哪个位置没有清晰想法，因为这很大程度取决于球员决定或要求离队。",
+          "original": "As for whether we'll do anything in January or wait until the summer, we'll see, but at the moment we don't have a clear idea of any position we need to strengthen, because it depends a lot on players deciding or asking to leave",
+          "note": "1月1日冬窗开启日发布会"
+        },
+        {
+          "text": "不，到目前为止没有球员要求离队。",
+          "original": "No, so far no player has asked to leave",
+          "note": "被问队内离队意愿"
+        }
+      ],
+      "content": "新进展：冬窗1月1日开启当天，马雷斯卡被问与足球总监维亚纳谈引援情况，称曼城尚无明确补强位置、要看是否有人要求离队，并确认暂无人提出。曼城上诉裁决预计1月20日前后，俱乐部此前称裁决阴影不影响引援。该条为本窗新发言，与基线已收原话不重复。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 20:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "AllFootball",
+          "url": "https://www.allfootballapp.com/stories/ar_JIZhcKqBkag9-maresca-de-zerbi-i-have-stayed",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-47",
+      "section": "国际足球",
+      "type": "争议冲突",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "Football London于2027-01-01刊出发布会全文，未见3家以上英文站同题",
+      "title": "哈维·阿隆索称福法纳一月离队不在计划，切尔西禁球员玩英超梦幻足球",
+      "speaker": "哈维·阿隆索",
+      "about": [
+        "切尔西",
+        "福法纳"
+      ],
+      "quotes": [
+        {
+          "text": "我认为那是非常重要的一步，因为韦斯利会被需要。我们需要他，需要他处在最佳心态。",
+          "original": "I think it was a very important step because Wesley is going to be needed. We need him. We need him in the best possible mindset",
+          "note": "谈福法纳道歉"
+        },
+        {
+          "text": "不，不在计划中。",
+          "original": "No, no, it's not in the plans",
+          "note": "被问福法纳一月是否离队"
+        },
+        {
+          "text": "这是俱乐部的决定。在竞争如此激烈的联赛，我们不能给任何人优势。我们必须严格、职业。",
+          "original": "It came from the club. It's important because we are in a very competitive league and we can't give any advantage to anyone. We need to be strict and professional",
+          "note": "谈禁玩英超梦幻足球"
+        }
+      ],
+      "content": "切尔西1月3日主场对纽卡赛前，哈维·阿隆索在1月1日刊出的发布会中回应福法纳道歉与冬窗去留，称离队不在计划；他还确认俱乐部禁止球员玩英超梦幻足球以免泄露优势。福法纳12月29日道歉原话已收，本条只收阿隆索回应。",
+      "said_at": "2026-12-31",
+      "surfaced_at": "2027-01-01 21:26",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Football London",
+          "url": "https://www.football.london/chelsea-fc/news/every-word-xabi-alonso-said-35125479",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-48",
+      "section": "国际足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "纽卡斯尔联官网于2027-01-01刊出，未见3家以上英文站同题",
+      "title": "雅伊斯勒称伯恩停赛是重大损失，博特曼迎来证明自己的大机会",
+      "speaker": "马蒂亚斯·雅伊斯勒",
+      "about": [
+        "纽卡斯尔联",
+        "伯恩",
+        "博特曼"
+      ],
+      "quotes": [
+        {
+          "text": "这是重大损失，肯定是，因为他是场上场下纯粹的领袖。那件事本不该发生，这最让人沮丧。",
+          "original": "It's a big loss, definitely, as he's a pure leader on the pitch and off the pitch. The occasion itself should not have happened, that's the frustrating part",
+          "note": "谈伯恩红牌停赛三场"
+        },
+        {
+          "text": "这是大机会。每个球员都有机会站出来，也有机会成为首发。",
+          "original": "It's a big opportunity. Every player has the opportunity to show up, and every player has the opportunity then also to be a starter",
+          "note": "谈博特曼顶替"
+        },
+        {
+          "text": "他们越来越稳定，对想怎么踢有清晰想法。阵容惊人，深度十足，轮换也不丢质量。",
+          "original": "They're getting more and more stable, with a clear idea of how they want to play football. An amazing squad - so much depth in the squad. They can rotate without losing any quality",
+          "note": "评价切尔西"
+        }
+      ],
+      "content": "纽卡1月3日客战切尔西前，主帅雅伊斯勒1月1日谈伯恩对森林红牌停赛三场与博特曼顶替机会，并评价哈维·阿隆索的切尔西越来越稳定。伯恩红牌与雅伊斯勒赛后质疑界外球原话已收，本条为赛前新发言。该条为本窗新发言，与基线已收原话不重复。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 22:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "已核原始出处",
+      "image": "",
+      "sources": [
+        {
+          "name": "纽卡斯尔联官网（原始）",
+          "url": "https://www.newcastleunited.com/en/news/matthias-jaissles-team-news-update-opportunity-for-botman-at-chelsea",
+          "type": "原始"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-49",
+      "section": "国际足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "Sportskeeda、This Is Anfield于2027-01-01报道，未见3家以上英文站同题",
+      "title": "伊劳拉称利物浦冬窗预计有动静，基耶萨和所有球员一样想踢球",
+      "speaker": "安东尼·伊劳拉",
+      "about": [
+        "利物浦",
+        "基耶萨"
+      ],
+      "quotes": [
+        {
+          "text": "和每个主帅一样，我想以比开始时更强的状态结束一月市场。会发生什么没人知道。",
+          "original": "Like every manager I want to finish the January market stronger than when we started. What is going to happen no one knows",
+          "note": "对考文垂赛前谈冬窗"
+        },
+        {
+          "text": "我觉得费代想踢球，和所有球员一样，一月里没踢上球的球员通常想离开。",
+          "original": "I think Fede wants to play like all players and in January normally the players who have not been playing want to leave",
+          "note": "谈基耶萨未来"
+        }
+      ],
+      "content": "新进展：利物浦5比2胜维拉后，伊劳拉对考文垂赛前发布会原话1月1日刊出。他称冬窗预计有动静，并承认基耶萨想获得出场时间。基耶萨12月30日替补首触球进球后称自己是利物浦球员、罗马诺称其仍预计一月离队均已收。",
+      "said_at": "2026-12-30",
+      "surfaced_at": "2027-01-01 22:11",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Sportskeeda",
+          "url": "https://www.sportskeeda.com/football/news-liverpool-handed-virgil-van-dijk-injury-update-ahead-premier-league-clash-coventry",
+          "type": "网站"
+        },
+        {
+          "name": "This Is Anfield",
+          "url": "https://www.thisisanfield.com/2027/01/liverpool-vs-coventry-city-team-news-likely-lineups-tv-info/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-50",
+      "section": "国际足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "维拉官网于2027-01-01刊出，未见3家以上英文站同题",
+      "title": "埃梅里称维拉对利物浦红牌前踢得极好，对伯恩茅斯要迅速找回信心",
+      "speaker": "乌奈·埃梅里",
+      "about": [
+        "阿斯顿维拉",
+        "利物浦",
+        "伯恩茅斯"
+      ],
+      "quotes": [
+        {
+          "text": "我们继续前进，因为今天输了，但红牌前面对利物浦时我们的竞争方式真的极好。",
+          "original": "We move on because we lost today, but how we competed before the red card facing Liverpool was really fantastic",
+          "note": "对伯恩茅斯赛前"
+        },
+        {
+          "text": "下一个挑战是周六在伯恩茅斯，我们必须迅速恢复信心、能量和比赛计划。",
+          "original": "The next challenge is in Bournemouth on Saturday and we have to try to recover quick, our confidence, our energy, our gameplan again",
+          "note": "谈1月2日客战伯恩茅斯"
+        },
+        {
+          "text": "信心是我们逐渐获得、感觉越来越好的东西，所以如何再次竞争英超靠前位置，真是我们的雄心。",
+          "original": "The confidence is something we are progressively getting, and feeling better, so how we can compete again to be in the top positions in the Premier League is really an ambition",
+          "note": "谈2027年目标"
+        }
+      ],
+      "content": "维拉2比5负利物浦、13场联赛不败终结后，埃梅里对伯恩茅斯赛前发布会1月1日由俱乐部刊出。他强调红牌前表现与迅速恢复信心。明斯红牌是否黄牌就够的赛后原话已收，本条只收赛前新句。该条为本窗新发言，与基线已收原话不重复。",
+      "said_at": "2026-12-30",
+      "surfaced_at": "2027-01-01 21:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "已核原始出处",
+      "image": "",
+      "sources": [
+        {
+          "name": "阿斯顿维拉官网（原始）",
+          "url": "https://www.avfc.co.uk/news/2027/january/01/prematch-emery-previews-cherries-clash/",
+          "type": "原始"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-51",
+      "section": "国际足球",
+      "type": "争议冲突",
+      "storyline": "",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "Sportskeeda、talkSPORT于2027-01-01报道，未见3家以上英文站同题",
+      "title": "阿尔特塔称连续三场弃用刘易斯-斯凯利很痛苦，要批评就冲我来",
+      "speaker": "米克尔·阿尔特塔",
+      "about": [
+        "阿森纳",
+        "刘易斯-斯凯利"
+      ],
+      "quotes": [
+        {
+          "text": "这会造成一个问题，有时我们必须把一两名球员排除在大名单外，那极其痛苦。",
+          "original": "That creates a problem, which is that sometimes we have to leave one or two players out of the squad, and that is extremely painful",
+          "note": "谈刘易斯-斯凯利连续三场落选"
+        },
+        {
+          "text": "我太喜欢这样了。我想他会感激，球队也会。如果他们需要批评或做点什么，冲我来。",
+          "original": "I love that. I think he will appreciate it, the team will too. If they need to criticize or do something, it's me",
+          "note": "谈客场球迷高唱刘易斯-斯凯利名字"
+        }
+      ],
+      "content": "新进展：阿森纳2比1胜富勒姆、刘易斯-斯凯利连续三场未进大名单后，阿尔特塔未摘句1月1日被英文站集中刊出，球迷在客场高唱其名字。阿尔特塔称一月不出售、他是我爱的球员已收，本条只收痛苦与冲我来两句新话。",
+      "said_at": "2026-12-30",
+      "surfaced_at": "2027-01-01 22:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Sportskeeda",
+          "url": "https://www.sportskeeda.com/football/rumor-arsenal-sporting-director-andrea-berta-leading-move-sign-24-year-old-midfielder-january-reports",
+          "type": "网站"
+        },
+        {
+          "name": "talkSPORT",
+          "url": "https://talksport.com/football/4796053/chelsea-manchester-united-transfer-arsenal-myles-lewis-skelly/",
+          "type": "媒体"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-52",
+      "section": "国际足球",
+      "type": "名人评价",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "talkSPORT、Yardbarker于2027-01-01报道，共2家英文站",
+      "title": "赫内斯称凯恩是拜仁史上最佳买卖，可能比所有人预想更早复出",
+      "speaker": "乌利·赫内斯",
+      "about": [
+        "凯恩",
+        "拜仁慕尼黑"
+      ],
+      "quotes": [
+        {
+          "text": "哈里·凯恩是拜仁慕尼黑做过的最佳买卖。他是我们史上最贵引援，但他赚回了每一欧元。",
+          "original": "Harry Kane is the best piece of business FC Bayern have ever done. He was our most expensive signing of all time, but he has paid back every single euro",
+          "note": "接受DPA采访"
+        },
+        {
+          "text": "哈里是模范职业球员的非常特别例子。我想他能比我们所有人预想更早复出。",
+          "original": "Harry is a very special example of a model professional. I think he could return [from injury] earlier than we all think",
+          "note": "谈凯恩踝伤恢复"
+        },
+        {
+          "text": "如果能找到必要质量的球员租借六个月，我愿意。或者现在引进本计划夏天签的人。但那很难。",
+          "original": "I would be open to it if we could find a player of the necessary quality whom we could sign on a six-month loan. Or if we could bring in now a player we are planning to sign in the summer anyway. But that's difficult",
+          "note": "谈冬窗补前锋"
+        }
+      ],
+      "content": "拜仁监事会成员赫内斯1月1日接受DPA采访，称11月踝关节联合韧带撕裂手术的凯恩可能提前复出，并对冬窗租借前锋持开放态度。凯恩12月25日称加盟拜仁改变人生已收，本条为赫内斯新评价，复出日期仍未官方确认。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 21:11",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "talkSPORT",
+          "url": "https://talksport.com/football/4796299/harry-kane-injury-update-bayern-munich/",
+          "type": "媒体"
+        },
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/id_be_open_to_it_uli_hoene_does_not_rule_out_bayern_munich_winter_signing/s1_17790_44786844",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-53",
+      "section": "国际足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "UOL、Bolavip于2027-01-01报道；英文足球站家数未达3家",
+      "title": "内马尔中断假期赴桑托斯门将迪奥热内斯葬礼，配文1.1是你的球衣号码",
+      "speaker": "内马尔",
+      "about": [
+        "桑托斯",
+        "迪奥热内斯"
+      ],
+      "quotes": [
+        {
+          "text": "1.1，你球衣的号码。",
+          "original": "1.1, número da sua camisa",
+          "note": "1月1日社交媒体转发纪念视频配文"
+        }
+      ],
+      "content": "新进展：桑托斯门将迪奥热内斯12月29日快艇事故遇难后，内马尔1月1日乘直升机从芒加拉蒂巴赶到桑托斯参加葬礼，未接受采访；他此前发帖呼唤其现身、换头像悼念已收。迪奥热内斯经纪人称内马尔提供直升机并要求搜救不要停止。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 23:30",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "UOL Esporte",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2027/01/01/velorio-diogenes-neymar-jogadores-idolos-santos.ghtm",
+          "type": "媒体"
+        },
+        {
+          "name": "Bolavip",
+          "url": "https://br.bolavip.com/santos/neymar-velorio-diogenes-santos",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-54",
+      "section": "国际足球",
+      "type": "剧情线",
+      "storyline": "",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "UOL于2027-01-01报道，未见3家以上英文站同题",
+      "title": "桑托斯决定履行迪奥热内斯合同至2028年底，工资支付给家人",
+      "speaker": "",
+      "about": [
+        "桑托斯",
+        "迪奥热内斯",
+        "内马尔"
+      ],
+      "quotes": [],
+      "content": "新进展：迪奥热内斯1月1日葬礼当天，UOL报道桑托斯承担葬礼安葬费用，并决定完整履行其至2028年12月31日的合同、把工资支付给家人。皇马12月30日哀悼声明与内马尔换头像已收，本条为俱乐部善后新进展，无当事人原话故speaker留空。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 23:30",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "UOL Esporte",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2027/01/01/velorio-diogenes-neymar-jogadores-idolos-santos.ghtm",
+          "type": "媒体"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-55",
+      "section": "国际足球",
+      "type": "剧情线",
+      "storyline": "维尼修斯与穆里尼奥替补风波",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "TeamTalk于2027-01-01转引ESPN巴西报道，未见3家以上英文站同题",
+      "title": "报道称穆里尼奥不愿一月放维尼修斯去曼联或阿森纳，夏天再评估",
+      "speaker": "",
+      "about": [
+        "维尼修斯",
+        "穆里尼奥",
+        "曼联"
+      ],
+      "quotes": [],
+      "content": "新进展：ESPN巴西1月1日经英文站转引称，皇马一月不卖维尼修斯，穆里尼奥不愿他去曼联或阿森纳、两人日常关系良好，但不保证首发；俱乐部与球员计划赛季末再评估，沙特与曼联被提为夏天可能方向。无当事人原话，speaker留空。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 17:17",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "TeamTalk",
+          "url": "https://www.teamtalk.com/manchester-united/vinicius-junior-man-utd-real-madrid-jose-mourinho-january-transfer-update",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-56",
+      "section": "国际足球",
+      "type": "名人评价",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "Liverpool.com于2027-01-01转引土耳其报道，未见3家以上英文站同题",
+      "title": "土耳其记者称范戴克已同意夏天加盟特拉布宗与萨拉赫重聚",
+      "speaker": "泽基·乌尊杜鲁坎",
+      "about": [
+        "范戴克",
+        "特拉布宗体育",
+        "萨拉赫"
+      ],
+      "quotes": [
+        {
+          "text": "特拉布宗想再引进一名利物浦传奇。范戴克已经同意加盟特拉布宗。",
+          "original": "Trabzonspor want to add another Liverpool legend to their squad. Van Dijk, meanwhile, has agreed to join Trabzonspor",
+          "note": "在A Spor节目中表态，经英文站转引"
+        }
+      ],
+      "content": "1月1日Liverpool.com转引A Spor记者乌尊杜鲁坎称，范戴克经纪人已告知特拉布宗球员想在利物浦踢完本季、夏天合同到期后加盟与萨拉赫重聚。利物浦、范戴克与特拉布宗均未官宣，属单源报道，verify标仅二手转述。",
+      "said_at": "2026-12-31",
+      "surfaced_at": "2027-01-01 20:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Liverpool.com",
+          "url": "https://www.liverpool.com/liverpool-fc-news/transfer-news/liverpool-transfer-news-live-camara-35123820",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-57",
+      "section": "国际足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "GiveMeSport于2027-01-01报道，未见3家以上英文站同题",
+      "title": "罗马诺称利物浦已与摩纳哥就拉明·卡马拉开启俱乐部间谈判",
+      "speaker": "法布里齐奥·罗马诺",
+      "about": [
+        "利物浦",
+        "拉明·卡马拉",
+        "摩纳哥"
+      ],
+      "quotes": [
+        {
+          "text": "利物浦已与经纪人联系，也与摩纳哥联系。所以拉明·卡马拉百分百在利物浦名单上。",
+          "original": "Liverpool have been in contact with the agents, but also with Monaco. So Lamine Camara is a name who is 100% on the list at Liverpool Football Club",
+          "note": "在YouTube视频中更新"
+        },
+        {
+          "text": "他们在与摩纳哥谈，也在与球员经纪人谈。所以卡马拉去利物浦是具体话题、具体故事，谈判仍在进行。",
+          "original": "They are talking with Monaco and they are talking with the agents of the player. So Lamine Camara to Liverpool is a concrete topic, it's a concrete story, and the talks are still taking place",
+          "note": "谈谈判状态"
+        }
+      ],
+      "content": "冬窗开启日，罗马诺称利物浦已与摩纳哥就中场拉明·卡马拉开启俱乐部间谈判，尚不清楚是一月加盟还是先谈夏天。伊劳拉同日称冬窗预计有动静，卡马拉被报道更倾向利物浦；交易未官宣，原话为罗马诺本人更新。该条为本窗新发言，与基线已收原话不重复。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 15:16",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "GiveMeSport",
+          "url": "https://www.givemesport.com/liverpool-open-talks-monaco-lamine-camara-transfer-january/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-58",
+      "section": "国际足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "巴西媒体经英文站于2027-01-01转引，未见3家以上英文站同题",
+      "title": "圣保罗官宣瓜纳埃斯执教至2028年，他称这是童年梦想成真",
+      "speaker": "拉斐尔·瓜纳埃斯",
+      "about": [
+        "圣保罗"
+      ],
+      "quotes": [
+        {
+          "text": "执教圣保罗是童年梦想成真。",
+          "original": "a childhood dream come true",
+          "note": "就任时表态，经Gazeta Esportiva转引"
+        }
+      ],
+      "content": "圣保罗1月1日官宣45岁瓜纳埃斯出任主帅、合同至2028年底，西塞罗·索萨任足球总监至2029年，新董事会同日就职。瓜纳埃斯此前带米拉索尔获2025年巴甲第四与解放者杯资格，1月2日带队集结备战2027赛季。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-02 00:00",
+      "cn_coverage": "未见中文报道",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "Futebol Pulse",
+          "url": "https://futebolpulse.lat/en/news/sao-paulo-oficializa-guanaes-tecnico-e-cicero-souza/",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-59",
+      "section": "中国足球",
+      "type": "剧情线",
+      "storyline": "王钰栋加盟中日德兰传闻",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "虎扑帖71回复、49475浏览（2027-01-01 20:59发帖）",
+      "title": "丹麦媒体Bold称王钰栋周五从上海启程、周六晚抵达哥本哈根后体检签约",
+      "speaker": "",
+      "about": [
+        "王钰栋",
+        "中日德兰"
+      ],
+      "quotes": [],
+      "content": "新进展：1月1日晚丹麦媒体Bold报道，中日德兰已为引进王钰栋亮起绿灯，他周五从上海飞往丹麦、周六晚抵达哥本哈根凯斯楚普机场，随后体检并签约。若完成，他将是中日德兰队史首位中国球员、丹超史上第二位中国球员，此前只有王振澳。俱乐部仍未官宣。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 20:52",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "虎扑",
+          "url": "https://bbs.hupu.com/645082779.html",
+          "type": "网站"
+        },
+        {
+          "name": "直播吧",
+          "url": "https://news.zhibo8.com/zuqiu/2027-01-01/6b37a108bcb94native.htm",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-60",
+      "section": "中国足球",
+      "type": "争议冲突",
+      "storyline": "王钰栋加盟中日德兰传闻",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "虎扑帖91回复、43201浏览（2027-01-01 22:26发帖）",
+      "title": "经纪人金畅否认300万欧元买断王钰栋，称这个价格怎么可能买得到",
+      "speaker": "金畅",
+      "about": [
+        "王钰栋",
+        "中日德兰"
+      ],
+      "quotes": [
+        {
+          "text": "价格呢听听就好了，不可能是这个价格的。这个价格怎么可能买得到钰栋。",
+          "original": "",
+          "note": "金畅社媒回应丹媒300万欧元说法"
+        }
+      ],
+      "content": "新进展：丹媒曝出王钰栋租借加买断总价约300万欧元后，经纪人金畅1月1日晚在社媒否认该数字，称听听就好。虎扑帖内球迷随即争论其身份与可信度，有人指出王钰栋德转身价200万欧元，也有人称他并非王钰栋经纪人。俱乐部仍未官宣，真实金额未知。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 22:26",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "虎扑",
+          "url": "https://bbs.hupu.com/645084827.html",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-61",
+      "section": "中国足球",
+      "type": "名人评价",
+      "storyline": "王钰栋加盟中日德兰传闻",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "懂球帝文章171条评论（2027-01-01 14:00发布）",
+      "title": "北青肖赧称国足未征召王钰栋，留洋支持从口号变为具体安排",
+      "speaker": "肖赧",
+      "about": [
+        "王钰栋",
+        "中国国家队"
+      ],
+      "quotes": [
+        {
+          "text": "中国足球对年轻球员留洋的支持，正在从口号变为具体安排。",
+          "original": "",
+          "note": "肖赧在北京青年报撰文"
+        },
+        {
+          "text": "留洋不是目的，提高对抗能力、比赛阅读和终结效率，才是他未来继续为国家队建功的基础。",
+          "original": "",
+          "note": "肖赧"
+        }
+      ],
+      "content": "新进展：1月1日北京青年报记者肖赧撰文，指出国足1月3日至24日集训与王钰栋赴丹麦行程重合，本期未征召他客观上为留洋留出时间，U22名单同样未招。他认为支持留洋正从口号变为具体安排，但王钰栋能否站稳仍取决于训练与比赛机会。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 14:00",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "懂球帝",
+          "url": "https://www.dongqiudi.com/articles/6800207.html",
+          "type": "网站"
+        },
+        {
+          "name": "直播吧",
+          "url": "http://news.zhibo8.com/zuqiu/2027-01-01/6b3740369a8danative.htm",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-62",
+      "section": "中国足球",
+      "type": "球迷舆论",
+      "storyline": "U17国足流量争议",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "懂球帝肖赧文171条评论中多条追问万项（2027-01-01下午起）",
+      "title": "王钰栋获放行留洋后，球迷在评论区追问万项为何仍被国字号征调",
+      "speaker": "",
+      "about": [
+        "万项",
+        "王钰栋"
+      ],
+      "quotes": [
+        {
+          "text": "那万项呢？",
+          "original": "",
+          "note": "懂球帝评论区多条同问"
+        },
+        {
+          "text": "话说得漂亮，做起来就双标，万项早就应该跟随红星一队合练，接二连三因为U17国家队任务没有去成，这次没有什么重要比赛的集训，又把小伙招回来，这不是双标是什么？",
+          "original": "",
+          "note": "懂球帝评论"
+        },
+        {
+          "text": "那就请把万项还给红星队",
+          "original": "",
+          "note": "懂球帝评论"
+        }
+      ],
+      "content": "新进展：肖赧称赞国足放行王钰栋的文章评论区，球迷反复追问万项，认为他此前因U17任务错过贝尔格莱德红星一线队合练，如今又入选U20集训，与放行留洋的说法不一致。万项1月1日刚跳级入选U20名单，集训期与红星冬训存在时间重叠。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 14:02",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "懂球帝",
+          "url": "https://www.dongqiudi.com/articles/6800207.html",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-63",
+      "section": "中国足球",
+      "type": "剧情线",
+      "storyline": "U17国足流量争议",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "中国足协官网2027-01-01 08:59发布集训通知，未见评论数",
+      "title": "U20国足28人名单公布，万项、周雨诺、李钧鹏跳级入选",
+      "speaker": "",
+      "about": [
+        "万项",
+        "周雨诺",
+        "李钧鹏"
+      ],
+      "quotes": [],
+      "content": "新进展：中国足协1月1日公布U20国足28人冬训名单，U17世界杯表现出色的万项、周雨诺、李钧鹏跳级入选，万项所属俱乐部标注为塞尔维亚贝尔格莱德红星。球队1月14日至2月3日在肇庆、曼谷集训备战U20亚洲杯，已入选成年队的赵松源、黄晟豪将适时参加U20训练。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 08:59",
+      "cn_coverage": "中文媒体已报",
+      "verify": "已核原始出处",
+      "image": "",
+      "sources": [
+        {
+          "name": "中国足球协会",
+          "url": "https://www.thecfa.cn/jxtz/20270101/38662.html",
+          "type": "原始"
+        },
+        {
+          "name": "大众网",
+          "url": "https://www.dzwww.com/news/wtxw/202701/t20270101_18443448.htm",
+          "type": "媒体"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-64",
+      "section": "中国足球",
+      "type": "名人评价",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "徽声在线转载马德兴评论文，未见可核阅读量",
+      "title": "马德兴评国足28人名单：不只是新老交替，而是阵容大重构",
+      "speaker": "马德兴",
+      "about": [
+        "中国国家队",
+        "邵佳一"
+      ],
+      "quotes": [
+        {
+          "text": "这份名单某种程度上已不只是国足在尝试新老交替，而是涉及选材范围、人员结构、位置储备以及各级国字号队伍衔接的一次国足阵容大重构。",
+          "original": "",
+          "note": "马德兴在体坛周报撰文"
+        },
+        {
+          "text": "相比之下，国足中场与锋线的人员储备明显不如后防线。",
+          "original": "",
+          "note": "马德兴"
+        }
+      ],
+      "content": "国足28人名单公布后，马德兴在体坛周报撰文指出本期平均年龄25.67岁为邵佳一执教以来最低，23岁以下10人首次超过30岁以上人数，后卫12人且中卫清一色00后，但中前场储备明显不如后防。他认为这已是选材与国字号衔接层面的阵容重构。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 12:44",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "徽声在线",
+          "url": "https://ahradio.com.cn/sports/698346.html",
+          "type": "媒体"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-65",
+      "section": "中国足球",
+      "type": "赛场热点",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "虎扑帖21条评论（2026-12-31发帖，1月1日日媒跟进）",
+      "title": "中国门将丁俊晴日本高中全国大赛首秀扑点，助鹿岛学园晋级16强",
+      "speaker": "丁俊晴",
+      "about": [
+        "丁俊晴",
+        "鹿岛学园"
+      ],
+      "quotes": [
+        {
+          "text": "我预判他会踢向我的右侧，我猜对了。",
+          "original": "自分の右にくると予想していた。（コースを）読みました",
+          "note": "赛后接受日本媒体采访"
+        },
+        {
+          "text": "我个子高，所以到了点球大战我非常有自信。为了大家，我想把球全都扑出来。",
+          "original": "自分は背が大きいから、PK戦に入ったら自信がたくさん持てる。みんなのために全部止めたい",
+          "note": "日本媒体FOOTBALL ZONE报道"
+        }
+      ],
+      "content": "第105届日本全国高中足球锦标赛第二轮，鹿岛学园与京都东山3比3战平后点球3比1晋级。身高199厘米的中国籍高二门将丁俊晴因主力门将受伤首发，迎来全国大赛首秀并扑出对方第二罚。他出自河北华夏幸福青训，1月2日第三轮将战米子北高中。",
+      "said_at": "2026-12-31",
+      "surfaced_at": "2026-12-31",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "虎扑",
+          "url": "https://bbs.hupu.com/645060995.html",
+          "type": "网站"
+        },
+        {
+          "name": "FOOTBALL ZONE",
+          "url": "https://www.football-zone.net/archives/693304",
+          "type": "媒体"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-66",
+      "section": "中国足球",
+      "type": "争议冲突",
+      "storyline": "",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "虎扑帖27回复、29356浏览（2027-01-01 17:22发帖）",
+      "title": "媒体人崔正杰称李昊转会费1500万以上、经纪公司拿走五到六成",
+      "speaker": "崔正杰",
+      "about": [
+        "李昊",
+        "青岛西海岸",
+        "浙江队"
+      ],
+      "quotes": [],
+      "content": "新进展：李昊加盟浙江基本敲定后，青岛电视台体育评论员崔正杰1月1日在社媒称，转会费在1500万以上但不会全打到西海岸账户，经纪公司约拿走五到六成，余下刚够抵消工资奖金，西海岸无法靠这笔转会回本。虎扑球迷援引代理人规定质疑抽成比例，俱乐部未证实。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 17:22",
+      "cn_coverage": "中文媒体已报",
+      "verify": "存疑",
+      "image": "",
+      "sources": [
+        {
+          "name": "虎扑",
+          "url": "https://bbs.hupu.com/645079067.html",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-67",
+      "section": "中国足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "直播吧2027-01-01 10:01报道官宣，未见可核评论数",
+      "title": "上海申花官宣钟义浩加盟，为中超冬窗首签",
+      "speaker": "上海申花足球俱乐部",
+      "about": [
+        "钟义浩",
+        "上海申花"
+      ],
+      "quotes": [
+        {
+          "text": "经友好协商并达成一致，钟义浩正式加盟上海申花足球俱乐部。",
+          "original": "",
+          "note": "申花官方公告，直播吧转载"
+        }
+      ],
+      "content": "1月1日上午中超冬窗开启，上海申花官宣30岁中场钟义浩加盟，被直播吧称为冬窗首签。他2022年加盟河南，效力期间出战137场打入22球助攻17次，合同2026年12月31日到期后自由身转投申花，公告未披露合同年限。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 10:01",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "直播吧",
+          "url": "https://news.zhibo8.com/zuqiu/2027-01-01/6b3708b50e58bnative.htm",
+          "type": "网站"
+        },
+        {
+          "name": "直播吧",
+          "url": "https://news.zhibo8.com/zuqiu/2027-01-01/6b371023dc77enative.htm",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-68",
+      "section": "中国足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "虎扑河南队版帖0回复、81浏览（2027-01-01 12:06发帖）；直播吧09:51已报道",
+      "title": "钟义浩发文告别河南：我们说珍重，不说再见",
+      "speaker": "钟义浩",
+      "about": [
+        "钟义浩",
+        "河南队"
+      ],
+      "quotes": [
+        {
+          "text": "这一程，到这里。我们说珍重，不说再见。",
+          "original": "",
+          "note": "钟义浩社媒告别信"
+        },
+        {
+          "text": "五年前，刚刚来到河南队的时候，二十多岁的我懵懵懂懂。虽然对于未来有无限的想象，却不知道在这里能学到什么，收获些什么。",
+          "original": "",
+          "note": "钟义浩"
+        },
+        {
+          "text": "离开不是遗忘，我会带着这段并肩的经历，继续向前。",
+          "original": "",
+          "note": "钟义浩"
+        },
+        {
+          "text": "山高路远，我们赛场再会。",
+          "original": "",
+          "note": "钟义浩"
+        }
+      ],
+      "content": "钟义浩1月1日上午更新社媒告别河南队，随后申花官宣其加盟。他2022年加盟河南，五年出战137场贡献22球17助攻，合同2026年12月31日到期。告别信称刚来时懵懵懂懂，感谢城市、俱乐部与球迷，离开不是遗忘。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 09:51",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "虎扑",
+          "url": "https://bbs.hupu.com/645074738.html",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-69",
+      "section": "中国足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "虎扑帖67回复、44034浏览（2027-01-01 10:23发帖）",
+      "title": "上海申花官宣林良铭加盟，为冬窗第二签",
+      "speaker": "上海申花足球俱乐部",
+      "about": [
+        "林良铭",
+        "上海申花",
+        "北京国安"
+      ],
+      "quotes": [
+        {
+          "text": "经友好协商并达成一致，林良铭正式加盟上海申花足球俱乐部。",
+          "original": "",
+          "note": "申花官方公告，虎扑转载"
+        }
+      ],
+      "content": "1月1日上午申花继钟义浩后官宣林良铭加盟。29岁前锋曾效力皇马U19与卡斯蒂亚，2024年加盟北京国安后出战89场打入25球助攻10次，随队夺得足协杯与超级杯。12月31日国安官宣其合同到期离队，次日他自由身转投申花。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 10:23",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "虎扑",
+          "url": "https://bbs.hupu.com/645072597.html",
+          "type": "网站"
+        },
+        {
+          "name": "直播吧",
+          "url": "https://news.zhibo8.com/zuqiu/2027-01-01/6b370d689531anative.htm",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-70",
+      "section": "中国足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "虎扑帖21条评论（2026-12-31发帖）",
+      "title": "林良铭告别北京国安：一部精彩的电视剧结束了，这次继续南下",
+      "speaker": "林良铭",
+      "about": [
+        "林良铭",
+        "北京国安"
+      ],
+      "quotes": [
+        {
+          "text": "感谢周金辉董事长和李总将我带到北京，在这里我收获了人生第一座全国冠军奖杯，参加了世界杯预选赛。",
+          "original": "",
+          "note": "林良铭社媒告别"
+        },
+        {
+          "text": "一部精彩的电视剧结束了，有人遗憾为什么不拍续集，有人则害怕续集不精彩反而成了狗尾续貂，所以要感谢马永明总经理和教练蒙哥马利的理解。这次向着家乡的方向，继续南下。",
+          "original": "",
+          "note": "林良铭"
+        }
+      ],
+      "content": "林良铭2026年12月31日发文告别北京国安，感谢董事长与管理层，称在北京收获人生第一座全国冠军奖杯。继续南下一句当时引发去向猜测，1月1日申花官宣其加盟后答案揭晓。他在国安三年出战89场打入25球。",
+      "said_at": "2026-12-31",
+      "surfaced_at": "2026-12-31",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "虎扑",
+          "url": "https://bbs.hupu.com/645049929.html",
+          "type": "网站"
+        },
+        {
+          "name": "直播吧",
+          "url": "https://news.zhibo8.com/zuqiu/2026-12-31/6b35ca5036a55native.htm",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-71",
+      "section": "中国足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "虎扑帖11回复、8624浏览（2027-01-01 19:11发帖）",
+      "title": "谢鹏飞告别申花，记者杨翼称其极大可能加盟大连英博",
+      "speaker": "谢鹏飞",
+      "about": [
+        "谢鹏飞",
+        "上海申花",
+        "大连英博"
+      ],
+      "quotes": [
+        {
+          "text": "感谢上海申花这三年，这是我职业生涯里很宝贵的一段时光。很早就知道申花的分量，能穿上这身蓝色，是我的幸运。",
+          "original": "",
+          "note": "谢鹏飞社媒告别"
+        },
+        {
+          "text": "三年里有顺有逆，但我从未后悔来过这里。",
+          "original": "",
+          "note": "谢鹏飞"
+        },
+        {
+          "text": "鹏北海，凤朝阳。又携书剑，各赴新程。后会有期。",
+          "original": "",
+          "note": "谢鹏飞"
+        }
+      ],
+      "content": "谢鹏飞2026年12月31日晚发文告别效力三年的申花，他共出战80场打入12球助攻14次。1月1日记者杨翼称据多家媒体与足球圈人士消息，谢鹏飞极大可能新赛季加盟中超冠军大连英博，继续征战亚冠。截至1月1日晚尚无俱乐部官宣。",
+      "said_at": "2026-12-31",
+      "surfaced_at": "2027-01-01 00:08",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "虎扑",
+          "url": "https://bbs.hupu.com/645080586.html",
+          "type": "网站"
+        },
+        {
+          "name": "直播吧",
+          "url": "https://news.zhibo8.com/zuqiu/2027-01-01/6b3784168bf73native.htm",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-72",
+      "section": "中国足球",
+      "type": "球星表态",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "直播吧2027-01-01 16:59报道，未见可核评论数",
+      "title": "申花元旦下午官宣伦特、舒尼奇加盟，一天连签四人",
+      "speaker": "上海申花足球俱乐部",
+      "about": [
+        "伦特",
+        "舒尼奇",
+        "上海申花"
+      ],
+      "quotes": [
+        {
+          "text": "上海申花足球俱乐部与塞浦路斯帕福斯足球俱乐部达成转会协议，伊万·舒尼奇正式加盟上海申花。",
+          "original": "",
+          "note": "申花公告，媒体转载"
+        },
+        {
+          "text": "上海申花足球俱乐部与荷甲格罗宁根足球俱乐部达成转会协议，德国籍球员马尔科·伦特正式加盟上海申花。",
+          "original": "",
+          "note": "申花公告，媒体转载"
+        }
+      ],
+      "content": "1月1日下午申花再官宣两名外援：波黑世界杯主力后腰舒尼奇来自塞浦路斯帕福斯，德国后卫伦特来自荷甲格罗宁根。加上上午的钟义浩、林良铭，申花冬窗首日连签四人，前中后三线补强。公告未披露转会费与合同年限，新援注册仍受禁令影响待解。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 16:59",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "直播吧",
+          "url": "https://news.zhibo8.com/zuqiu/2027-01-01/6b37691145e08native.htm",
+          "type": "网站"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-73",
+      "section": "中国足球",
+      "type": "争议冲突",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "中华网转载上观新闻2026-12-31报道，未见可核阅读量",
+      "title": "申花自12月17日被国际足联标注禁止注册新球员，元旦连签四人仍待解禁",
+      "speaker": "",
+      "about": [
+        "上海申花"
+      ],
+      "quotes": [],
+      "content": "上观新闻2026年12月31日报道，国际足联注册系统自12月17日起标注申花禁止注册新球员，解除时间待定，俱乐部称源于部分球员母俱乐部青训补偿，金额数百至一万美元，属操作层面技术问题。1月1日申花已官宣四名新援，但注册完成前新援不能登场正式赛事。",
+      "said_at": "2026-12-31",
+      "surfaced_at": "2026-12-31",
+      "cn_coverage": "中文媒体已报",
+      "verify": "仅二手转述",
+      "image": "",
+      "sources": [
+        {
+          "name": "中华网",
+          "url": "https://news.china.com/socialgd/10000169/20261231/50106980.html",
+          "type": "媒体"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-74",
+      "section": "中国足球",
+      "type": "名人评价",
+      "storyline": "U17国足流量争议",
+      "is_followup": true,
+      "heat_level": "B",
+      "heat": "微博董路本人2027-01-02 07:00帖转发8、评论22；黑妹速记转述董路称现在中国足球有希望了，评论36",
+      "title": "董路称国足主帅邵佳一这步棋走对了，本土教练带本土球员",
+      "speaker": "董路",
+      "about": [
+        "国足",
+        "邵佳一"
+      ],
+      "quotes": [
+        {
+          "text": "国足主帅邵佳一这步棋走对了，让本土教练带本土球员。",
+          "original": "",
+          "note": "董路2027-01-02 07:00微博要点"
+        }
+      ],
+      "content": "新进展：国足28人名单公布次日，董路1月2日晨发微博称邵佳一这步棋走对了、让本土教练带本土球员，评论22条；前一晚他还发长帖谈日本足球崛起是青训必然结果、中国青训土壤正在悄悄改变，评论55条。名嘴对邵佳一首期名单的评价仍在发酵。",
+      "said_at": "2027-01-02",
+      "surfaced_at": "2027-01-02 07:00",
+      "cn_coverage": "中文媒体已报",
+      "verify": "已核原始出处",
+      "image": "",
+      "sources": [
+        {
+          "name": "董路（微博）",
+          "url": "https://weibo.com/1189615035/RyKa4gWYQ",
+          "type": "原始"
+        },
+        {
+          "name": "董路（微博）",
+          "url": "https://weibo.com/1189615035/RyHlgADN8",
+          "type": "原始"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-75",
+      "section": "中国足球",
+      "type": "名人评价",
+      "storyline": "",
+      "is_followup": false,
+      "heat_level": "B",
+      "heat": "微博PSS潘伟力2027-01-01 16:41帖评论21",
+      "title": "潘伟力称国足主教练至今没有官宣，认为应该让邵佳一试试",
+      "speaker": "潘伟力",
+      "about": [
+        "国足",
+        "邵佳一"
+      ],
+      "quotes": [
+        {
+          "text": "国足主教练位置至今没有官宣，我认为应该让邵佳一试试。",
+          "original": "",
+          "note": "潘伟力2027-01-01微博要点"
+        }
+      ],
+      "content": "国足28人名单公布当天，媒体人潘伟力发微博指出国足主教练位置至今没有官宣，认为应该让邵佳一试试，评论21条。名单被多家媒体解读为邵佳一首期名单，但足协层面主帅官宣仍缺位，成为名单之外被反复追问的一点。",
+      "said_at": "2027-01-01",
+      "surfaced_at": "2027-01-01 16:41",
+      "cn_coverage": "中文媒体已报",
+      "verify": "已核原始出处",
+      "image": "",
+      "sources": [
+        {
+          "name": "PSS潘伟力（微博）",
+          "url": "https://weibo.com/1884514107/RyEmh7CSK",
+          "type": "原始"
+        }
+      ]
+    }
+  ]
+}
