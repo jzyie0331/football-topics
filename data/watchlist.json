@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 08:15",
+  "updated": "2027-01-02 08:14",
   "sites": [
     "World Soccer Talk",
     "Sportskeeda",
@@ -60,7 +60,9 @@
     "Olé",
     "Planet Football",
     "Africa Soccer",
-    "365Scores"
+    "365Scores",
+    "Campo（丹麦）",
+    "Bold（丹麦）"
   ],
   "local_media": {
     "C罗": [
@@ -399,6 +401,16 @@
       "name": "杰夫",
       "side": "C罗",
       "note": "12月29日搬运C罗妻子劝再进8球退役原话"
+    },
+    {
+      "name": "浙江队情报小组",
+      "side": "中国足球",
+      "note": "1月1日王钰栋先租后买帖评论43，话题登体育榜第16名"
+    },
+    {
+      "name": "竹笛漫港枝",
+      "side": "通用",
+      "note": "1月2日德比后梅罗交叉帖，走哪儿都被喊梅西"
     }
   ],
   "cn_commentators": [
